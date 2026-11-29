@@ -1920,6 +1920,87 @@
     "demografia-sudmilano",
     "biblioteche-lodigiano"
    ]
+  },
+  {
+   "slug": "gialli-sudmilano",
+   "titolo": "I gialli aperti del Sudmilano — Cold case e inchieste irrisolte in quattordici comuni",
+   "occhiello": "Cronaca giudiziaria",
+   "data": "2026-11-28",
+   "tema": "Cronaca giudiziaria",
+   "territorio": "14 comuni del Sudmilano",
+   "sintesi": "Nove casi censiti, sei nel perimetro dei quattordici comuni e tre correlati: omicidi senza colpevole, esecutori condannati senza mandante, scomparse e fascicoli riaperti dal 1975 al 2026. Sei comuni su quattordici hanno almeno un caso; diciannove sono stati esclusi con motivazione. Non esiste un database ufficiale: il censimento è aggregazione giornalistica, non statistica istituzionale.",
+   "punto": [
+    "Sei casi aperti nei quattordici comuni e tre correlati fuori perimetro: nove in totale, su un arco di cinquantuno anni, dal 1975 al 2026.",
+    "Due cold case senza soluzione — Laura Orsi (1975) e Cristoforo Verderame (1988) — e una serie di delitti con l'esecutore condannato e il mandante ignoto, da Giuseppe Nista a Cosimo Vincenzo Carino.",
+    "Il caso Mormile, a Carpiano nel 1990: tre processi, le motivazioni del 2025 e la riapertura del novembre 2026 con l'ipotesi della Falange Armata, a carico di ignoti.",
+    "Sei comuni su quattordici hanno almeno un caso; sette non restituiscono riscontri. L'assenza di fonti non dimostra che non sia accaduto nulla, ma nemmeno che sia accaduto.",
+    "Peschiera Borromeo e San Donato Milanese concentrano 77 beni confiscati su 102: la presenza criminale documentata non coincide con la mappa dei cold case."
+   ],
+   "numeri": [
+    {
+     "v": "9",
+     "l": "casi censiti",
+     "n": "6 nel perimetro, 3 correlati — report, capitolo 6"
+    },
+    {
+     "v": "6/14",
+     "l": "comuni con almeno un caso",
+     "n": "il dato non equivale a sei casi nei comuni — capitolo 6"
+    },
+    {
+     "v": "19",
+     "l": "casi esclusi con motivazione",
+     "n": "criteri di esclusione dichiarati — capitolo 6"
+    },
+    {
+     "v": "77/102",
+     "l": "beni confiscati in due comuni",
+     "n": "Peschiera 40, San Donato 37 — CROSS/Polis 2022, dati 2018-2021"
+    },
+    {
+     "v": "51",
+     "l": "anni di arco temporale",
+     "n": "1975-2026 — timeline del report"
+    },
+    {
+     "v": "127",
+     "l": "URL di fonte unici",
+     "n": "conteggio sul file .md aggiornato il 28 novembre 2026"
+    }
+   ],
+   "metodo": [
+    "Censimento manuale su tre livelli: stampa locale e nazionale, comunicati e atti di Procura e forze dell'ordine, verifica incrociata su repertori associativi ed enciclopedie.",
+    "Criteri di inclusione ed esclusione espliciti: omicidi senza autore condannato, con mandante ignoto, scomparse irrisolte, casi riaperti; fuori i casi con condanna definitiva e quelli senza contatto con il perimetro.",
+    "Ogni caso distingue comune del fatto, di residenza della vittima e dell'autore: evita il doppio conteggio di Ferini Strambi e Potenzoni.",
+    "Sette discrepanze tra fonti sciolte e documentate in tabella: colpi a Mormile, data della lettera di Bari, ruolo di Stefano Mormile, anno dell'articolo su Carino, arresti del 2011, «52 vittime», presenza di Diego Rechichi."
+   ],
+   "fonti": [
+    "report-gialli-sudmilano.md — D:/ricerche/Casi-irrisolti-Sudmilano, aggiornamento 28 novembre 2026",
+    "Il Cittadino, sezione Sudmilano (articoli in area premium)",
+    "Procura di Milano, Procura di Lodi, Carabinieri e Polizia di Stato: comunicati e atti citati nel report",
+    "CROSS — Osservatorio sulla Criminalità Organizzata, Università degli Studi di Milano, Monitoraggio della presenza mafiosa in Lombardia, 2022",
+    "ANSA, Corriere della Sera, la Repubblica, RaiNews, SkyTG24, Il Fatto Quotidiano, MilanoToday, Il Giorno, 7giorni.info",
+    "Sentenza NORD SUD 1997, proc. 443/93, pp. 1443-1444 — fonte primaria locale non accessibile online"
+   ],
+   "limiti": [
+    "Non esiste un database ufficiale degli omicidi irrisolti per comune: ogni numero del censimento è aggregazione giornalistica.",
+    "Il Cittadino, la testata che copre meglio il Sudmilano, è in larga parte dietro paywall: per molti articoli restano titoli, sommari e citazioni.",
+    "Le sentenze integrali non sono pubbliche: Mormile, Palermo 2018 e Colantuoni 2017 letti attraverso estratti della stampa.",
+    "L'esito del fascicolo Carino e del duplice omicidio di via Fra Cristoforo (1988) non è stato reperito.",
+    "La copertura digitale prima del 2000 è quasi nulla nei comuni sotto i tredicimila abitanti: i sette comuni senza riscontri segnalano un vuoto di fonti, non di fatti.",
+    "I dati sui beni confiscati coprono il 2018-2021 con pubblicazione nel 2022 e non fotografano la situazione attuale.",
+    "Carmelo Cinturrino è indagato, non condannato; il fascicolo Falange Armata è a carico di ignoti. Le «52 vittime» e il «capitolo 34» sono dati di esposto e sentenza riportati dalla stampa, non accertamenti del report."
+   ],
+   "materiali": [
+    "Report completo in sei capitoli: I gialli senza soluzione; Autore noto, mandante ignoto; Il caso Mormile; La riapertura; Il territorio; Metodo, limiti e domande aperte.",
+    "Tabelle del censimento per comune, dei beni confiscati e delle discrepanze sciolte.",
+    "Timeline 1975-2026 e indice delle fonti in chiusura.",
+    "Testo integrale disponibile nell'articolo collegato."
+   ],
+   "correlati": [
+    "criminalita-organizzata-sudmilano",
+    "reati-donne-sudmilano"
+   ]
   }
  ],
  "articoli": [
@@ -2046,6 +2127,17 @@
    "data": "2026-11-27",
    "sezione": "casa-e-territorio",
    "fonte": "Case vuote Lodigiano/articolo-case-vuote-lodigiano.md"
+  },
+  {
+   "slug": "gialli-sudmilano-report",
+   "titolo": "I gialli aperti del Sudmilano: nove casi, sei mandanti senza nome",
+   "sommario": "Cold case, scomparse e delitti con l'esecutore condannato e il mandante ignoto: il censimento dei casi irrisolti nei quattordici comuni, dal 1975 al 2026. Con metodo, fonti e tutto quello che non è stato possibile verificare.",
+   "inchiesta": "gialli-sudmilano",
+   "tema": "Cronaca giudiziaria",
+   "fonte": "articoli/gialli-sudmilano-report.md",
+   "formato": "Inchiesta in 6 capitoli",
+   "data": "2026-11-29",
+   "sezione": "inchieste"
   }
  ]
 }
