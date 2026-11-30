@@ -1,6 +1,71 @@
 {
   "diretta": [
     {
+      "slug": "2026-11-30-1400",
+      "data": "2026-11-30",
+      "ora": "14:00",
+      "finestra": "10:00-14:00",
+      "voci": [
+        {
+          "testo": "India: l'economia è cresciuta del 7,9% nel trimestre, dando alla banca centrale margine per irrigidire la politica monetaria e contenere l'inflazione.",
+          "ora": "11:06",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "Titoli indicizzati all'inflazione: questo mese hanno sottoperformato il debito pubblico convenzionale del margine più ampio dal 2022, con il timore di rallentamento economico che ha preso il posto della paura dei prezzi.",
+          "ora": "11:50",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Vistry: il costruttore britannico cerca 500 milioni di sterline dagli azionisti. Le azioni sono crollate del 67% nella seduta, portando la capitalizzazione a 212,6 milioni di sterline; l'azienda prevede una perdita annua più ampia e un debito maggiore.",
+          "ora": "12:33",
+          "fonte": "Guardian Business"
+        },
+        {
+          "testo": "Debito africano: Fitch avverte che nel 2027 i Paesi dell'Africa subsahariana troveranno condizioni di finanziamento più dure, con costi del prestito in rialzo e turbolenze legate alle elezioni in alcuni Stati.",
+          "ora": "11:30",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Tecnologia statunitense: i futures salgono nell'ultima seduta di un novembre volatile, mentre la fiducia degli investitori nelle scommesse sull'intelligenza artificiale resta sotto tensione.",
+          "ora": "10:39",
+          "fonte": "FT Markets"
+        },
+        {
+          "testo": "Credito e intelligenza artificiale: l'ondata di emissioni legate al settore ha ribaltato la regola classica secondo cui, nei mercati turbolenti, gli investitori ripiegano sui titoli più sicuri.",
+          "ora": "11:39",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Fondo Situational Awareness: dopo il ribasso del 67% a luglio, conserva un rendimento cumulato del 477,6% dalla nascita e punta su Anthropic. La spesa annua in Claude, l'assistente di Anthropic, è di circa 18 milioni di dollari.",
+          "ora": "10:56",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Wall Street: la settimana del Ringraziamento è stata la migliore dal 2008; allora l'S&P 500 crollò proprio nel Cyber Monday. Ora arrivano gli utili di Salesforce e il rapporto sull'occupazione di venerdì, prima della decisione della Fed di dicembre.",
+          "ora": "12:26",
+          "fonte": "MarketWatch"
+        },
+        {
+          "testo": "Morgan Stanley: il team di Michael Wilson invita a comprare azioni statunitensi senza attendere la fine dell'incertezza sui tassi. Le condizioni finanziarie sono già ai livelli del 2022; gli strategist segnalano Broadcom e Alphabet.",
+          "ora": "11:44",
+          "fonte": "Wallstreetcn"
+        }
+      ],
+      "sintesi": "Lunedì: futures tecnologici in rialzo a Wall Street dopo la settimana migliore dal 2023, ma novembre resta il mese peggiore per i listini da marzo. Il dibattito ruota attorno ai tassi e alla tenuta delle scommesse sull'intelligenza artificiale.",
+      "prospettiva": "Da seguire: l'intervento di Jensen Huang al Congresso, gli utili Salesforce, il rapporto sull'occupazione e la riunione di dicembre della Fed.",
+      "fonti": [
+        "CNBC Markets",
+        "Bloomberg Markets",
+        "Guardian Business",
+        "FT Markets",
+        "Bloomberg Tech",
+        "Wallstreetcn",
+        "MarketWatch"
+      ],
+      "testo": "📌 FINANZA OGGI — 30 novembre 2026, 13:57 (CET) — finestra 10:00-14:00 UTC, cioè 11:00-15:00 in Italia\n\n• India: l'economia è cresciuta del 7,9% nel trimestre, dando alla banca centrale margine per irrigidire la politica monetaria e contenere l'inflazione. (11:06, CNBC Markets)\n\n• Titoli indicizzati all'inflazione: questo mese hanno sottoperformato il debito pubblico convenzionale del margine più ampio dal 2022, con il timore di rallentamento economico che ha preso il posto della paura dei prezzi. (11:50, Bloomberg Markets)\n\n• Vistry: il costruttore britannico cerca 500 milioni di sterline dagli azionisti. Le azioni sono crollate del 67% nella seduta, portando la capitalizzazione a 212,6 milioni di sterline; l'azienda prevede una perdita annua più ampia e un debito maggiore. (12:33, Guardian Business)\n\n• Debito africano: Fitch avverte che nel 2027 i Paesi dell'Africa subsahariana troveranno condizioni di finanziamento più dure, con costi del prestito in rialzo e turbolenze legate alle elezioni in alcuni Stati. (11:30, Bloomberg Markets)\n\n• Tecnologia statunitense: i futures salgono nell'ultima seduta di un novembre volatile, mentre la fiducia degli investitori nelle scommesse sull'intelligenza artificiale resta sotto tensione. (10:39, FT Markets)\n\n• Credito e intelligenza artificiale: l'ondata di emissioni legate al settore ha ribaltato la regola classica secondo cui, nei mercati turbolenti, gli investitori ripiegano sui titoli più sicuri. (11:39, Bloomberg Tech)\n\n• Fondo Situational Awareness: dopo il ribasso del 67% a luglio, conserva un rendimento cumulato del 477,6% dalla nascita e punta su Anthropic. La spesa annua in Claude, l'assistente di Anthropic, è di circa 18 milioni di dollari. (10:56, Wallstreetcn)\n\n• Wall Street: la settimana del Ringraziamento è stata la migliore dal 2008; allora l'S&P 500 crollò proprio nel Cyber Monday. Ora arrivano gli utili di Salesforce e il rapporto sull'occupazione di venerdì, prima della decisione della Fed di dicembre. (12:26, MarketWatch)\n\n• Morgan Stanley: il team di Michael Wilson invita a comprare azioni statunitensi senza attendere la fine dell'incertezza sui tassi. Le condizioni finanziarie sono già ai livelli del 2022; gli strategist segnalano Broadcom e Alphabet. (11:44, Wallstreetcn)\n\n📊 SINTESI MERCATO\n• Lunedì: futures tecnologici in rialzo a Wall Street dopo la settimana migliore dal 2023, ma novembre resta il mese peggiore per i listini da marzo. Il dibattito ruota attorno ai tassi e alla tenuta delle scommesse sull'intelligenza artificiale.\n\n🔮 PROSPETTIVA\n• Da seguire: l'intervento di Jensen Huang al Congresso, gli utili Salesforce, il rapporto sull'occupazione e la riunione di dicembre della Fed.\n\n— Fonti: CNBC Markets, Bloomberg Markets, Guardian Business, FT Markets, Bloomberg Tech, Wallstreetcn, MarketWatch"
+    },
+    {
       "slug": "2026-11-30-1000",
       "data": "2026-11-30",
       "ora": "10:00",
