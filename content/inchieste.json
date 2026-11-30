@@ -2001,6 +2001,254 @@
     "criminalita-organizzata-sudmilano",
     "reati-donne-sudmilano"
    ]
+  },
+  {
+   "slug": "cold-case-lodigiano",
+   "titolo": "Cold case della provincia di Lodi: venti vicende, ventuno persone, tre omicidi senza autore",
+   "occhiello": "Panoramica · tassonomia A-G, copertura della ricerca e buchi documentali · 1977-2026",
+   "data": "2026-11-28",
+   "tema": "Cronaca giudiziaria",
+   "territorio": "Provincia di Lodi (11 comuni censiti)",
+   "sintesi": "Censimento di venti vicende, ventuno persone e undici comuni della provincia di Lodi tra il 1977 e il 2026, ricostruito nella revisione finale chiusa il 28 novembre 2026. La tassonomia A-G distingue tre omicidi con autore ignoto, due con imputato ed esito non verificato, cinque corpi non identificati, tre sparizioni, due indagini per omicidio colposo e cinque casi chiusi con condanna usati come termine di confronto; otto sono le vicende del nucleo del mistero. La stima «15-25 omicidi irrisolti in cinquant'anni» è stata ritirata: al suo posto un ordine di grandezza trasparente di 6-12, che indica una copertura della ricerca tra il 30% e il 60%, non un dato sulla procura. Restano due buchi: l'elenco di «dieci omicidi irrisolti» pubblicato da Il Cittadino nel 2017, a pagamento e non acquisito, e il decennio 1980-1989 vuoto per artefatto del metodo.",
+   "punto": [
+    "La tassonomia A-G conta venti vicende e ventuno persone in undici comuni: tre omicidi con autore ignoto, due con imputato ed esito non verificato (tre persone), quattro corpi non identificati senza reato documentato, un corpo con dinamica omicidiaria, tre sparizioni, due morti con indagine per omicidio colposo, cinque casi chiusi con condanna.",
+    "Il nucleo del mistero è di otto vicende; le altre sono contesto, controllo e dovere di cronaca. I casi chiusi restano nel registro di proposito: servono a non trattare ogni morte come un enigma.",
+    "Giovanni Sali, Lodi 2012: il PM chiede l'archiviazione per suicidio, il GIP archivia per autore ignoto. È un dissenso interno messo per iscritto, non una declaratoria di omicidio: la formula dice che non si sa chi sia stato.",
+    "Ritirata la stima «15-25 omicidi irrisolti in cinquant'anni», numero senza modello. La stima trasparente è 6-12 con ipotesi esplicite; tre omicidi documentati contro 6-12 attesi significano una copertura della ricerca forse tra il 30% e il 60%.",
+    "Il principale buco documentale è «Dieci omicidi irrisolti nel Lodigiano negli ultimi venticinque anni» (Carlo Catena, Il Cittadino, 2 gennaio 2017): elenco a pagamento, non acquisito e non censito in bibliografia. Il numero è una fotografia del 2017, non un dato stabile.",
+    "Il decennio 1980-1989 è vuoto perché la ricerca non ha trovato fonti digitali con nome, data e luogo, non perché non sia accaduto nulla. Il quotidiano storico è Il Fanfulla; l'emeroteca da verificare è alla Biblioteca Laudense di Lodi."
+   ],
+   "numeri": [
+    {
+     "v": "20",
+     "l": "vicende censite",
+     "n": "21 persone in 11 comuni, 1977-2026; 20 righe nel CSV e tabella A-G nella revisione finale"
+    },
+    {
+     "v": "8",
+     "l": "vicende del nucleo del mistero",
+     "n": "numero dichiarato dalla revisione finale, sezione «Che cosa stiamo contando»"
+    },
+    {
+     "v": "3",
+     "l": "omicidi con autore ignoto",
+     "n": "classe A: Alampi, Mondori, Sali — revisione finale e CSV"
+    },
+    {
+     "v": "6-12",
+     "l": "omicidi irrisolti attesi in cinquant'anni",
+     "n": "stima trasparente con ipotesi esplicite; ritirata la precedente 15-25 — «Quanto è grande il buco»"
+    },
+    {
+     "v": "30-60%",
+     "l": "copertura della ricerca",
+     "n": "3 omicidi documentati contro 6-12 attesi: finding sull'inchiesta, non sulla procura"
+    },
+    {
+     "v": "11",
+     "l": "comuni censiti",
+     "n": "provincia di Lodi; conteggio sul CSV, normalizzando le qualifiche tra parentesi"
+    }
+   ],
+   "metodo": [
+    "Revisione finale dell'inchiesta chiusa il 28 novembre 2026: è l'autorità editoriale e corregge o ritira diverse affermazioni dei due dossier precedenti.",
+    "Registro costruito su fonti giornalistiche, comunicati e sul Registro Nazionale Cadaveri Non Identificati del Ministero dell'Interno (aggiornamento 25 maggio 2009). Nessuna sentenza è stata letta integralmente: lo stato processuale è quello dichiarato dalle fonti.",
+    "Ogni cifra ricontrollata sul CSV di 20 righe (separatore punto e virgola): 21 persone, 11 comuni; gli anni ricalcolati alla data del 28 novembre 2026 e non copiati dai titoli.",
+    "Le discrepanze tra fonti non sono appianate: undici conflitti in tabella, ciascuno con la regola per scioglierlo. «Venti misteri» è trattato come slogan, non come dato.",
+    "Le qualificazioni giuridiche sono corrette prima della pubblicazione: Bolzoni primo grado, Manesco definitivo per Civardi e non documentato per Grassi, Sali archiviazione per ignoti, Zamperoni reato federale di cessione di stupefacenti con morte conseguente."
+   ],
+   "fonti": [
+    "Revisione ricerca a0x07ie7r.md — D:/ricerche/ColdCaseLodigiano, versione finale chiusa il 28 novembre 2026 (autorità editoriale; sezioni «Che cosa stiamo contando», «Quanto è grande il buco», «Il decennio che manca», «Le discrepanze», «Nota per la redazione»)",
+    "dossier_cold_case_lodigianoPrincipale.md — schede di dettaglio; conserva la tassonomia superata, sostituita dalla revisione finale",
+    "dati/casi.csv — 20 righe, separatore punto e virgola (caso, anno, comune, tipologia, stato, persone)",
+    "Ministero dell'Interno, Registro Nazionale Cadaveri Non Identificati, aggiornamento 25/05/2009",
+    "Il Cittadino, 2 gennaio 2017, Carlo Catena, «Dieci omicidi irrisolti nel Lodigiano» — fonte a pagamento non acquisita",
+    "Il Fanfulla, quotidiano storico del Lodigiano; emeroteca della Biblioteca Laudense di Lodi, da verificare",
+    "44 voci in bibliografia, 22 senza data di pubblicazione; fonti nominate nelle schede e assenti dall'elenco"
+   ],
+   "limiti": [
+    "Nessuna sentenza è stata letta integralmente: lo stato processuale è dichiarato dalle fonti. Dedè e Zanoni hanno esito non verificato, non condanna; il nome del figlio minore degli Zanoni non è pubblicato.",
+    "La stima 15-25 è ritirata. Il range 6-12 è un ordine di grandezza costruito su ipotesi esplicite, non un dato sulla procura; il 30-60% misura la copertura dell'inchiesta.",
+    "L'articolo di Carlo Catena del 2 gennaio 2017 non è stato acquisito: il buco è doppio, perché l'elenco è a pagamento e il pezzo non è nemmeno censito in bibliografia.",
+    "Il decennio 1980-1989 vuoto è un artefatto del metodo, non un'assenza di fatti. La ricerca cercava fonti digitali e non ha usato Il Fanfulla né l'emeroteca della Biblioteca Laudense.",
+    "Il dossier principale riporta ancora la vecchia tassonomia (23 persone, 22 vicende, 14 vicende nel nucleo): la revisione finale la sostituisce con 21, 20 e 8 e fa fede.",
+    "Il numero di otto vicende del nucleo è quello dichiarato dalla revisione; la formula che lo accompagna («prime quattro classi più la sparizione anomala») non torna aritmeticamente e va letta come perimetro, non come somma.",
+    "Ventidue URL su quarantaquattro non hanno data di pubblicazione e molte sembrano slug ricostruiti: da verificare prima della pubblicazione. Livraga 2020 resta fuori dal registro, pista non verificata."
+   ],
+   "materiali": [
+    "Revisione finale in undici sezioni: il caso Sali, la provincia d'acqua, la tassonomia A-G, i cinque senza nome, i tre delitti senza colpevole, i casi con imputato, le sparizioni, le morti sotto indagine, i casi chiusi, il buco documentale e il decennio mancante.",
+    "Tabella A-G con vicende e persone per classe, tabella delle discrepanze con regola di scioglimento e tabella degli aggiornamenti da chiudere al 28 novembre 2026.",
+    "Registro in CSV con 20 righe: caso, anno, comune, tipologia, stato e numero di persone.",
+    "Elenco di 44 fonti, con 22 date mancanti, fonti nominate nelle schede e assenti in bibliografia e la fonte critica non acquisita."
+   ],
+   "correlati": [
+    "gialli-sudmilano",
+    "morti-bianche-lodi",
+    "criminalita-organizzata-sudmilano"
+   ]
+  },
+  {
+   "slug": "corpi-senza-nome-lodigiano",
+   "titolo": "Cinque corpi senza nome nel Lodigiano: quattro restituiti dall'acqua, uno su terra ferma di cui non si sa nulla",
+   "occhiello": "I cinque corpi non identificati · 1977-2011 · provincia di Lodi",
+   "data": "2026-11-28",
+   "tema": "Cronaca giudiziaria",
+   "territorio": "Provincia di Lodi",
+   "sintesi": "Cinque corpi non identificati in provincia di Lodi tra il 1977 e il 2011: quattro restituiti da fiumi o canali — l'Adda a Maleo, il Muzza a Mulazzano, il Po a Santo Stefano Lodigiano, il Lambro a Orio Litta — e uno, i resti di cascina Erratico del 2010, su terra ferma, di cui non è documentato nemmeno cosa sia stato trovato. La revisione finale chiusa il 28 novembre 2026 mette al primo posto una domanda amministrativa e non da laboratorio: «quei corpi ci sono ancora?». Maleo è in campo comune e dopo quarantanove anni i resti possono essere finiti in ossario comune; la risposta sta nei registri di seppellimento e di polizia mortuaria dei quattro cimiteri, tenuti secondo il DPR 285/1990. Solo dopo ha senso chiedere LABANOF, odontologia e isotopi di stronzio e ossigeno. Su Orio Litta la pista del serial killer è giornalistica, il regolamento di conti è l'ipotesi investigativa più accreditata e il collegamento col Pavese non è accertato; «magrebino» è una stima antropologica e il DNA «certamente prelevato» era un'inferenza, perché la banca dati nazionale non era operativa nel 2011.",
+   "punto": [
+    "Maleo, 1 ottobre 1977: un uomo riaffiora dall'Adda, età indefinita. Il Registro Nazionale Cadaveri Non Identificati lo riporta come «M N.N.», fascicolo 2734, con la stringa «campo comune quadro al nr. 8, senza notizie». Quarantanove anni senza nome, senza campagna, senza familiari; non è documentata nemmeno la causa della morte.",
+    "Mulazzano, 6 giugno 1991: il Muzza restituisce un uomo caucasico di 45 anni apparenti, un metro e settanta, corporatura robusta, capelli neri, occhi marroni, denti mancanti; il medico legale colloca la morte a pochi giorni prima ed è sepolto nel cimitero comunale. La descrizione è quasi segnaletica e non risulta mai incrociata con le denunce di scomparsa di quel periodo: «denti mancanti» è un lead odontologico. Nel 1991 il DNA non c'era, ma le impronte digitali si rilevavano di routine e l'odontologia forense era già una disciplina.",
+    "Santo Stefano Lodigiano, 20 aprile 2008: il Po, località Regona, restituisce un uomo di 55-62 anni apparenti con due cicatrici sul corpo. Diciotto anni al 28 novembre 2026, non sedici. Le cicatrici possono essere chirurgiche e un intervento lascia una cartella, un reparto, un registro: nessuno risulta aver battuto quella strada.",
+    "Lodi, cascina Erratico, 10 luglio 2010: resti umani, con data di sepoltura al cimitero, ma non è documentato se si tratti di un corpo completo, di resti sparsi o di ossa, né la causa della morte; non risultano articoli successivi al ritrovamento. È l'unico caso su terra ferma e il meno raccontato dei cinque. Il confronto con la scomparsa di Mario Dusi — undici giorni, venticinque chilometri — resta una domanda alla Procura, non un'affermazione.",
+    "Orio Litta, 1 aprile 2011: sotto il ponte del Lambro, vicino alla provinciale 234, un uomo di 20-40 anni sezionato e privo di testa e mani; l'autopsia ipotizza che sia stato dissanguato prima del sezionamento, e le ricerche dei pezzi mancanti nel fiume non danno esito. La Stampa titola sulla pista del serial killer, Il Cittadino scrive che gli inquirenti l'hanno esclusa, Il Giorno parla di regolamento di conti nel Milanese: la prima è versione giornalistica, la seconda investigativa, la terza la più accreditata. Il ritrovamento è stato accostato a un altro corpo smembrato trovato a Inverno e Monteleone, nel Pavese, nel giugno 2007, a una ventina di chilometri; il collegamento non è mai stato accertato.",
+    "Due avvertenze tecniche su Orio Litta. L'attribuzione «magrebino» è una stima antropologica con margini d'errore, non un'identità né un passaporto: costruirci sopra una pista di criminalità nordafricana è giornalisticamente fragile. E la frase «il DNA è stato certamente prelevato», presente nella scheda fino alla versione precedente, è un'inferenza e non un fatto: un'autopsia non implica una profilazione, e nel 2011 la banca dati nazionale del DNA prevista dalla legge 85/2009 non era operativa. La domanda vera è dove sia finito quel campione.",
+    "La domanda che vale più di tutte le altre viene prima di qualsiasi analisi: quei corpi ci sono ancora? Maleo è in campo comune e dopo quarantanove anni i resti possono essere stati traslati in ossario comune e commisti con altri, tanto che un'esumazione potrebbe non trovare nulla di attribuibile; lo stesso vale, con probabilità decrescente, per Mulazzano, Santo Stefano e Lodi. La risposta non sta in un laboratorio ma nei registri di seppellimento e di polizia mortuaria dei quattro cimiteri, tenuti secondo il DPR 285/1990: atti amministrativi consultabili, una richiesta e mezza giornata. È l'azione a costo più basso e resa più alta dell'inchiesta e nessuno risulta averla fatta. Solo se i resti ci sono ha senso chiedere il LABANOF dell'Università Statale di Milano, diretto da Cristina Cattaneo, e l'analisi degli isotopi di stronzio e ossigeno, che non dà un nome ma indica l'area geografica in cui una persona è cresciuta."
+   ],
+   "numeri": [
+    {
+     "v": "5",
+     "l": "corpi non identificati nel registro",
+     "n": "CSV, 5 righe «Corpo non identificato»: Maleo 1977, Mulazzano 1991, Santo Stefano Lodigiano 2008, cascina Erratico 2010, Orio Litta 2011; revisione finale, sez. «I cinque senza nome»"
+    },
+    {
+     "v": "4",
+     "l": "corpi su cinque restituiti da fiume o canale",
+     "n": "revisione finale 28/11/2026, sez. «La provincia d'acqua»: Adda, Muzza, Po, Lambro; il quinto, cascina Erratico 2010, è su terra ferma"
+    },
+    {
+     "v": "2734",
+     "l": "fascicolo del corpo di Maleo nel registro ministeriale",
+     "n": "Registro Nazionale Cadaveri Non Identificati, aggiornamento 25/05/2009, citato nella revisione finale: «M N.N.», «campo comune quadro al nr. 8, senza notizie»"
+    },
+    {
+     "v": "49",
+     "l": "anni dal ritrovamento di Maleo al 28 novembre 2026",
+     "n": "revisione finale 28/11/2026, sez. «Maleo, 1 ottobre 1977»: «Quarantanove anni»"
+    },
+    {
+     "v": "18",
+     "l": "anni del corpo di Santo Stefano Lodigiano al 28 novembre 2026",
+     "n": "revisione finale 28/11/2026, sez. «Le discrepanze»: diciotto, non sedici; il «sedici» viene da un articolo la cui data non è censita"
+    }
+   ],
+   "metodo": [
+    "Fonte editoriale finale è la revisione chiusa il 28 novembre 2026, che corregge e ritira affermazioni dei due dossier precedenti; dove i testi discordano prevale la revisione, non la scheda più vecchia.",
+    "Ogni cifra è stata ricontrollata sul CSV di 20 righe (separatore «;»): le cinque righe «Corpo non identificato» e gli anni ricalcolati alla data del 28 novembre 2026 e non copiati dai titoli.",
+    "Le tre versioni su Orio Litta sono tenute distinte per statuto — giornalistica, investigativa, più accreditata — e il collegamento col Pavese resta non accertato.",
+    "Le correzioni tecniche sono applicate prima della pubblicazione: Santo Stefano diciotto anni, «magrebino» come stima antropologica, DNA «certamente prelevato» come inferenza ritirata, banca dati nazionale non operativa nel 2011.",
+    "Le richieste a istituzioni sono formulate come domande, non come conclusioni: prima i registri di seppellimento dei quattro cimiteri, poi LABANOF, RIS e banca dati del DNA."
+   ],
+   "fonti": [
+    "Revisione ricerca a0x07ie7r.md — D:/ricerche/ColdCaseLodigiano, versione finale chiusa il 28 novembre 2026 (autorità editoriale; sezioni «La provincia d'acqua», «I cinque senza nome», «La domanda che vale più di tutte le altre», «Cosa chiedere, a chi», «Le discrepanze»)",
+    "dossier_cold_case_lodigianoPrincipale.md — schede di dettaglio dei cinque corpi, usate solo dove non in contrasto con la revisione finale",
+    "dati/casi.csv — 20 righe, separatore «;»: verifica delle cinque righe «Corpo non identificato» (1977, 1991, 2008, 2010, 2011)",
+    "Ministero dell'Interno, Registro Nazionale Cadaveri Non Identificati, aggiornamento 25/05/2009 — fonte grezza della voce «M N.N.», fascicolo 2734, per Maleo",
+    "La Stampa, 03/04/2011, «Cadavere smembrato a Lodi. Spunta la pista del serial killer»; Il Cittadino, «Orio Litta, c'è una pista per il cadavere del Lambro»; Il Giorno, ipotesi di regolamento di conti nel Milanese — tre versioni non concordate",
+    "La Provincia Pavese, per il corpo smembrato di Inverno e Monteleone del giugno 2007: collegamento con Orio Litta non accertato"
+   ],
+   "limiti": [
+    "Nessun fascicolo, verbale o registrazione è stato letto integralmente: lo stato delle indagini è quello dichiarato dalle fonti giornalistiche.",
+    "Per Maleo non è documentata nemmeno la causa della morte; per cascina Erratico non è documentato se sia stato trovato un corpo completo, resti sparsi o ossa, né la causa della morte, e non risultano articoli successivi al 10 luglio 2010.",
+    "La domanda «quei corpi ci sono ancora?» non ha risposta: i registri di seppellimento e di polizia mortuaria dei quattro cimiteri non sono stati richiesti. Il rischio di ossario comune per Maleo riguarda la conservazione dei resti, non un accertamento.",
+    "L'attribuzione «magrebino» a Orio Litta è una stima antropologica, non un'identità: non va usata per costruire una pista di criminalità nordafricana.",
+    "Il DNA «certamente prelevato» era un'inferenza e non un fatto: un'autopsia non implica profilazione; la banca dati nazionale del DNA prevista dalla legge 85/2009 non era operativa nel 2011. Resta da verificare dove sia finito il campione.",
+    "Il collegamento tra Orio Litta e il corpo di Inverno e Monteleone non è mai stato accertato; la pista del serial killer è giornalistica, il regolamento di conti è l'ipotesi investigativa più accreditata.",
+    "Il registro ministeriale è il documento del 25 maggio 2009: Erratico 2010 e Orio Litta 2011 sono successivi e non vi compaiono. È un sottoinsieme temporale, non una discrepanza.",
+    "Nella bibliografia della revisione finale ventidue voci su quarantaquattro sono senza data di pubblicazione; la citazione del corpo di Mulazzano puntava a un articolo su Orio Litta ed è stata corretta."
+   ],
+   "materiali": [
+    "Le cinque schede del registro: Maleo (Adda, 1 ottobre 1977), Mulazzano (Muzza, 6 giugno 1991), Santo Stefano Lodigiano (Po, località Regona, 20 aprile 2008), Lodi (cascina Erratico, 10 luglio 2010), Orio Litta (Lambro, 1 aprile 2011).",
+    "La domanda secca da mettere in cima a ogni richiesta: «quei corpi ci sono ancora?», con il rischio di traslazione in ossario comune e commistione per il corpo di Maleo in campo comune.",
+    "I registri di seppellimento e di polizia mortuaria dei cimiteri di Maleo, Mulazzano, Santo Stefano e Lodi, tenuti secondo il DPR 285/1990: atti amministrativi consultabili.",
+    "Gli strumenti tecnici da chiedere solo dopo: LABANOF dell'Università Statale di Milano, diretto da Cristina Cattaneo, odontologia forense, impronte digitali, isotopi di stronzio e ossigeno, banca dati del DNA — con la domanda su dove sia finito il campione di Orio Litta.",
+    "La tabella delle discrepanze della revisione finale: Orio Litta serial killer o regolamento di conti, Santo Stefano diciotto anni, corpi senza nome tre nel 2009 e cinque nel 2023 come sottoinsieme temporale.",
+    "Il confronto Dusi–cascina Erratico (undici giorni, venticinque chilometri) come domanda alla Procura di Lodi: se il profilo della persona scomparsa sia mai stato comparato con i resti."
+   ],
+   "correlati": [
+    "cold-case-lodigiano",
+    "gialli-sudmilano",
+    "morti-bianche-lodi"
+   ]
+  },
+  {
+   "slug": "sparizioni-lodigiano",
+   "titolo": "Tre sparizioni nel Lodigiano: la roggia, i venticinque chilometri e il diritto a non essere trovati",
+   "occhiello": "Le tre sparizioni del registro — provincia di Lodi",
+   "data": "2026-11-28",
+   "tema": "Cronaca giudiziaria",
+   "territorio": "Provincia di Lodi / basso Lodigiano",
+   "sintesi": "Tre sparizioni in provincia di Lodi, tre storie da non mettere nello stesso sacco. Marinella Chierichetti esce in bici il 20 agosto 2023 e la bici viene trovata in una roggia: il Muzza c'entra solo per la bonifica annunciata. Mario Dusi scompare a Codogno il 29 giugno 2010; undici giorni dopo, a Lodi, vengono trovati resti non identificati. Laura Toscani si allontana da Lodi nel maggio 2024 e può avere diritto a non essere trovata. Il registro che le raccoglie è sottostimato di un ordine di grandezza perché include solo i casi con una scheda giornalistica o un appello pubblico: la fonte da usare è la relazione annuale del Commissario straordinario del Governo per le persone scomparse.",
+   "punto": [
+    "Marinella Chierichetti, 71 anni, esce di casa il 20 agosto 2023 verso le 13,30 in bici — una vecchia Graziella blu — per andare dalla figlia, lasciando a casa occhiali, cellulare e chiavi. Il 22 agosto la bici è trovata in una roggia in località cascina Molino delle bufale, a tre chilometri da casa e in direzione opposta rispetto all'abitazione della figlia.",
+    "La bici è in una roggia profonda meno di un metro, non nel Muzza: il canale è a circa quattro chilometri, con un ponte da superare e due chilometri di sterrato, ed entra nella vicenda solo per la bonifica annunciata per fine febbraio 2024, indicata dalla famiglia come occasione per riprendere le ricerche. La domanda tecnica è come si anneghi in meno di un metro d'acqua.",
+    "Per gli inquirenti si tratterebbe di suicidio; la famiglia non ci crede e porta un elemento: un pescatore dice di aver visto la bici appoggiata lungo la strada la mattina del 21, prima che finisse nell'acqua. Le telecamere della zona non registrano. Una testimonianza che esiste solo in un articolo, processualmente, non esiste.",
+    "Mario Dusi, pensionato, esce di casa e non rientra a Codogno il 29 giugno 2010; ultimo avvistamento tra le bancarelle del mercato verso le 12,10, in un martedì. Undici giorni dopo, il 10 luglio, a Lodi vengono trovati resti umani non identificati a cascina Erratico: venticinque chilometri. Non c'è alcun elemento per dire che quelle ossa siano di Dusi; va chiesto se i due profili siano mai stati comparati.",
+    "Sulla scomparsa di Dusi non c'è un procedimento penale: è una scomparsa, non un reato. Al 28 novembre 2026 resta da verificare se sia stata presentata istanza di morte presunta ex art. 58 c.c. e se il martedì fosse giorno di mercato a Codogno.",
+    "Laura Toscani, 38 anni, si allontana da Lodi nel maggio 2024 senza cellulare né documenti e ha bisogno di una terapia quotidiana. Secondo la segnalazione a «Chi l'ha visto?» del febbraio 2025 a giugno era a Roma e potrebbe essersi spostata a Pisa o Napoli. Se è viva e si è allontanata volontariamente, ha diritto a non essere trovata: inserirla in un registro di misteri criminali può essere una violazione della riservatezza, non un servizio.",
+    "Il registro è sottostimato di un ordine di grandezza perché considera solo i casi con una scheda giornalistica o un appello pubblico. La fonte corretta è la relazione annuale del Commissario straordinario del Governo per le persone scomparse, che dà dati provinciali su denunce, rintracci e cadaveri non identificati; da aggiungere Penelope Lombardia e l'archivio di «Chi l'ha visto?» filtrato per provincia. Manca del tutto la categoria delle sparizioni di stranieri nel Lodigiano tra il 1990 e il 2011, mai denunciate perché nessuno aveva titolo per denunciarle."
+   ],
+   "numeri": [
+    {
+     "v": "11",
+     "l": "giorni tra la scomparsa di Mario Dusi e il ritrovamento dei resti di cascina Erratico",
+     "n": "revisione finale 28/11/2026, sez. «Le sparizioni» e «Aggiornamenti da chiudere»: 29 giugno 2010 → 10 luglio 2010"
+    },
+    {
+     "v": "25",
+     "l": "chilometri tra Codogno e Lodi nel confronto Dusi–Erratico",
+     "n": "revisione finale 28/11/2026, sez. «Le sparizioni»: «undici giorni, venticinque chilometri»"
+    },
+    {
+     "v": "3",
+     "l": "sparizioni nel registro, classe E della tassonomia A-G",
+     "n": "revisione finale 28/11/2026, sez. «Che cosa stiamo contando»: 3 vicende, 3 persone"
+    },
+    {
+     "v": "10",
+     "l": "anni per l'istanza di morte presunta ex art. 58 c.c. (caso Dusi)",
+     "n": "revisione finale 28/11/2026, sez. «Aggiornamenti da chiudere al 28 novembre 2026»"
+    },
+    {
+     "v": "1",
+     "l": "metro: la roggia in cui è stata trovata la bici è profonda meno di un metro",
+     "n": "revisione finale 28/11/2026, sez. «Le sparizioni»: «Il canale è profondo meno di un metro»"
+    }
+   ],
+   "metodo": [
+    "Fonte editoriale finale è la revisione del 28 novembre 2026, che corregge e ritira affermazioni dei due dossier precedenti; dove i testi discordano prevale la revisione, non la scheda più vecchia.",
+    "Ogni cifra è stata ricontrollata sul testo sorgente: la tassonomia A-G e i conteggi nella revisione finale, le tipologie nel CSV di 20 righe. Nessun dato assente dai file è stato aggiunto.",
+    "Le tre sparizioni sono tenute distinte per statuto: Chierichetti è la sparizione anomala del nucleo, Dusi non ha un procedimento penale, Toscani può avere diritto alla riservatezza.",
+    "Le richieste a istituzioni sono formulate come domande, non come conclusioni: comparazione del profilo Dusi con i resti di Erratico, esito della bonifica del Muzza, verifica delle segnalazioni su Toscani con tutela della riservatezza.",
+    "Il finding sulla sottostima del registro è presentato come problema di copertura della ricerca, non come dato sulla procura o sulle forze dell'ordine."
+   ],
+   "fonti": [
+    "Revisione ricerca a0x07ie7r.md — «L'acqua non restituisce i nomi», inchiesta chiusa il 28 novembre 2026: sezioni «Le sparizioni», «Che cosa stiamo contando», «Quanto è grande il buco», «Il decennio che manca», «Cosa chiedere, a chi», «Aggiornamenti da chiudere al 28 novembre 2026», «Le discrepanze».",
+    "dossier_cold_case_lodigianoPrincipale.md — schede di dettaglio di Chierichetti, Dusi e Toscani, usate solo dove non in contrasto con la revisione finale.",
+    "dati/casi.csv — 20 righe, separatore «;»: verifica delle tre righe «Sparizione» (Dusi 2010, Chierichetti 2023, Toscani 2024).",
+    "Il Cittadino, 27/06/2013, «Appello per Dusi su Chi l'ha visto?»; «Chi l'ha visto?», appello della figlia di Mario Dusi, 2023; Corriere Milano, 11/02/2024, «Lodi, Marinella Chierichetti scomparsa da sei mesi»; Fanpage, «Marinella Chierichetti sparita da oltre un anno» e «Chi è Laura Toscani, la donna scomparsa da Lodi da fine maggio».",
+    "Ministero dell'Interno, Registro Nazionale Cadaveri Non Identificati — per il contesto del ritrovamento di cascina Erratico del 10 luglio 2010."
+   ],
+   "limiti": [
+    "Nessuna sentenza, verbale o fascicolo è stato letto integralmente: lo stato processuale indicato è quello dichiarato dalle fonti giornalistiche.",
+    "Per Chierichetti l'esito della bonifica del Muzza annunciata per fine febbraio 2024 non risulta documentato, e la testimonianza del pescatore esiste solo in un articolo: va messa a verbale per esistere processualmente.",
+    "Per Dusi non è documentato se il martedì fosse giorno di mercato a Codogno, né se sia stata presentata l'istanza di morte presunta ex art. 58 c.c.",
+    "Il confronto Dusi–cascina Erratico è una domanda, non un'affermazione: nessun elemento consente di dire che i resti siano di Mario Dusi.",
+    "Per Toscani non risultano segnalazioni verificate né un rintraccio disposto dalla Procura con tutela della riservatezza; la lettera da un detenuto del carcere di Bologna del novembre 2024 è un lead non riscontrato e non va accostata a ipotesi di coinvolgimento criminale.",
+    "I dati provinciali del Commissario straordinario per le persone scomparse non sono stati ancora acquisiti: la sottostima del registro è un finding sul metodo, non una quantificazione del fenomeno.",
+    "Nella bibliografia della revisione finale ventidue voci su quarantaquattro sono senza data di pubblicazione, e la segnalazione su Laura Toscani del febbraio 2025 è richiamata nel testo ma non censita."
+   ],
+   "materiali": [
+    "Tabella A-G della revisione finale: 20 vicende, 21 persone; classe E (sparizioni) 3 vicende e 3 persone; nucleo del mistero 8 vicende.",
+    "Mappa dei tre luoghi: Zelo Buon Persico (roggia, località cascina Molino delle bufale), Codogno (bancarelle del mercato), Lodi (cascina Erratico, 10 luglio 2010).",
+    "Domande da mettere a verbale alla Procura di Lodi: comparazione del profilo Dusi con i resti di Erratico, esito della bonifica del Muzza, verifica delle segnalazioni su Laura Toscani con tutela della riservatezza.",
+    "Relazione annuale del Commissario straordinario del Governo per le persone scomparse, da richiedere per i dati provinciali su denunce, rintracci e cadaveri non identificati.",
+    "Penelope Lombardia e archivio di «Chi l'ha visto?» filtrato per provincia, da integrare; da censire a parte le sparizioni di stranieri nel Lodigiano 1990-2011."
+   ],
+   "correlati": [
+    "cold-case-lodigiano",
+    "gialli-sudmilano",
+    "reati-donne-sudmilano"
+   ]
   }
  ],
  "articoli": [
