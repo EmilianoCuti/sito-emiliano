@@ -1,6 +1,66 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-02-1800",
+      "data": "2026-12-02",
+      "ora": "18:00",
+      "finestra": "14:00-18:00",
+      "voci": [
+        {
+          "testo": "I fondi monetari statunitensi hanno raggiunto un nuovo record: oltre 8,5 trilioni di dollari gestiti, una cifra che conferma la crescita accelerata del settore grazie a rendimenti ancora elevati che attirano i capitali.",
+          "ora": "15:30",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "La temuta testimonianza del CEO della Nvidia, Huang Renxun, ha pesato sul mercato: l'azienda crolla del 2,1% e bastano i titoli del tech americano — Anthropic, CoreWeave, Nebius, Seagate, Western Digital, AMD, Intel, tra gli altri — per attestarsi fino a -5,2%. GitLab sale al 23%, il massimo dal settembre; S&P 500 -0,18%, Dow +0,03%, Nasdaq -0,48%, Nasdaq 100 -0,5%.",
+          "ora": "14:41",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "CoreWeave accelera la vendita di 4,3 miliardi di dollari di debito non garantito, ricevendo ordini più del doppio della dimensione del progetto: una prova della capacità di finanziare la propria espansione di calcolo, anche se è un segno che il debito pesa.",
+          "ora": "16:57",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "I depositi di gas in Europa sono crollati a soli 64,5% dell'occupazione, il 10,5 punto percentuale in meno da fine ottobre: è la velocità di consumo più alta dei dieci anni. Se il freddo prolungano, i prezzi TTF potrebbero superare il 100 euro.",
+          "ora": "15:45",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "La Commissione europea presenta un regolamento, mercoledì, per rileggere la strategia energetica: gli Stati membri potranno gestire liberamente i propri stock di gas, mentre le infrastrutture sono minacciate da attacchi e minacce informatiche.",
+          "ora": "15:07",
+          "fonte": "Le Monde Eco"
+        },
+        {
+          "testo": "BlackRock lancia tre nuove strategie su una nuova civetta di exchange-traded interval fund, per lasciare più spazio ai mercati privati e ampliare l'accesso ai prodotti ibridi.",
+          "ora": "15:07",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "Jeffrey Dean, ex tecnico capo di Google, alza 1,2 miliardi di dollari per l'azienda di intelligenza artificiale Discovery Loop, che i investitori considerano potenzialmente l'azienda più preziosa del mondo.",
+          "ora": "15:01",
+          "fonte": "FT Markets"
+        },
+        {
+          "testo": "Il FTSE 100 inglese ha superato per cinque anni lo S&P 500 e il Nasdaq 100, grazie a rendimenti dividendali alti e a un peso minore nella tecnologia.",
+          "ora": "17:06",
+          "fonte": "FT Companies"
+        }
+      ],
+      "sintesi": "Mercato aperto: S&P 500 -0,18%, Nasdaq -0,48%, Nasdaq 100 -0,5%, mentre FTSE 100 domina i cinque anni in tecnologia. (17:06, FT Companies)",
+      "prospettiva": "Tenere d'occhio l'inverno europeo e il gas: un freddo prolungato può spingere TTF oltre i 100 euro; la domanda di LNG rimane alta per via dei conflitti nel Golfo. (15:45, Wallstreetcn)",
+      "fonti": [
+        "Bloomberg Markets",
+        "Wallstreetcn",
+        "Bloomberg Tech",
+        "Le Monde Eco",
+        "CNBC Markets",
+        "FT Markets",
+        "FT Companies"
+      ],
+      "testo": "📌 FINANZA OGGI — 02 dicembre 2026, 17:08 (CEST) — finestra 14:00-18:00\n\n• I fondi monetari statunitensi hanno raggiunto un nuovo record: oltre 8,5 trilioni di dollari gestiti, una cifra che conferma la crescita accelerata del settore grazie a rendimenti ancora elevati che attirano i capitali. (15:30, Bloomberg Markets)\n\n• La temuta testimonianza del CEO della Nvidia, Huang Renxun, ha pesato sul mercato: l'azienda crolla del 2,1% e bastano i titoli del tech americano — Anthropic, CoreWeave, Nebius, Seagate, Western Digital, AMD, Intel, tra gli altri — per attestarsi fino a -5,2%. GitLab sale al 23%, il massimo dal settembre; S&P 500 -0,18%, Dow +0,03%, Nasdaq -0,48%, Nasdaq 100 -0,5%. (14:41, Wallstreetcn)\n\n• CoreWeave accelera la vendita di 4,3 miliardi di dollari di debito non garantito, ricevendo ordini più del doppio della dimensione del progetto: una prova della capacità di finanziare la propria espansione di calcolo, anche se è un segno che il debito pesa. (16:57, Bloomberg Tech)\n\n• I depositi di gas in Europa sono crollati a soli 64,5% dell'occupazione, il 10,5 punto percentuale in meno da fine ottobre: è la velocità di consumo più alta dei dieci anni. Se il freddo prolungano, i prezzi TTF potrebbero superare il 100 euro. (15:45, Wallstreetcn)\n\n• La Commissione europea presenta un regolamento, mercoledì, per rileggere la strategia energetica: gli Stati membri potranno gestire liberamente i propri stock di gas, mentre le infrastrutture sono minacciate da attacchi e minacce informatiche. (15:07, Le Monde Eco)\n\n• BlackRock lancia tre nuove strategie su una nuova civetta di exchange-traded interval fund, per lasciare più spazio ai mercati privati e ampliare l'accesso ai prodotti ibridi. (15:07, CNBC Markets)\n\n• Jeffrey Dean, ex tecnico capo di Google, alza 1,2 miliardi di dollari per l'azienda di intelligenza artificiale Discovery Loop, che i investitori considerano potenzialmente l'azienda più preziosa del mondo. (15:01, FT Markets)\n\n• Il FTSE 100 inglese ha superato per cinque anni lo S&P 500 e il Nasdaq 100, grazie a rendimenti dividendali alti e a un peso minore nella tecnologia. (17:06, FT Companies)\n\n📊 SINTESI MERCATO\n• Mercato aperto: S&P 500 -0,18%, Nasdaq -0,48%, Nasdaq 100 -0,5%, mentre FTSE 100 domina i cinque anni in tecnologia. (17:06, FT Companies)\n\n🔮 PROSPETTIVA\n• Tenere d'occhio l'inverno europeo e il gas: un freddo prolungato può spingere TTF oltre i 100 euro; la domanda di LNG rimane alta per via dei conflitti nel Golfo. (15:45, Wallstreetcn)\n\n— Fonti: Bloomberg Markets, Wallstreetcn, Bloomberg Tech, Le Monde Eco, CNBC Markets, FT Markets, FT Companies"
+    },
+    {
       "slug": "2026-12-02-1418",
       "data": "2026-12-02",
       "ora": "14:18",
