@@ -1,6 +1,60 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-02-1418",
+      "data": "2026-12-02",
+      "ora": "14:18",
+      "finestra": "14:00-18:00",
+      "voci": [
+        {
+          "testo": "Il rebound statunitense incontra la resistenza: S&P 500 manda a recapitare su 7.477-7.500, colloquio con la media 200 giorni, mentre il 10-anni USA sale oltre il 5% e il dollaro raggiunge il massimo in 21 mesi. Le spread CDS delle grandi tech restano stagne e non confermano il rebound.",
+          "ora": "14:15",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Ford sospende la produzione di monopasto a Cologne: fino a giugno 2028, circa 2.300 posti di lavoro, spese speciali di 2,2 miliardi di dollari previste. La filiale europea ha perso da oltre dieci anni e la produzione attuale ha un'utilizzazione al 22%.",
+          "ora": "14:15",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Nvidia: Jensen Huang, il CEO, ammette davanti a una commissione che i chip sono stati inviati a Cina, con reazione delle parlamentari americane. L'azienda nega di vendere processori a clienti sospettati di abuso.",
+          "ora": "14:14",
+          "fonte": "CNBC"
+        },
+        {
+          "testo": "Vancity, la banca canadese, registra un incremento quasi di 600 milioni di dollari del financing trimestrale, rafforzando il supporto alle famiglie e alle imprese del Nordovest del paese.",
+          "ora": "14:00",
+          "fonte": "Business Insider"
+        },
+        {
+          "testo": "Commerzbank: l'attivista italiano, contro l'espansione di mandati doppi, chiede rigore al board della banca tedesca. La supervisione europea potrebbe mettere da parte le nomine.",
+          "ora": "14:09",
+          "fonte": "FAZ Finanzen"
+        },
+        {
+          "testo": "Anthropic amplia il patto con AWS: nuovi strumenti per l'agentic AI e i modelli Claude nei data center dei clienti, per accelerare l'adozione di intelligenza artificiale aziendale.",
+          "ora": "14:06",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Shanghai: Jiuxiao, 7.335.708 partecipazioni (1,0% del totale) in un volume di 273 milioni di yuan. La società ha pagato con prezzo massimo 41,80 yuan al titolo.",
+          "ora": "14:01",
+          "fonte": "经济观察网"
+        }
+      ],
+      "sintesi": "Mercati aperti: Dow, S&P 500 e Nasdaq in evoluzione. Il 10-year US Treasury yield > 5% e il dollaro a 21 mesi di massimo; le spread creditizia non confermano il rebound tra le azioni.",
+      "prospettiva": "Si segue il test a 7.500 punti del S&P 500, la linea delle esportazioni usa ai vertici della Cina, e il rafforzamento del credito bancario statunitense e europeo. La prossima ora verra inseguite le dichiarazioni del Federal Reserve e gli ordini dei governi europei sulle tariffe.",
+      "fonti": [
+        "Wallstreetcn",
+        "CNBC",
+        "Business Insider",
+        "FAZ Finanzen",
+        "Bloomberg Tech",
+        "经济观察网"
+      ],
+      "testo": "📌 FINANZA OGGI — 02 dicembre 2026, 14:18 (CEST) — finestra 14:00-18:00\n\n• Il rebound statunitense incontra la resistenza: S&P 500 manda a recapitare su 7.477-7.500, colloquio con la media 200 giorni, mentre il 10-anni USA sale oltre il 5% e il dollaro raggiunge il massimo in 21 mesi. Le spread CDS delle grandi tech restano stagne e non confermano il rebound. (14:15, Wallstreetcn)\n\n• Ford sospende la produzione di monopasto a Cologne: fino a giugno 2028, circa 2.300 posti di lavoro, spese speciali di 2,2 miliardi di dollari previste. La filiale europea ha perso da oltre dieci anni e la produzione attuale ha un'utilizzazione al 22%. (14:15, Wallstreetcn)\n\n• Nvidia: Jensen Huang, il CEO, ammette davanti a una commissione che i chip sono stati inviati a Cina, con reazione delle parlamentari americane. L'azienda nega di vendere processori a clienti sospettati di abuso. (14:14, CNBC)\n\n• Vancity, la banca canadese, registra un incremento quasi di 600 milioni di dollari del financing trimestrale, rafforzando il supporto alle famiglie e alle imprese del Nordovest del paese. (14:00, Business Insider)\n\n• Commerzbank: l'attivista italiano, contro l'espansione di mandati doppi, chiede rigore al board della banca tedesca. La supervisione europea potrebbe mettere da parte le nomine. (14:09, FAZ Finanzen)\n\n• Anthropic amplia il patto con AWS: nuovi strumenti per l'agentic AI e i modelli Claude nei data center dei clienti, per accelerare l'adozione di intelligenza artificiale aziendale. (14:06, Bloomberg Tech)\n\n• Shanghai: Jiuxiao, 7.335.708 partecipazioni (1,0% del totale) in un volume di 273 milioni di yuan. La società ha pagato con prezzo massimo 41,80 yuan al titolo. (14:01, 经济观察网)\n\n📊 SINTESI MERCATO\n• Mercati aperti: Dow, S&P 500 e Nasdaq in evoluzione. Il 10-year US Treasury yield > 5% e il dollaro a 21 mesi di massimo; le spread creditizia non confermano il rebound tra le azioni.\n\n🔮 PROSPETTIVA\n• Si segue il test a 7.500 punti del S&P 500, la linea delle esportazioni usa ai vertici della Cina, e il rafforzamento del credito bancario statunitense e europeo. La prossima ora verra inseguite le dichiarazioni del Federal Reserve e gli ordini dei governi europei sulle tariffe.\n\n— Fonti: Wallstreetcn, CNBC, Business Insider, FAZ Finanzen, Bloomberg Tech, 经济观察网"
+    },
+    {
       "slug": "2026-12-01-1800",
       "data": "2026-12-01",
       "ora": "18:00",
