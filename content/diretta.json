@@ -1,6 +1,70 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-03-1800",
+      "data": "2026-12-03",
+      "ora": "18:00",
+      "finestra": "14:00-18:00",
+      "voci": [
+        {
+          "testo": "Aggiornamento cripto: il Bitcoin crolla fino al 14% a 51.085 dollari, minimo da settembre 2024 e calo giornaliero peggiore dal fallimento di FTX del 2022; la capitalizzazione globale delle criptovalute scende sotto i 2.000 miliardi di dollari, con circa 2.000 miliardi evaporati in 24 ore e 18,6 miliardi di posizioni liquidate, quasi tutte al rialzo.",
+          "ora": "16:11",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Panico crittografia quantistica: OpenAI, Anthropic, Microsoft e le agenzie di intelligence statunitensi chiedono un passaggio urgente alla crittografia post-quantistica contro i rischi dell'IA; i titoli del quantum computing volano (Quantum X Labs +212%, D-Wave e Quantinuum fino al +33%) e la cybersicurezza vola (CrowdStrike, Palo Alto Networks e Okta oltre il +11%), mentre le cripto crollano.",
+          "ora": "16:57",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Oro in rally: il metallo prezioso guadagna quasi il 3% trainato dal crollo del Bitcoin e dai timori sulla tenuta dei sistemi di crittografia attuali.",
+          "ora": "16:51",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "Treasury USA: i rendimenti tornano a salire con il rimbalzo dei titoli tecnologici, che riduce la domanda di beni rifugio; gli investitori guardano ai dati macro in vista della Federal Reserve.",
+          "ora": "17:25",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Credito privato in tensione: Cliffwater limita i riscatti del suo fondo principale per il quarto trimestre consecutivo, dopo che gli investitori hanno chiesto di uscire per circa il 15% del valore.",
+          "ora": "16:12",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Nvidia al Congresso: il CEO Jensen Huang ammette che è \"possibile\" che alcuni chip siano stati deviati verso la Cina, in un'audizione bipartisan che mette in crisi la credibilità del gruppo sul controllo delle esportazioni.",
+          "ora": "15:49",
+          "fonte": "Axios"
+        },
+        {
+          "testo": "Salesforce crolla: il titolo precipita dopo previsioni che non convincono gli investitori sulle prospettive del gruppo software.",
+          "ora": "15:48",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Francia: le obbligazioni di Stato si riprendono dopo l'impennata nei sondaggi del candidato presidenziale di destra Lisnard, che alimenta la speranza di evitare un ballottaggio Le Pen-Mélenchon.",
+          "ora": "16:04",
+          "fonte": "FT Markets"
+        },
+        {
+          "testo": "Trump Media: Coinbase e Blockchain.com prestano 450 milioni di dollari tramite affiliate per aiutare la società a ripagare il debito legato alla sua scommessa sul Bitcoin.",
+          "ora": "16:13",
+          "fonte": "CNBC Markets"
+        }
+      ],
+      "sintesi": "Wall Street negativa nella finestra, con il Dow Jones in calo di quasi lo 0,8% e Nasdaq e S&P 500 in rosso; oro e titoli di cybersicurezza sono i più premiati della giornata, le criptovalute i più penalizzati.",
+      "prospettiva": "Occhi puntati sulla Federal Reserve del 9 dicembre e sui prossimi dati macro USA; sul fronte cripto, i 40.000 dollari sono il prossimo supporto chiave per il Bitcoin.",
+      "fonti": [
+        "Wallstreetcn",
+        "Bloomberg Tech",
+        "CNBC Markets",
+        "Bloomberg Markets",
+        "Axios",
+        "FT Markets"
+      ],
+      "testo": "📌 FINANZA OGGI — 3 dicembre 2026, ore 18:30 CET — finestra 14:00-18:00 UTC, pari alle 15:00-19:00 in Italia\n\n• Aggiornamento cripto: il Bitcoin crolla fino al 14% a 51.085 dollari, minimo da settembre 2024 e calo giornaliero peggiore dal fallimento di FTX del 2022; la capitalizzazione globale delle criptovalute scende sotto i 2.000 miliardi di dollari, con circa 2.000 miliardi evaporati in 24 ore e 18,6 miliardi di posizioni liquidate, quasi tutte al rialzo. (16:11, Wallstreetcn)\n\n• Panico crittografia quantistica: OpenAI, Anthropic, Microsoft e le agenzie di intelligence statunitensi chiedono un passaggio urgente alla crittografia post-quantistica contro i rischi dell'IA; i titoli del quantum computing volano (Quantum X Labs +212%, D-Wave e Quantinuum fino al +33%) e la cybersicurezza vola (CrowdStrike, Palo Alto Networks e Okta oltre il +11%), mentre le cripto crollano. (16:57, Bloomberg Tech)\n\n• Oro in rally: il metallo prezioso guadagna quasi il 3% trainato dal crollo del Bitcoin e dai timori sulla tenuta dei sistemi di crittografia attuali. (16:51, CNBC Markets)\n\n• Treasury USA: i rendimenti tornano a salire con il rimbalzo dei titoli tecnologici, che riduce la domanda di beni rifugio; gli investitori guardano ai dati macro in vista della Federal Reserve. (17:25, Bloomberg Markets)\n\n• Credito privato in tensione: Cliffwater limita i riscatti del suo fondo principale per il quarto trimestre consecutivo, dopo che gli investitori hanno chiesto di uscire per circa il 15% del valore. (16:12, Bloomberg Markets)\n\n• Nvidia al Congresso: il CEO Jensen Huang ammette che è \"possibile\" che alcuni chip siano stati deviati verso la Cina, in un'audizione bipartisan che mette in crisi la credibilità del gruppo sul controllo delle esportazioni. (15:49, Axios)\n\n• Salesforce crolla: il titolo precipita dopo previsioni che non convincono gli investitori sulle prospettive del gruppo software. (15:48, Bloomberg Tech)\n\n• Francia: le obbligazioni di Stato si riprendono dopo l'impennata nei sondaggi del candidato presidenziale di destra Lisnard, che alimenta la speranza di evitare un ballottaggio Le Pen-Mélenchon. (16:04, FT Markets)\n\n• Trump Media: Coinbase e Blockchain.com prestano 450 milioni di dollari tramite affiliate per aiutare la società a ripagare il debito legato alla sua scommessa sul Bitcoin. (16:13, CNBC Markets)\n\n📊 SINTESI MERCATO\n• Wall Street negativa nella finestra, con il Dow Jones in calo di quasi lo 0,8% e Nasdaq e S&P 500 in rosso; oro e titoli di cybersicurezza sono i più premiati della giornata, le criptovalute i più penalizzati.\n\n🔮 PROSPETTIVA\n• Occhi puntati sulla Federal Reserve del 9 dicembre e sui prossimi dati macro USA; sul fronte cripto, i 40.000 dollari sono il prossimo supporto chiave per il Bitcoin.\n\n— Fonti: Wallstreetcn, Bloomberg Tech, CNBC Markets, Bloomberg Markets, Axios, FT Markets"
+    },
+    {
       "slug": "2026-12-03-1400",
       "data": "2026-12-03",
       "ora": "14:00",
