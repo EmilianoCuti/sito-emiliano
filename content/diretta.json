@@ -1,6 +1,55 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-06-1400",
+      "data": "2026-12-06",
+      "ora": "14:00",
+      "finestra": "10:00-14:00",
+      "voci": [
+        {
+          "testo": "La Borsa di New York e il Nasdaq introdurranno la negoziazione per 23 ore al giorno, cinque giorni alla settimana. È un cambiamento strutturale per le due principali piazze azionarie statunitensi",
+          "ora": "10:00",
+          "fonte": "NYT Business"
+        },
+        {
+          "testo": "Settimana densa per banche centrali e dati: il 10 dicembre sono in calendario la decisione della Federal Reserve e l'inflazione statunitense di novembre, con decisioni anche in Australia, Nuova Zelanda, Canada e Svizzera, oltre a commercio estero, prezzi e dati finanziari cinesi. L'intervallo attuale della Federal Reserve è 3,75-4,00%, con un aumento di 25 punti base descritto come ampiamente atteso e la possibilità di 50 punti base in crescita secondo il calendario riportato",
+          "ora": "10:38",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "La Commissione cinese per la regolamentazione dei titoli riferisce i progressi dell'azione speciale sulla governance societaria avviata ad aprile: attenzione a società e persone chiave, come amministratori indipendenti e segretari del consiglio, verifiche dei comitati di revisione e recupero delle remunerazioni irregolari dei dirigenti. Il 27 novembre il Consiglio di Stato aveva indicato un rafforzamento della vigilanza sull'intera catena del mercato dei capitali",
+          "ora": "10:15",
+          "fonte": "Eastmoney"
+        },
+        {
+          "testo": "Sul futuro dell'euro, l'economista Jean-Paul Pollin sostiene, in una tribuna, che invece di contestarne l'esistenza o la gestione sia preferibile completarne l'architettura: correggere le falle originarie della zona euro con fondi comuni di investimento e una vera unione dei mercati dei capitali",
+          "ora": "10:00",
+          "fonte": "Le Monde Eco"
+        },
+        {
+          "testo": "OpenAI e Anthropic dichiarano di accelerare gli sforzi per prevenire attacchi alla crittografia: i loro ricercatori, in test separati su modelli non ancora rilasciati, hanno trovato debolezze in parte della crittografia che protegge internet. Nel sommario disponibile non ci sono cifre su costi, perdite o contromisure già adottate",
+          "ora": "10:24",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "Il comandante del Comando Pacifico degli Stati Uniti, Samuel Paparo, conferma che la Cina ha usato per la prima volta un'arma spaziale, secondo quanto riportato sabato nel corso di un evento. Reuters, venerdì, aveva citato tre fonti secondo cui a ottobre la Cina avrebbe tentato di intercettare un missile lanciato da terra con un'arma partita da un satellite in orbita",
+          "ora": "10:28",
+          "fonte": "RFI Chinese"
+        }
+      ],
+      "sintesi": "Domenica 6 dicembre, borse chiuse e nessuna sessione attiva nella finestra: i fatti citati descrivono decisioni, calendari e proposte, non movimenti di Borsa di oggi. Il segnale principale è l'agenda macro della prossima settimana.",
+      "prospettiva": "Da seguire il 10 dicembre la decisione della Federal Reserve e l'inflazione statunitense, l'11 dicembre la scadenza dei finanziamenti temporanei negli Stati Uniti e, da lunedì, l'avvio della negoziazione a 23 ore negli Stati Uniti.",
+      "fonti": [
+        "NYT Business",
+        "Wallstreetcn",
+        "Eastmoney",
+        "Le Monde Eco",
+        "CNBC Markets",
+        "RFI Chinese"
+      ],
+      "testo": "📌 FINANZA OGGI — 6 dicembre 2026, 11:53 (CET) — finestra 10:00-14:00 UTC, cioè 11:00-15:00 in Italia\n\n• La Borsa di New York e il Nasdaq introdurranno la negoziazione per 23 ore al giorno, cinque giorni alla settimana. È un cambiamento strutturale per le due principali piazze azionarie statunitensi (10:00, NYT Business)\n\n• Settimana densa per banche centrali e dati: il 10 dicembre sono in calendario la decisione della Federal Reserve e l'inflazione statunitense di novembre, con decisioni anche in Australia, Nuova Zelanda, Canada e Svizzera, oltre a commercio estero, prezzi e dati finanziari cinesi. L'intervallo attuale della Federal Reserve è 3,75-4,00%, con un aumento di 25 punti base descritto come ampiamente atteso e la possibilità di 50 punti base in crescita secondo il calendario riportato (10:38, Wallstreetcn)\n\n• La Commissione cinese per la regolamentazione dei titoli riferisce i progressi dell'azione speciale sulla governance societaria avviata ad aprile: attenzione a società e persone chiave, come amministratori indipendenti e segretari del consiglio, verifiche dei comitati di revisione e recupero delle remunerazioni irregolari dei dirigenti. Il 27 novembre il Consiglio di Stato aveva indicato un rafforzamento della vigilanza sull'intera catena del mercato dei capitali (10:15, Eastmoney)\n\n• Sul futuro dell'euro, l'economista Jean-Paul Pollin sostiene, in una tribuna, che invece di contestarne l'esistenza o la gestione sia preferibile completarne l'architettura: correggere le falle originarie della zona euro con fondi comuni di investimento e una vera unione dei mercati dei capitali (10:00, Le Monde Eco)\n\n• OpenAI e Anthropic dichiarano di accelerare gli sforzi per prevenire attacchi alla crittografia: i loro ricercatori, in test separati su modelli non ancora rilasciati, hanno trovato debolezze in parte della crittografia che protegge internet. Nel sommario disponibile non ci sono cifre su costi, perdite o contromisure già adottate (10:24, CNBC Markets)\n\n• Il comandante del Comando Pacifico degli Stati Uniti, Samuel Paparo, conferma che la Cina ha usato per la prima volta un'arma spaziale, secondo quanto riportato sabato nel corso di un evento. Reuters, venerdì, aveva citato tre fonti secondo cui a ottobre la Cina avrebbe tentato di intercettare un missile lanciato da terra con un'arma partita da un satellite in orbita (10:28, RFI Chinese)\n\n📊 SINTESI MERCATO\n• Domenica 6 dicembre, borse chiuse e nessuna sessione attiva nella finestra: i fatti citati descrivono decisioni, calendari e proposte, non movimenti di Borsa di oggi. Il segnale principale è l'agenda macro della prossima settimana.\n\n🔮 PROSPETTIVA\n• Da seguire il 10 dicembre la decisione della Federal Reserve e l'inflazione statunitense, l'11 dicembre la scadenza dei finanziamenti temporanei negli Stati Uniti e, da lunedì, l'avvio della negoziazione a 23 ore negli Stati Uniti.\n\n— Fonti: NYT Business, Wallstreetcn, Eastmoney, Le Monde Eco, CNBC Markets, RFI Chinese"
+    },
+    {
       "slug": "2026-12-04-1800",
       "data": "2026-12-04",
       "ora": "18:00",
