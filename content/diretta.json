@@ -1,6 +1,66 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-08-1400",
+      "data": "2026-12-08",
+      "ora": "14:00",
+      "finestra": "10:00-14:00",
+      "voci": [
+        {
+          "testo": "Aggiornamento Federal Reserve: atteso giovedì un rialzo di 25 punti base, secondo in tre mesi; i contratti a termine danno oltre il 50% di probabilità a un nuovo rialzo a gennaio e un altro entro aprile. L'inflazione di fondo è al 3,6% annuo sui tre mesi a ottobre, dal 3,3% annuo sui dodici mesi",
+          "ora": "12:53",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Europa: FTSE 100 al nuovo massimo storico e Stoxx 600 a +0,45%, con guadagni diffusi; giù British American Tobacco su aggiornamento deludente e i supermercati su volumi pre-natalizi deboli",
+          "ora": "13:44",
+          "fonte": "Guardian Business"
+        },
+        {
+          "testo": "Bank of America: il mercato comincia a percepire il picco del ciclo di investimenti in conto capitale dell'intelligenza artificiale più vicino del previsto; Sebastian Raedler, capo della strategia europea, indica rotazione verso titoli difensivi penalizzati",
+          "ora": "11:06",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Trafigura: utili record per la società svizzera di negoziazione di energia e metalli, con fino a 8 miliardi di dollari destinati ai negoziatori, in seguito alla volatilità alimentata dal conflitto in Medio Oriente",
+          "ora": "10:59",
+          "fonte": "FT Markets"
+        },
+        {
+          "testo": "New York: Zohran Mamdani propone oltre 8 miliardi di dollari l'anno di nuove imposte su redditi più alti e società più redditizie; aliquota personale +2 punti percentuali per redditi da 1 a 2,5 milioni di dollari e +3 oltre, massima dal 3,876% al 6,876%",
+          "ora": "12:23",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Stati Uniti: Trump minaccia taglio degli aiuti militari all'Ucraina e ritiro delle truppe dall'estero se il Congresso non evita l'arresto delle attività governative con un accordo di finanziamento",
+          "ora": "13:12",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "Cina: dopo la corsa alle funzioni di guida intelligente incluse nel prezzo, XPeng prevede un abbonamento dal secondo trimestre 2027 per i nuovi acquirenti; BMW, per la iX3 in Cina, include tre anni di navigazione urbana, poi 4.999 yuan l'anno; Nio incassa già abbonamenti sull'usato",
+          "ora": "12:56",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Difesa europea: uno studio Sipri mostra i produttori di armi del continente meglio di molti concorrenti internazionali, con la crescita più sostenuta nei Paesi nordici dopo la rivalutazione della minaccia russa",
+          "ora": "10:03",
+          "fonte": "Le Monde Eco"
+        }
+      ],
+      "sintesi": "Europa in rialzo con il FTSE 100 al massimo storico e lo Stoxx 600 a +0,45%; aggiornamento rispetto al mattino per i contratti a termine statunitensi, in rialzo con Nvidia che estende il rimbalzo dopo quattro sedute di vendite.",
+      "prospettiva": "Da seguire la decisione della Federal Reserve e le indicazioni su gennaio e aprile, la tenuta dei massimi europei e la rotazione verso i difensivi suggerita da Bank of America.",
+      "fonti": [
+        "Wallstreetcn",
+        "Guardian Business",
+        "Bloomberg Tech",
+        "FT Markets",
+        "Bloomberg Markets",
+        "CNBC Markets",
+        "Le Monde Eco"
+      ],
+      "testo": "📌 FINANZA OGGI — 8 dicembre 2026, 15:12 (CET) — finestra 10:00-14:00 UTC, cioè 11:00-15:00 in Italia\n\n• Aggiornamento Federal Reserve: atteso giovedì un rialzo di 25 punti base, secondo in tre mesi; i contratti a termine danno oltre il 50% di probabilità a un nuovo rialzo a gennaio e un altro entro aprile. L'inflazione di fondo è al 3,6% annuo sui tre mesi a ottobre, dal 3,3% annuo sui dodici mesi (12:53, Wallstreetcn)\n\n• Europa: FTSE 100 al nuovo massimo storico e Stoxx 600 a +0,45%, con guadagni diffusi; giù British American Tobacco su aggiornamento deludente e i supermercati su volumi pre-natalizi deboli (13:44, Guardian Business)\n\n• Bank of America: il mercato comincia a percepire il picco del ciclo di investimenti in conto capitale dell'intelligenza artificiale più vicino del previsto; Sebastian Raedler, capo della strategia europea, indica rotazione verso titoli difensivi penalizzati (11:06, Bloomberg Tech)\n\n• Trafigura: utili record per la società svizzera di negoziazione di energia e metalli, con fino a 8 miliardi di dollari destinati ai negoziatori, in seguito alla volatilità alimentata dal conflitto in Medio Oriente (10:59, FT Markets)\n\n• New York: Zohran Mamdani propone oltre 8 miliardi di dollari l'anno di nuove imposte su redditi più alti e società più redditizie; aliquota personale +2 punti percentuali per redditi da 1 a 2,5 milioni di dollari e +3 oltre, massima dal 3,876% al 6,876% (12:23, Bloomberg Markets)\n\n• Stati Uniti: Trump minaccia taglio degli aiuti militari all'Ucraina e ritiro delle truppe dall'estero se il Congresso non evita l'arresto delle attività governative con un accordo di finanziamento (13:12, CNBC Markets)\n\n• Cina: dopo la corsa alle funzioni di guida intelligente incluse nel prezzo, XPeng prevede un abbonamento dal secondo trimestre 2027 per i nuovi acquirenti; BMW, per la iX3 in Cina, include tre anni di navigazione urbana, poi 4.999 yuan l'anno; Nio incassa già abbonamenti sull'usato (12:56, Wallstreetcn)\n\n• Difesa europea: uno studio Sipri mostra i produttori di armi del continente meglio di molti concorrenti internazionali, con la crescita più sostenuta nei Paesi nordici dopo la rivalutazione della minaccia russa (10:03, Le Monde Eco)\n\n📊 SINTESI MERCATO\n• Europa in rialzo con il FTSE 100 al massimo storico e lo Stoxx 600 a +0,45%; aggiornamento rispetto al mattino per i contratti a termine statunitensi, in rialzo con Nvidia che estende il rimbalzo dopo quattro sedute di vendite.\n\n🔮 PROSPETTIVA\n• Da seguire la decisione della Federal Reserve e le indicazioni su gennaio e aprile, la tenuta dei massimi europei e la rotazione verso i difensivi suggerita da Bank of America.\n\n— Fonti: Wallstreetcn, Guardian Business, Bloomberg Tech, FT Markets, Bloomberg Markets, CNBC Markets, Le Monde Eco"
+    },
+    {
       "slug": "2026-12-08-1000",
       "data": "2026-12-08",
       "ora": "10:00",
