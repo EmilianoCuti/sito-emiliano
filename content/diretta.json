@@ -1,6 +1,76 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-09-1400",
+      "data": "2026-12-09",
+      "ora": "14:00",
+      "finestra": "",
+      "voci": [
+        {
+          "testo": "",
+          "ora": "14:06",
+          "fonte": "CNBC Markets / CNBC World"
+        },
+        {
+          "testo": "",
+          "ora": "14:29",
+          "fonte": "FT Markets"
+        },
+        {
+          "testo": "",
+          "ora": "14:30",
+          "fonte": "Guardian Business / 17:13, CNBC Markets"
+        },
+        {
+          "testo": "",
+          "ora": "14:35",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "",
+          "ora": "14:46",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "",
+          "ora": "14:50",
+          "fonte": "MW TopStories"
+        },
+        {
+          "testo": "",
+          "ora": "14:43",
+          "fonte": "FT Markets / 15:15 e 16:48, Bloomberg Markets"
+        },
+        {
+          "testo": "",
+          "ora": "16:29",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "",
+          "ora": "16:47",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "",
+          "ora": "16:06",
+          "fonte": "Bloomberg Markets"
+        }
+      ],
+      "sintesi": "Borse europee e statunitensi in moderato rialzo. L'attenzione resta concentrata sulla Federal Reserve, sul dot plot e sulle prospettive dei tassi nel 2027. Il mercato immobiliare USA continua a mostrare segnali di marcato rallentamento, mentre le criptovalute recuperano terreno dopo le notizie sul quantum computing.",
+      "prospettiva": "Focus sulla decisione della Federal Reserve e sulle nuove proiezioni economiche. I mercati seguiranno con particolare attenzione eventuali indicazioni sul percorso dei tassi nel 2027 e sul tono della banca centrale per l'inizio del nuovo anno.",
+      "fonti": [
+        "CNBC Markets",
+        "CNBC World",
+        "FT Markets",
+        "Bloomberg Markets",
+        "Guardian Business",
+        "MarketWatch (MW TopStories)",
+        "comunicazioni aziendali Spotify."
+      ],
+      "testo": "📌 FINANZA OGGI — 9 dicembre 2026, 14:00-18:00 (CET)\n\n• Iran ordina una chiusura nazionale per contenere l'influenza e risparmiare carburante\nIl governo iraniano ha disposto una chiusura straordinaria di uffici pubblici e strutture statali per contenere l'aumento dei casi di influenza e ridurre i consumi energetici in vista del picco invernale.\n(14:06, CNBC Markets / CNBC World)\n\n• L'assistente di Trump, Natalie Harp, scrive alla Fed per chiedere un taglio dei tassi\nLa collaboratrice del presidente ha inviato una comunicazione ai governatori della Federal Reserve per sollecitare una riduzione dei tassi prima della riunione odierna.\n(14:29, FT Markets)\n\n• Spotify taglia il 5% della forza lavoro e prepara ulteriori riduzioni nel 2027\nIl colosso dello streaming eliminerà circa 400 posti di lavoro nell'ambito di una riorganizzazione aziendale. Ulteriori interventi potrebbero interessare circa 250 posizioni nel 2027.\n(14:30, Guardian Business / 17:13, CNBC Markets)\n\n• CEO di JPMorgan, Goldman Sachs e IBM alla Casa Bianca per un incontro sulla sicurezza dell'AI\nJamie Dimon e David Solomon parteciperanno a una tavola rotonda con esponenti dell'amministrazione statunitense sul tema della sicurezza dell'intelligenza artificiale.\n(14:35, CNBC Markets)\n\n• UBS chiede regole più equilibrate sui requisiti patrimoniali nel mercato FX\nLa banca svizzera interviene nel dibattito normativo sulle transazioni valutarie, avvertendo dei possibili effetti sulla liquidità del mercato.\n(14:46, Bloomberg Markets)\n\n• L'inflazione pesa sulle cure veterinarie negli Stati Uniti\nPetco segnala che molti proprietari di animali stanno rinviando visite e test non essenziali per contenere le spese.\n(14:50, MW TopStories)\n\n• Vendite di case esistenti negli USA al secondo livello più basso mai registrato\nLe compravendite sono diminuite del 6,2% a un ritmo annualizzato di 3,49 milioni di unità, il livello più basso da luglio 2010 e il secondo più basso nella serie storica, penalizzate dagli elevati tassi dei mutui.\n(14:43, FT Markets / 15:15 e 16:48, Bloomberg Markets)\n\n• Cresce il rischio di dissenso interno nella Fed a gennaio\nGli investitori guardano al dot plot e ai possibili segnali di una politica monetaria più restrittiva nel 2027.\n(16:29, Bloomberg Markets)\n\n• Rivian presenta un sistema di guida hands-free per sfidare Tesla\nL'azienda ha mostrato anche un veicolo autonomo destinato al ride-sharing, previsto per la piattaforma Uber nel 2028.\n(16:47, CNBC Markets)\n\n• Citadel Securities avverte di un possibile \"regime shift\" nei credit spread\nLa società prevede un ampliamento dei premi di rischio nel credito corporate nel corso del 2027, alimentato dall'elevata offerta di nuove emissioni obbligazionarie.\n(16:06, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nBorse europee e statunitensi in moderato rialzo. L'attenzione resta concentrata sulla Federal Reserve, sul dot plot e sulle prospettive dei tassi nel 2027. Il mercato immobiliare USA continua a mostrare segnali di marcato rallentamento, mentre le criptovalute recuperano terreno dopo le notizie sul quantum computing.\n\n🔮 PROSPETTIVA\nFocus sulla decisione della Federal Reserve e sulle nuove proiezioni economiche. I mercati seguiranno con particolare attenzione eventuali indicazioni sul percorso dei tassi nel 2027 e sul tono della banca centrale per l'inizio del nuovo anno.\n\n— Fonti: CNBC Markets, CNBC World, FT Markets, Bloomberg Markets, Guardian Business, MarketWatch (MW TopStories), comunicazioni aziendali Spotify."
+    },
+    {
       "slug": "2026-12-08-1400",
       "data": "2026-12-08",
       "ora": "14:00",
