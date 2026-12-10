@@ -1,6 +1,70 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-10-1000",
+      "data": "2026-12-10",
+      "ora": "10:00",
+      "finestra": "00:00-10:00",
+      "voci": [
+        {
+          "testo": "La Fed di Kevin Warsh ha alzato i tassi di 25 punti base in un voto unanime contro l'inflazione; i titoli di Stato americani a 10 anni sono scesi fino a 10 punti base, a 4,92%.",
+          "ora": "07:34",
+          "fonte": "Bloomberg Politics"
+        },
+        {
+          "testo": "Nvidia ha avvisato in una documentazione regolamentare tardiva di multe \"materiali\" per un cliente non identificato, consegne a Taiwan e possibili violazioni dei controlli sulle esportazioni; il CEO Jensen Huang vedrà un assegno base di un dollaro l'anno e nessun incentivo fino al 2028.",
+          "ora": "08:10",
+          "fonte": "Bloomberg Politics"
+        },
+        {
+          "testo": "Broadcom chiude il quarto trimestre dell'esercizio 2026 con ricavi +97% a 35,44 miliardi di dollari e semiconduttori intelligenza artificiale +245%; il CEO Hock Tan annuncia quattro XPU in serie nel 2027 per i grandi clienti di modelli AI.",
+          "ora": "01:25",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Nscale ha avviato una riduzione gestita dei lavori al campus Monarch della Virginia Occidentale, legata all'infrastruttura di Anthropic; la costruzione riprenderà dopo il finanziamento, previsto per il primo trimestre 2027.",
+          "ora": "09:06",
+          "fonte": "Guardian Business"
+        },
+        {
+          "testo": "Fitch avverte che il debito che finanzia le infrastrutture per l'intelligenza artificiale aumenta il rischio di contagio tra i mercati, con creditori sempre più esposti a un possibile rallentamento.",
+          "ora": "02:42",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "UBS, con 5.000 miliardi di dollari in gestione, indica le azioni europee come la migliore opportunità del 2027 rispetto a quelle americane, su valutazioni favorevoli e crescita degli utili.",
+          "ora": "06:30",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Capital Economics stima che l'effetto ricchezza continui a sostenere la spesa dei consumatori americani, nonostante i dati su lavoro e casa si indeboliscono.",
+          "ora": "08:38",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "BlackRock e alcune banche globali hanno comprato parte dell'obbligazione da 619 milioni di dollari della miniera australiana GM3, messa a gara privata da RRJ Capital: il mercato privato finanzia ancora il debito quando quelli pubblici sono turbolenti.",
+          "ora": "07:47",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "I fondi hedge hanno chiuso un terzo mese di perdite consecutive a novembre, colpiti dalla volatilità tecnologica e dallo smontaggio della posizione sull'AI; se gli investitori continueranno a finanziarli resta aperto.",
+          "ora": "06:34",
+          "fonte": "CNBC Markets"
+        }
+      ],
+      "sintesi": "I futures USA partono in rosso; a Asia il Nikkei chiude +0,8% e lo Seoul Composite +1,7%. L'euro vale 1,0860 sul dollaro, il bitcoin -2,7% a circa 48.600 dollari e l'oro -1,6% a circa 3.770 dollari l'oncia; l'inflazione americana di novembre esce stasera negli Stati Uniti, con attese di -0,1% mensile e +0,22% annuo sul core.",
+      "prospettiva": "Da seguire l'inflazione americana, il segnale di ulteriori aumenti nei 2027, l'esposizione di Nvidia e il finanziamento di Nscale. La rotazione verso l'Europa e la tenuta dei fondi hedge restano i nodi.",
+      "fonti": [
+        "Bloomberg Politics",
+        "Bloomberg Tech",
+        "Wallstreetcn",
+        "Guardian Business",
+        "Bloomberg Markets",
+        "CNBC Markets"
+      ],
+      "testo": "📌 FINANZA OGGI — 10 dicembre 2026, 10:26 (CET) — finestra 00:00-10:00 UTC, 01:00-11:00 in Italia\n\n• La Fed di Kevin Warsh ha alzato i tassi di 25 punti base in un voto unanime contro l'inflazione; i titoli di Stato americani a 10 anni sono scesi fino a 10 punti base, a 4,92%. (07:34, Bloomberg Politics)\n\n• Nvidia ha avvisato in una documentazione regolamentare tardiva di multe \"materiali\" per un cliente non identificato, consegne a Taiwan e possibili violazioni dei controlli sulle esportazioni; il CEO Jensen Huang vedrà un assegno base di un dollaro l'anno e nessun incentivo fino al 2028. (08:10, Bloomberg Politics)\n\n• Broadcom chiude il quarto trimestre dell'esercizio 2026 con ricavi +97% a 35,44 miliardi di dollari e semiconduttori intelligenza artificiale +245%; il CEO Hock Tan annuncia quattro XPU in serie nel 2027 per i grandi clienti di modelli AI. (01:25, Wallstreetcn)\n\n• Nscale ha avviato una riduzione gestita dei lavori al campus Monarch della Virginia Occidentale, legata all'infrastruttura di Anthropic; la costruzione riprenderà dopo il finanziamento, previsto per il primo trimestre 2027. (09:06, Guardian Business)\n\n• Fitch avverte che il debito che finanzia le infrastrutture per l'intelligenza artificiale aumenta il rischio di contagio tra i mercati, con creditori sempre più esposti a un possibile rallentamento. (02:42, Bloomberg Tech)\n\n• UBS, con 5.000 miliardi di dollari in gestione, indica le azioni europee come la migliore opportunità del 2027 rispetto a quelle americane, su valutazioni favorevoli e crescita degli utili. (06:30, Bloomberg Tech)\n\n• Capital Economics stima che l'effetto ricchezza continui a sostenere la spesa dei consumatori americani, nonostante i dati su lavoro e casa si indeboliscono. (08:38, Bloomberg Markets)\n\n• BlackRock e alcune banche globali hanno comprato parte dell'obbligazione da 619 milioni di dollari della miniera australiana GM3, messa a gara privata da RRJ Capital: il mercato privato finanzia ancora il debito quando quelli pubblici sono turbolenti. (07:47, Bloomberg Markets)\n\n• I fondi hedge hanno chiuso un terzo mese di perdite consecutive a novembre, colpiti dalla volatilità tecnologica e dallo smontaggio della posizione sull'AI; se gli investitori continueranno a finanziarli resta aperto. (06:34, CNBC Markets)\n\n📊 SINTESI MERCATO\nI futures USA partono in rosso; a Asia il Nikkei chiude +0,8% e lo Seoul Composite +1,7%. L'euro vale 1,0860 sul dollaro, il bitcoin -2,7% a circa 48.600 dollari e l'oro -1,6% a circa 3.770 dollari l'oncia; l'inflazione americana di novembre esce stasera negli Stati Uniti, con attese di -0,1% mensile e +0,22% annuo sul core.\n\n🔮 PROSPETTIVA\nDa seguire l'inflazione americana, il segnale di ulteriori aumenti nei 2027, l'esposizione di Nvidia e il finanziamento di Nscale. La rotazione verso l'Europa e la tenuta dei fondi hedge restano i nodi.\n\n— Fonti: Bloomberg Politics, Bloomberg Tech, Wallstreetcn, Guardian Business, Bloomberg Markets, CNBC Markets"
+    },
+    {
       "slug": "2026-12-09-1400",
       "data": "2026-12-09",
       "ora": "14:00",
