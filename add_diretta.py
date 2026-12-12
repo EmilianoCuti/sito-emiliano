@@ -90,7 +90,7 @@ def parse_post(testo, data=None, ora=None):
 
     voci, sintesi, prospettiva, fonti = [], [], [], []
     sezione = "voci"
-    for r in righe:
+    for righe_index, r in enumerate(righe):
         s = r.strip()
         if not s:
             continue
@@ -100,29 +100,49 @@ def parse_post(testo, data=None, ora=None):
         if "PROSPETTIVA" in s:
             sezione = "prospettiva"
             continue
-        if re.match(r"^[—\-]\s*Fonti:", s):
-            resto = re.sub(r"^[—\-]\s*Fonti:\s*", "", s)
+        if re.match(r"^[—-]\s*Fonti:", s):
+            resto = re.sub(r"^[—-]\s*Fonti:\s*", "", s)
             fonti = [f.strip() for f in resto.split(",") if f.strip()]
             continue
         if s.startswith("•") or s.startswith("- "):
             bullet = s.lstrip("•- ").strip()
             if sezione == "voci":
                 m = RE_CODA.search(bullet)
+                testo = bullet[:m.start()].strip() if m else bullet
+                if not m:
+                    # La coda orario/fonte può essere su una riga successiva:
+                    # il testo comprende la voce e le righe descrittive fino a quella riga.
+                    parti = [bullet]
+                    for j in range(righe_index + 1, min(righe_index + 5, len(righe))):
+                        m2 = RE_CODA.search(righe[j].strip())
+                        if m2:
+                            m = m2
+                            for k in range(righe_index + 1, j):
+                                inter = righe[k].strip()
+                                if inter and not inter.startswith("•") and not inter.startswith("- "):
+                                    parti.append(inter.lstrip("•- ").strip())
+                            break
+                    parti = [p for p in parti if p]
+                    sep = "" if parti[0].endswith((".", "!", "?", ":")) else ". "
+                    testo = sep.join(parti).strip() if len(parti) > 1 else parti[0]
                 if m:
-                    voci.append({
-                        "testo": bullet[:m.start()].strip(),
-                        "ora": m.group(1),
-                        "fonte": m.group(2).strip(),
-                    })
+                    voci.append({"testo": testo, "ora": m.group(1), "fonte": m.group(2).strip()})
                 else:
                     voci.append({"testo": bullet, "ora": "", "fonte": ""})
             elif sezione == "sintesi":
                 sintesi.append(bullet)
             elif sezione == "prospettiva":
                 prospettiva.append(bullet)
+        else:
+            # Righe di testo libero nelle sezioni sintesi/prospettiva
+            if sezione == "sintesi":
+                sintesi.append(s)
+            elif sezione == "prospettiva":
+                prospettiva.append(s)
 
+    voci.sort(key=lambda v: (v.get("ora") or "", v.get("fonte") or ""))
     return {
-        "slug": "%s-%s" % (data, ora.replace(":", "")),
+            "slug": "%s-%s" % (data, ora.replace(":", "")),
         "data": data,
         "ora": ora,
         "finestra": finestra,
