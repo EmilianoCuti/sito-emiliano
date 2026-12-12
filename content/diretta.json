@@ -1,6 +1,65 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-12-2000",
+      "data": "2026-12-12",
+      "ora": "20:00",
+      "finestra": "18:00-19:00",
+      "voci": [
+        {
+          "testo": "Michael Contopoulos di Janus Henderson Investors avverte che potrebbe essere in corso un dilemma per la Federal Reserve, in un momento in cui la crescita fa temere un rallentamento",
+          "ora": "18:00",
+          "fonte": "CNBC Finance"
+        },
+        {
+          "testo": "Il presidente Donald Trump ha firmato il provvedimento di spesa federale che evita la sospensione delle attività federali e finanzia la maggior parte degli enti statali fino al 19 marzo",
+          "ora": "18:03",
+          "fonte": "Bloomberg Politics"
+        },
+        {
+          "testo": "Dal 2028 RTL e Sky non trasmetteranno più gare di Formula 1 in Germania: il gruppo televisivo unito ha ceduto i diritti, giudicandoli economicamente privi di senso",
+          "ora": "18:19",
+          "fonte": "Spiegel Top"
+        },
+        {
+          "testo": "L'incidente presso Principal Financial Group ha bloccato i clienti nell'accesso ai propri conti per giorni e riaccende il dibattito sulle salvaguardie che l'industria manca",
+          "ora": "18:20",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "Circa 130.000 persone hanno protestato contro il governo dell'AfD in Sassonia-Anhalt; il leader dei Verdi ha invitato la CDU ad aderire alle manifestazioni",
+          "ora": "18:30",
+          "fonte": "Zeit Online"
+        },
+        {
+          "testo": "La Norvegia prepara la popolazione alla guerra con l'anno della difesa totale, un modello che Berlino guarda con interesse",
+          "ora": "18:37",
+          "fonte": "Zeit Online"
+        },
+        {
+          "testo": "Il servizio di investimento gestito di 岡三UBS costruito sulla piattaforma 4RAP di FOLIO ha superato i 200 miliardi di yen di attivi raccolti",
+          "ora": "18:40",
+          "fonte": "PR Times Business"
+        },
+        {
+          "testo": "Una ricerca di Gommari rileva che tra il 3,2% e l'85,3% delle aziende che esternalizzano pubblicano i prezzi sui propri siti, a seconda dei 12 settori esaminati",
+          "ora": "18:40",
+          "fonte": "PR Times Business"
+        }
+      ],
+      "sintesi": "Mercati chiusi, borse non attive: la giornata si chiude su una finestra di politica economica americana e su una crisi tecnica in banca; le quotazioni di lunedì saranno la prima a misurare l'impatto.",
+      "prospettiva": "Da seguire la scadenza del 19 marzo del provvedimento di spesa e la risposta della Fed al dilemma segnalato da Janus Henderson; sui mercati, l'apertura di lunedì.",
+      "fonti": [
+        "Bloomberg Politics",
+        "CNBC Finance",
+        "CNBC Markets",
+        "Spiegel Top",
+        "PR Times Business",
+        "Zeit Online"
+      ],
+      "testo": "La Norvegia prepara la popolazione alla guerra con l'anno della difesa totale, un modello che Berlino guarda con interesse"
+    },
+    {
       "slug": "2026-12-10-1000",
       "data": "2026-12-10",
       "ora": "10:00",
