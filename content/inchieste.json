@@ -2385,7 +2385,17 @@
    "fonte": "articoli/gialli-sudmilano-report.md",
    "formato": "Inchiesta in 6 capitoli",
    "data": "2026-11-29",
-   "sezione": "inchieste"
-  }
- ]
+     "sezione": "inchieste"
+          },
+          {
+        "slug": "manuale-linux-mint-manuale-principianti",
+        "titolo": "Linux Mint: manuale pratico per iniziare",
+        "sommario": "Una guida operativa per installare, usare e mantenere Linux Mint: requisiti, supporto USB, installazione, desktop, software, terminale, personalizzazione, backup e problemi comuni. Con due grafici e dodici tabelle.",
+        "tema": "Manuale informatica",
+        "formato": "Manuale guida pratica",
+        "sezione": "informatica",
+        "data": "2026-12-12",
+        "fonte": "articoli/manuale-linux-mint-manuale-principianti.md"
+          }
+   ]
 }
