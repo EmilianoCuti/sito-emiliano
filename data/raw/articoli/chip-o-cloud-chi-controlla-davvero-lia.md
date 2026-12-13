@@ -42,12 +42,15 @@ Microsoft vende cloud e servizi IA con Azure, ma compra capacità. Nella call de
 <div class="scheda">
 <p class="gt">Scheda · Microsoft compra capacità</p>
 
-| Voce, terzo trimestre fiscale 2026 | Valore |
-|---|---:|
-| Capex trimestrale | 31,9 miliardi $ |
-| Quota in asset a vita breve, soprattutto GPU e CPU | circa due terzi |
-| Cassa per immobili e attrezzature | 30,9 miliardi $ |
-| Capacità rispetto alla domanda | insufficiente, vincoli attesi almeno per tutto il 2026 |
+<table>
+<thead><tr><th>Voce, terzo trimestre fiscale 2026</th><th>Valore</th></tr></thead>
+<tbody>
+<tr><td>Capex trimestrale</td><td>31,9 miliardi $</td></tr>
+<tr><td>Quota in asset a vita breve, soprattutto GPU e CPU</td><td>circa due terzi</td></tr>
+<tr><td>Cassa per immobili e attrezzature</td><td>30,9 miliardi $</td></tr>
+<tr><td>Capacità rispetto alla domanda</td><td>insufficiente, vincoli attesi almeno per tutto il 2026</td></tr>
+</tbody>
+</table>
 
 <p><strong>Attenzione:</strong> capex e cassa per immobili e attrezzature sono misure sovrapposte. Sommarle conterebbe due volte una parte della stessa spesa.</p>
 </div>
@@ -118,9 +121,11 @@ La dipendenza resta: Azure ospita modelli OpenAI, Anthropic e open source; la li
 <div class="scheda">
 <p class="gt">Fonti e limiti</p>
 
-- **Fonte principale:** *AI Business Magazine*, dicembre 2026, cover story “Own the chips or rent the cloud?” e servizio sui campus da gigawatt e su Lancium.
-- **Numeri attribuiti:** capitalizzazioni dai tracker citati dalla rivista; ricavi Nvidia e capex Microsoft dai dati societari riportati dalla rivista; totali capex da Understanding AI e da un’analisi dei filing citata dalla rivista.
-- **Confronti capex:** perimetri e voci contabili non sono omogenei tra società; i due totali, 230 e 202,9 miliardi, non vanno sommati né trattati come la stessa misura.
-- **ByteDance:** trattative riportate da *The Information*, accordo non confermato.
-- **Limite:** un trimestre di ricavi o di investimenti non dimostra rendimenti futuri, capacità inutilizzata o resa dei chip.
+<ul>
+<li><strong>Fonte principale:</strong> <em>AI Business Magazine</em>, dicembre 2026, cover story “Own the chips or rent the cloud?” e servizio sui campus da gigawatt e su Lancium.</li>
+<li><strong>Numeri attribuiti:</strong> capitalizzazioni dai tracker citati dalla rivista; ricavi Nvidia e capex Microsoft dai dati societari riportati dalla rivista; totali capex da Understanding AI e da un’analisi dei filing citata dalla rivista.</li>
+<li><strong>Confronti capex:</strong> perimetri e voci contabili non sono omogenei tra società; i due totali, 230 e 202,9 miliardi, non vanno sommati né trattati come la stessa misura.</li>
+<li><strong>ByteDance:</strong> trattative riportate da <em>The Information</em>, accordo non confermato.</li>
+<li><strong>Limite:</strong> un trimestre di ricavi o di investimenti non dimostra rendimenti futuri, capacità inutilizzata o resa dei chip.</li>
+</ul>
 </div>
