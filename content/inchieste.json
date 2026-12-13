@@ -2385,17 +2385,27 @@
    "fonte": "articoli/gialli-sudmilano-report.md",
    "formato": "Inchiesta in 6 capitoli",
    "data": "2026-11-29",
-     "sezione": "inchieste"
-          },
-          {
-        "slug": "manuale-linux-mint-manuale-principianti",
-        "titolo": "Linux Mint: manuale pratico per iniziare",
-        "sommario": "Una guida operativa per installare, usare e mantenere Linux Mint: requisiti, supporto USB, installazione, desktop, software, terminale, personalizzazione, backup e problemi comuni. Con due grafici e dodici tabelle.",
-        "tema": "Manuale informatica",
-        "formato": "Manuale guida pratica",
-        "sezione": "informatica",
-        "data": "2026-12-12",
-        "fonte": "articoli/manuale-linux-mint-manuale-principianti.md"
-          }
-   ]
+   "sezione": "inchieste"
+  },
+  {
+   "slug": "manuale-linux-mint-manuale-principianti",
+   "titolo": "Linux Mint: manuale pratico per iniziare",
+   "sommario": "Una guida operativa per installare, usare e mantenere Linux Mint: requisiti, supporto USB, installazione, desktop, software, terminale, personalizzazione, backup e problemi comuni. Con due grafici e dodici tabelle.",
+   "tema": "Manuale informatica",
+   "formato": "Manuale guida pratica",
+   "sezione": "informatica",
+   "data": "2026-12-12",
+   "fonte": "articoli/manuale-linux-mint-manuale-principianti.md"
+  },
+  {
+   "slug": "chip-o-cloud-chi-controlla-davvero-lia",
+   "titolo": "Chip o cloud, chi controlla davvero l’IA",
+   "sommario": "Microsoft supera Nvidia in Borsa, ma tra capex, energia scarsa e costi a consumo la partita è sulla capacità di calcolo",
+   "tema": "IA, chip e cloud",
+   "formato": "Analisi",
+   "sezione": "ai",
+   "data": "2026-12-13",
+   "fonte": "articoli/chip-o-cloud-chi-controlla-davvero-lia.md"
+  }
+ ]
 }
