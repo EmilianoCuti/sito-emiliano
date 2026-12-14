@@ -1,6 +1,65 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-14-1800",
+      "data": "2026-12-14",
+      "ora": "18:00",
+      "finestra": "14:00-18:00",
+      "voci": [
+        {
+          "testo": "ClickHouse ha raccolto 500 milioni di dollari nel nuovo round di capitale, portando la valutazione a 25,5 miliardi compresi i fondi raccolti; l'azienda prevede di annunciarlo lunedì e punta a un'offerta pubblica nel 2028",
+          "ora": "14:00",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Wall Street apre leggermente su: S&P 500 +0,22%, Dow +0,05%, Nasdaq +0,15%. L'indice dei semiconduttori sale oltre il 3%, con SK hynix, azionaria quotata a New York, +1,8%; Tesla +3,8%, mentre Merck perde l'8,8%, la perdita intraday più ampia dall'aprile 2024, e Boeing -4,7%",
+          "ora": "14:46",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Goldman Sachs rileva che i fondi speculativi usano l'intelligenza artificiale generativa soprattutto per efficienza: circa metà dei manager intervistati a novembre l'ha usata per ampliare la copertura delle ricerche",
+          "ora": "15:27",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "Oracle, in linea per il peggior anno di performance nella sua storia di 25 anni, con gli utili attesi dopo la chiusura: le azioni sono scese del 50% nel 2026. Meta e Microsoft si muovono sui titoli di OpenAI, il cui nuovo modello Astra ha ottenuto risultati di benchmark solidi ed elogi agli utenti iniziali, dopo un lancio deludente poche settimane fa",
+          "ora": "15:29",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "L'Arcom ha annunciato due nuove sanzioni contro CNews, del gruppo Bolloré, per un complessivo di 650 mila euro",
+          "ora": "15:42",
+          "fonte": "Le Monde Eco"
+        },
+        {
+          "testo": "I banchi che hanno sostenuto l'offerta pubblica di Anthropic, ormai chiuso il periodo di quiete post-quotazione, indicano un solo consiglio: comprare",
+          "ora": "16:11",
+          "fonte": "MarketWatch"
+        },
+        {
+          "testo": "Il gas naturale europeo scende sotto i 70 euro per megawatt-ora, il primo sotto questa stagione di riscaldamento, dopo settimane di paura di una nuova crisi energetica",
+          "ora": "16:34",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Vinci Concessions minaccia aumenti dei pedaggi fino al 61,8%, legati all'inflazione ma strettamente vincolati",
+          "ora": "17:09",
+          "fonte": "Le Monde Eco"
+        }
+      ],
+      "sintesi": "La seduta di lunedì si apre con i mercati americani in leggero rialzo, ma la fiducia resta condizionata alla gara tra OpenAI e Anthropic e agli utili in arrivo: i semiconduttori guidano, mentre le grandi software restano in flessione. In Europa il gas retrocede a livelli storici per la stagione di riscaldamento e la pressione regolatoria si sposta su tariffe e contenuti, con sanzioni e minacce di rincaro che pesano sui margini.",
+      "prospettiva": "Da seguire gli utili di Oracle e il lockup che pesa su Anthropic, con un possibile nuovo rimbalzo o una nuova vendita delle azioni; poi gli utili di Micron e gli incontri di BCE, Bank of England e Bank of Japan, attesi con rialzi dei tassi, e il vertice G20 a Miami. Sul fronte energetico il ribasso del gas andrà verificato contro le aspettative di inverno.",
+      "fonti": [
+        "Wallstreetcn",
+        "Bloomberg Tech",
+        "MarketWatch",
+        "CNBC Markets",
+        "Bloomberg Markets",
+        "Le Monde Eco"
+      ],
+      "testo": "L'Arcom ha annunciato due nuove sanzioni contro CNews, del gruppo Bolloré, per un complessivo di 650 mila euro"
+    },
+    {
       "slug": "2026-12-12-2000",
       "data": "2026-12-12",
       "ora": "20:00",
