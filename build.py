@@ -47,6 +47,9 @@ DATI = {
     "qualita-vita-classifica.csv": "Qualità della vita 14 comuni Sudmilano/dati/classifica_indice.csv",
     "case-vuote-14-comuni.csv": "Case vuote Sudmilano/dataset-case-vuote-sudmilano-14-comuni.csv",
     "case-vuote-lodigiano-60-comuni.csv": "Case vuote Lodigiano/dataset-case-vuote-lodigiano.csv",
+    "redditi-14-comuni-2024.csv": "Redditi 14 comuni Sudmilano/redditi_14_comuni_2024.csv",
+    "redditi-serie-storica-2000-2024.csv": "Redditi 14 comuni Sudmilano/serie_storica_2000_2024.csv",
+    "redditi-crescita-per-periodi.csv": "Redditi 14 comuni Sudmilano/crescita_per_periodi.csv",
 }
 
 

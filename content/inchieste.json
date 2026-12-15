@@ -2373,6 +2373,74 @@
     "morti-bianche-lodi",
     "case-vuote-lodigiano"
    ]
+  },
+  {
+   "slug": "redditi-14-comuni-sudmilano-2024",
+   "titolo": "I redditi dei 14 comuni del Sudmilano — anno d'imposta 2024",
+   "occhiello": "Redditi dichiarati",
+   "data": "2026-12-15",
+   "tema": "Denaro pubblico",
+   "territorio": "14 comuni del Sudmilano",
+   "sintesi": "Nei quattordici comuni del Sudmilano 129.553 contribuenti IRPEF dichiarano 3,99 miliardi di euro: reddito medio 31.497 €, il 22% sopra la media nazionale e il 4% sopra quella lombarda, ma il 9% sotto la provincia di Milano. San Donato Milanese dichiara 37.674 € a contribuente, San Giuliano Milanese 27.179 €: 10.495 € di divario a nove chilometri di distanza. Anno d'imposta 2024, report e dossier delle fonti del 9 dicembre 2026.",
+   "punto": [
+    "Dietro la media dell'area ci sono due mondi: San Donato Milanese (37.674 €) e Peschiera Borromeo (36.866 €) sono gli unici comuni nella top 10 della provincia di Milano (7° e 8° su 133); San Giuliano Milanese, il più popoloso, è ultimo dell'area con 27.179 € e 115° su 133. Il divario interno è del 39%.",
+    "In ventiquattro anni il reddito nominale cresce fra il +59% di San Zenone al Lambro e il +75% di Colturano, ma l'inflazione è stata +64,8%: sette comuni su quattordici hanno perso potere d'acquisto fra il 2000 e il 2024, la crescita reale mediana è −0,4% e nessuno ha tenuto il passo della media nazionale (+76,5%)."
+   ],
+   "numeri": [
+    {
+     "v": "31.497 €",
+     "l": "reddito medio dell'area",
+     "n": "129.553 contribuenti, 3,99 miliardi dichiarati"
+    },
+    {
+     "v": "37.674 €",
+     "l": "San Donato Milanese",
+     "n": "primo, 7° su 133 in provincia"
+    },
+    {
+     "v": "27.179 €",
+     "l": "San Giuliano Milanese",
+     "n": "ultimo, 115° su 133 in provincia"
+    },
+    {
+     "v": "10.495 €",
+     "l": "divario primo-ultimo",
+     "n": "il 39%, a nove chilometri"
+    }
+   ],
+   "metodo": [
+    "MEF — Dipartimento delle Finanze, Redditi e principali variabili IRPEF su base comunale, anno d'imposta 2024 (dichiarazioni presentate nel 2025, dataset pubblicato il 23 aprile 2026); serie storica 2000-2024 dagli stessi dataset, 25 annualità.",
+    "Reddito medio = reddito complessivo ÷ frequenza dei contribuenti; pressione fiscale = imposta netta ÷ reddito complessivo; posizione in provincia calcolata su tutti i 133 comuni della città metropolitana di Milano.",
+    "Crescita reale deflazionata con l'indice armonizzato dei prezzi al consumo (HICP) italiano Eurostat, inflazione cumulata 2000-2024 +64,8%.",
+    "Dossier delle fonti del 9 dicembre 2026 in appendice al report: dataset MEF comunale e subcomunale, fonti secondarie e cosa non esiste a livello comunale."
+   ],
+   "fonti": [
+    "MEF — Dipartimento delle Finanze, open data IRPEF su base comunale 2000-2024",
+    "Eurostat — indice armonizzato dei prezzi al consumo (HICP), serie prc_hicp_aind",
+    "ISTAT — reddito disponibile delle famiglie, solo livello provinciale e regionale"
+   ],
+   "limiti": [
+    "Reddito dichiarato non è reddito reale: lavoro irregolare, evasione e redditi esenti non compaiono nelle dichiarazioni IRPEF.",
+    "Contribuenti non sono famiglie né abitanti: il MEF conta chi presenta la dichiarazione, e il rapporto va letto insieme alla struttura demografica.",
+    "La media è tirata dalla coda alta: con il 17,2% di contribuenti sopra i 55.000 €, la media di San Donato è molto più alta della mediana; per confronti robusti usare le classi di reddito.",
+    "Le variazioni annuali sono nominali: la crescita 2023-2024 (+2,3% a +5,3%) va confrontata con l'inflazione 2024, pari all'1,1%."
+   ],
+   "dati": {
+    "file": "redditi-14-comuni-2024.csv",
+    "label": "Redditi 14 comuni 2024 (CSV)",
+    "nota": "contribuenti, reddito medio, composizione, confronti"
+   },
+   "materiali": [
+    "Report completo «Quanto guadagna il Sudmilano» con classifica, serie 2000-2024, crescita reale, composizione e classi di reddito",
+    "Appendice: dossier delle fonti del 9 dicembre 2026",
+    "Tre CSV scaricabili: redditi 2024 per comune, serie storica 2000-2024, crescita nominale e reale per periodi"
+   ],
+   "correlati": [
+    "fiscalita-sudmilano",
+    "costo-vita-sudmilano",
+    "aziende-rischio-incidente-rilevante-sud-milano",
+    "aziende-rischio-incidente-rilevante-provincia-lodi"
+   ]
   }
  ],
  "articoli": [
@@ -2561,6 +2629,17 @@
    "sezione": "inchieste",
    "data": "2026-12-15",
    "fonte": "articoli/aziende-rischio-incidente-rilevante-provincia-lodi-report.md",
+   "formato": "Report d'inchiesta"
+  },
+  {
+   "slug": "redditi-14-comuni-sudmilano-2024-report",
+   "titolo": "Quanto guadagna il Sudmilano",
+   "sommario": "I redditi dichiarati nei quattordici comuni dell'area Paullese, comune per comune: 129.553 contribuenti, reddito medio 31.497 €, San Donato a 37.674 € e San Giuliano a 27.179 €. Serie 2000-2024, crescita reale, composizione, classi di reddito e dossier delle fonti. Anno d'imposta 2024, report del 9 dicembre 2026.",
+   "inchiesta": "redditi-14-comuni-sudmilano-2024",
+   "tema": "Denaro pubblico",
+   "sezione": "inchieste",
+   "data": "2026-12-15",
+   "fonte": "articoli/redditi-14-comuni-sudmilano-2024-report.md",
    "formato": "Report d'inchiesta"
   }
  ]
