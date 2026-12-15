@@ -1,6 +1,60 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-15-1000",
+      "data": "2026-12-15",
+      "ora": "10:00",
+      "finestra": "00:00-10:00",
+      "voci": [
+        {
+          "testo": "Stati Uniti: 24 stati chiedono alla Commodity Futures Trading Commission di fermare la regola sulle mercati delle previsioni, finalizzata a inizio mese",
+          "ora": "00:06",
+          "fonte": "CNBC Finance"
+        },
+        {
+          "testo": "Cina: Tanboer, produttrice di abbigliamento outdoor, apre piatta a Hong Kong al prezzo dell'offerta di 11 dollari hongkonghesi, ha raccolto 613,4 milioni di dollari hongkonghesi (78,3 milioni di dollari) e scende fino al -7,4%: la debole domanda interna raffredda gli appetiti per le quotazioni consumistiche",
+          "ora": "02:26",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Hong Kong: diverse banche riprendono i mutui per i negozi retail, dopo due anni di congelamento, tra cui Bank of Singapore, OCBC e Shanghai Commercial Bank, con proprietà commerciali deprecate di oltre il 50%",
+          "ora": "03:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Aggiornamento Anthropic: un mese dopo l'offerta pubblica, le prime coperture dei 17 banchi d'affari sono tutte di acquisto o accumulo, con prezzo medio obiettivo 159 dollari contro la chiusura di 121,64 dollari dell'11 dicembre, spazio del 32-52%; le stesse stime mettono in conto un impegno di 901 miliardi di dollari per calcolo e infrastruttura e uno scenario ribassisto medio di 73 dollari, il 42% in meno",
+          "ora": "03:35",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Corea del Sud: indici e won crollano martedì perché gli investitori esteri riducono le posizioni in chip e banche, con preoccupazione per un allungamento della stretta monetaria globale",
+          "ora": "06:44",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Regno Unito: la crescita dei salari lordi, bonus inclusi, scende al 3,3% nei tre mesi a ottobre dal 3,6% di settembre e la disoccupazione sale, segnale di un mercato del lavoro fermo mentre la Banca d'Inghilterra è attesa a un rialzo dei tassi",
+          "ora": "08:24",
+          "fonte": "Guardian Business"
+        },
+        {
+          "testo": "Nvidia perde il 3,1% a 123,62 dollari, la chiusura più bassa da maggio 2025: azzera tutti i guadagni dall'annuncio del ritorno di Jensen Huang alla carica di amministratore delegato",
+          "ora": "09:10",
+          "fonte": "CNBC Markets"
+        }
+      ],
+      "sintesi": "La finestra restituisce un quadro di attenzione al costo del credito e alla sostenibilità delle crescità: dall'Asia ai mercati statunitensi, il tema dominante è la tensione tra la stretta monetaria e la domanda. Le azioni asiatiche si muovono sotto pressione, mentre gli investitori misurano la qualità della crescita tecnologica sul prezzo che sono disposti a pagare.",
+      "prospettiva": "La prossima settimana mette sul tavolo la Banca d'Inghilterra, attesa a un rialzo dei tassi, e i conti di Nvidia e Anthropic: i primi devono dimostrare che il calo non è una ripiegata tecnica, i secondi se la spesa di 901 miliardi di dollari si trasforma in ricavi. A Hong Kong, la ripresa dei mutui per i negozi si gioca sui volumi di scambio dei lendisti.",
+      "fonti": [
+        "Wallstreetcn",
+        "CNBC Markets",
+        "Guardian Business",
+        "SCMP Business",
+        "CNBC Finance",
+        "Bloomberg Markets"
+      ],
+      "testo": "Hong Kong: diverse banche riprendono i mutui per i negozi retail, dopo due anni di congelamento, tra cui Bank of Singapore, OCBC e Shanghai Commercial Bank, con proprietà commerciali deprecate di oltre il 50%"
+    },
+    {
       "slug": "2026-12-14-1800",
       "data": "2026-12-14",
       "ora": "18:00",
