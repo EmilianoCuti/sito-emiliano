@@ -1,6 +1,64 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-15-1758",
+      "data": "2026-12-15",
+      "ora": "17:58",
+      "finestra": "15:00-19:00 Italia (14:00-18:00 UTC)",
+      "voci": [
+        {
+          "testo": "La più grande fondazione pensionistica di Danimarca ha aumentato gli investimenti in azioni locali, finanziati soprattutto vendendo azioni americane, per sfruttare valutazioni favorevoli e ridurre la concentrazione",
+          "ora": "14:23",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Exxon avvisa i senatori che una tassa sui profitti del petrolio legata alla guerra in Iran alzerebbe i prezzi dei carburanti; sei compagnie petrolifere hanno risposto all'inchiesta del Senato",
+          "ora": "14:28",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "Il 14% dei prestiti privati al software è stato svalutato di oltre il 20% nel secondo trimestre e altri 9% hanno perso più della metà del valore: su un mercato di 2.000 miliardi di dollari le perdite contabili potrebbero superare i 20 miliardi; l'indice del credito privato guadagna 1,7% nel trimestre, contro il 1,4% delle obbligazioni societarie di alta qualità",
+          "ora": "15:03",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Irregular, casa israeliana che verifica le vulnerabilità delle aziende dell'intelligenza artificiale, triplica la valutazione a 1,5 miliardi di dollari in un round di raccolta, con l'allarme in crescita sugli attacchi informatici alimentati dall'AI",
+          "ora": "15:28",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "A Wall Street la seduta resta negativa: Dow -0,8%, S&P 500 -0,5%, Nasdaq -0,1% e semiconduttori in linea; l'inflazione appare ostinata e alimenta le aspettative di nuovi rialzi della Fed",
+          "ora": "15:44",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Bitcoin perde circa 4,5% e scende a circa 44.292 dollari, con oltre 130mila liquidazioni forzate in 24 ore; il dollaro supera il 106, primo livello da marzo 2025, l'oro guadagna oltre l'1% a 3.700 dollari l'oncia e l'argento oltre l'1,5%",
+          "ora": "15:44",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Pfizer previsioni 2027 prudenti e impatto di 5 miliardi di dollari sul fatturato annuo per la scadenza dei brevetti di alcuni prodotti più vecchi",
+          "ora": "15:45",
+          "fonte": "CNBC Markets"
+        },
+        {
+          "testo": "La FCA, watchdog britannico, abbandona il programma di indennizzo da 9,1 miliardi di sterline sui prestiti auto dopo aver ammesso errori nei dati; i critici parlano di grave imbarazzo per l'autorità",
+          "ora": "16:06",
+          "fonte": "Guardian Business"
+        }
+      ],
+      "sintesi": "La seduta europea è chiusa, quella americana è ancora aperta: la giornata è dominata dall'inflazione ostinata, che ha spinto il dollaro oltre il 106 e pesato sul sentimento, mentre il bitcoin ha ceduto in modo sensibile. Contano i risultati di Oracle e le avvertenze di Pfizer, ma anche il segnale che il credito privato al software sta cedendo sotto la pressione dell'AI.",
+      "prospettiva": "Da seguire le vendite al dettaglio di mercoledì e i conti di Micron di giovedì, due eventi che condizioneranno il sentimento sui semiconduttori. Nel frattempo il mercato si gioca sulla curva dei tassi dopo l'inflazione, e il credito privato resta il punto cieco, perché le perdite si conosceranno solo con i dati dei prossimi trimestri.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Wallstreetcn",
+        "CNBC Markets",
+        "Guardian Business",
+        "Bloomberg Tech"
+      ],
+      "testo": "La più grande fondazione pensionistica di Danimarca ha aumentato gli investimenti in azioni locali, finanziati soprattutto vendendo azioni americane, per sfruttare valutazioni favorevoli e ridurre la concentrazione"
+    },
+    {
       "slug": "2026-12-15-1000",
       "data": "2026-12-15",
       "ora": "10:00",
@@ -112,65 +170,6 @@
         "Le Monde Eco"
       ],
       "testo": "L'Arcom ha annunciato due nuove sanzioni contro CNews, del gruppo Bolloré, per un complessivo di 650 mila euro"
-    },
-    {
-      "slug": "2026-12-12-2000",
-      "data": "2026-12-12",
-      "ora": "20:00",
-      "finestra": "18:00-19:00",
-      "voci": [
-        {
-          "testo": "Michael Contopoulos di Janus Henderson Investors avverte che potrebbe essere in corso un dilemma per la Federal Reserve, in un momento in cui la crescita fa temere un rallentamento",
-          "ora": "18:00",
-          "fonte": "CNBC Finance"
-        },
-        {
-          "testo": "Il presidente Donald Trump ha firmato il provvedimento di spesa federale che evita la sospensione delle attività federali e finanzia la maggior parte degli enti statali fino al 19 marzo",
-          "ora": "18:03",
-          "fonte": "Bloomberg Politics"
-        },
-        {
-          "testo": "Dal 2028 RTL e Sky non trasmetteranno più gare di Formula 1 in Germania: il gruppo televisivo unito ha ceduto i diritti, giudicandoli economicamente privi di senso",
-          "ora": "18:19",
-          "fonte": "Spiegel Top"
-        },
-        {
-          "testo": "L'incidente presso Principal Financial Group ha bloccato i clienti nell'accesso ai propri conti per giorni e riaccende il dibattito sulle salvaguardie che l'industria manca",
-          "ora": "18:20",
-          "fonte": "CNBC Markets"
-        },
-        {
-          "testo": "Circa 130.000 persone hanno protestato contro il governo dell'AfD in Sassonia-Anhalt; il leader dei Verdi ha invitato la CDU ad aderire alle manifestazioni",
-          "ora": "18:30",
-          "fonte": "Zeit Online"
-        },
-        {
-          "testo": "La Norvegia prepara la popolazione alla guerra con l'anno della difesa totale, un modello che Berlino guarda con interesse",
-          "ora": "18:37",
-          "fonte": "Zeit Online"
-        },
-        {
-          "testo": "Il servizio di investimento gestito di 岡三UBS costruito sulla piattaforma 4RAP di FOLIO ha superato i 200 miliardi di yen di attivi raccolti",
-          "ora": "18:40",
-          "fonte": "PR Times Business"
-        },
-        {
-          "testo": "Una ricerca di Gommari rileva che tra il 3,2% e l'85,3% delle aziende che esternalizzano pubblicano i prezzi sui propri siti, a seconda dei 12 settori esaminati",
-          "ora": "18:40",
-          "fonte": "PR Times Business"
-        }
-      ],
-      "sintesi": "Mercati chiusi, borse non attive: la giornata si chiude su una finestra di politica economica americana e su una crisi tecnica in banca; le quotazioni di lunedì saranno la prima a misurare l'impatto.",
-      "prospettiva": "Da seguire la scadenza del 19 marzo del provvedimento di spesa e la risposta della Fed al dilemma segnalato da Janus Henderson; sui mercati, l'apertura di lunedì.",
-      "fonti": [
-        "Bloomberg Politics",
-        "CNBC Finance",
-        "CNBC Markets",
-        "Spiegel Top",
-        "PR Times Business",
-        "Zeit Online"
-      ],
-      "testo": "La Norvegia prepara la popolazione alla guerra con l'anno della difesa totale, un modello che Berlino guarda con interesse"
     }
   ]
 }
