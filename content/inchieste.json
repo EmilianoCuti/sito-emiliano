@@ -2249,6 +2249,130 @@
     "gialli-sudmilano",
     "reati-donne-sudmilano"
    ]
+  },
+  {
+   "slug": "aziende-rischio-incidente-rilevante-sud-milano",
+   "titolo": "Aziende a rischio di incidente rilevante nel Sud Milano",
+   "occhiello": "Rischio industriale · stabilimenti Seveso",
+   "data": "2026-12-15",
+   "tema": "Ambiente",
+   "territorio": "Zona Sud Est della Città metropolitana di Milano (14 comuni, con evidenza separata di San Colombano al Lambro)",
+   "sintesi": "Dieci stabilimenti a rischio di incidente rilevante nei quattordici comuni della zona Sud Est: cinque di soglia superiore e cinque di soglia inferiore. Il rischio è concentrato in due comuni, San Giuliano Milanese e Tribiano, con tre impianti ciascuno; otto comuni non ne hanno alcuno. L'incidente più grave del decennio, il rogo Nitrolchimica del 7 settembre 2022, non è avvenuto in uno stabilimento Seveso. Ricerca chiusa il 9 dicembre 2026 sull'inventario ISPRA.",
+   "punto": [
+    "Sei comuni su quattordici ospitano almeno un impianto Seveso, e sei dei dieci stabilimenti stanno in due soli comuni: San Giuliano Milanese (tre, tutti di soglia superiore) e Tribiano (tre, tutti di soglia inferiore). Poi Paullo e Mediglia (soglia superiore), Carpiano e San Donato Milanese (soglia inferiore). Non è un rischio diffuso sul territorio: è un sistema industriale lineare lungo la via Emilia e la ferrovia Milano-Piacenza. Undici stabilimenti se si aggiunge San Colombano al Lambro, il comune che resta fuori se il perimetro è di quattordici.",
+    "Negli stabilimenti Seveso del perimetro risultano quattro episodi documentati tra il 2023 e il 2026, nessuno con feriti gravi: l'inalazione di acetone e acetonitrile alla ACS-Dobfar di Tribiano, la fuoriuscita di ammoniaca alla Cambrex di Paullo e due eventi alla Mapei di Mediglia. L'incidente più grave resta fuori dal registro Seveso: l'incendio del 7 settembre 2022 alla Nitrolchimica di San Giuliano Milanese, che non compare nell'inventario nazionale. I conteggi ISPRA e ARPA non coincidono e le discrepanze sono riportate, non mediate; il totale di dieci è provvisorio per difetto, perché almeno un impianto sfugge alla ricerca pubblica."
+   ],
+   "numeri": [
+    {
+     "v": "10",
+     "l": "stabilimenti RIR",
+     "n": "nei 14 comuni della zona Sud Est"
+    },
+    {
+     "v": "5+5",
+     "l": "soglia superiore + inferiore",
+     "n": "Allegato 1 e Allegato 2"
+    },
+    {
+     "v": "6",
+     "l": "in due soli comuni",
+     "n": "San Giuliano Milanese e Tribiano, 3 ciascuno"
+    },
+    {
+     "v": "8",
+     "l": "comuni senza impianti",
+     "n": "su 14 della zona"
+    }
+   ],
+   "metodo": [
+    "Inventario ISPRA (Portale Seveso) consultato il 9/12/2026: elenco nazionale, schede dei singoli stabilimenti, soglie e notifiche.",
+    "Piani di emergenza esterna della Prefettura di Milano per descrizione degli impianti, scenari e zone di rispetto.",
+    "Incidenti ricostruiti da fonti istituzionali e di stampa locale, con le divergenze riportate e non mediate.",
+    "Confronto dei conteggi ISPRA e ARPA Lombardia a livello nazionale, regionale e provinciale, con le differenze dichiarate."
+   ],
+   "fonti": [
+    "ISPRA — Portale Seveso, ricerca stabilimenti e schede (consultato 9/12/2026)",
+    "Prefettura di Milano — Piani di emergenza esterna",
+    "ARPA Lombardia — aziende a rischio di incidente rilevante e notizie",
+    "Comune di Paullo, Il Cittadino, Il Giorno, MilanoToday per gli episodi"
+   ],
+   "limiti": [
+    "Non esiste un elenco comunale verificato né un registro pubblico degli incidenti rilevanti per comune: il conteggio degli episodi è un minimo documentato, non un totale.",
+    "La lista pubblica ISPRA non è completa: La.Chi. di San Donato Milanese risulta attiva nella scheda ma assente dalla ricerca pubblica; il totale è provvisorio per difetto.",
+    "Nessun dato pubblico sui quantitativi di sostanze detenute: la graduatoria di rischio tra stabilimenti non è costruibile con le sole fonti aperte.",
+    "I totali ISPRA e ARPA non coincidono (248 contro 254 in Lombardia, 59 contro 61 a Milano) e il numero dei feriti del rogo del 2022 ha tre versioni incompatibili."
+   ],
+   "materiali": [
+    "Report completo con registro degli stabilimenti, registro degli incidenti, discrepanze e prossimi passi",
+    "Fonti principali con link e percorso di ricerca riutilizzabile"
+   ],
+   "correlati": [
+    "aziende-rischio-incidente-rilevante-provincia-lodi",
+    "aria-paullo",
+    "morti-bianche-lodi"
+   ]
+  },
+  {
+   "slug": "aziende-rischio-incidente-rilevante-provincia-lodi",
+   "titolo": "Aziende a rischio di incidente rilevante nella provincia di Lodi",
+   "occhiello": "Rischio industriale · stabilimenti Seveso",
+   "data": "2026-12-15",
+   "tema": "Ambiente",
+   "territorio": "Provincia di Lodi (60 comuni)",
+   "sintesi": "Venti stabilimenti a rischio di incidente rilevante in quattordici comuni della provincia di Lodi: dieci di soglia superiore e dieci di soglia inferiore. Quarantasei comuni non hanno alcun impianto RIR. La concentrazione è nel Basso Lodigiano e sulla via Emilia; Lodi città ha tre impianti. Quattro stabilimenti hanno almeno un evento documentato, cinque eventi in totale tra incidenti e sequestro giudiziario. Ricerca chiusa e revisionata il 9 dicembre 2026 sull'inventario ISPRA.",
+   "punto": [
+    "Terranova dei Passerini, Fombio, Guardamiglio e Tavazzano con Villavesco hanno due impianti ciascuno; Lodi città tre. Su dieci impianti di soglia superiore, sei hanno come scenario di riferimento una dispersione tossica, uno l'esplosione di perossidi, due l'incendio e uno non dichiara scenari con impatto esterno: il rischio prevalente non è solo l'incendio. Il quattordicesimo comune è Castelgerundo, dove ricade lo stabilimento Mariani che l'inventario ISPRA attribuisce ancora al comune soppresso di Cavacurta.",
+    "Quattro stabilimenti hanno almeno un evento documentato: la nube tossica alla Nordchem di Guardamiglio nel 2014 e il sequestro dello stesso stabilimento nel 2018, l'incendio alla Viscolube di Pieve Fissiraga nel 2015, il principio d'incendio alla Cosmosol di Mulazzano nel 2016 e l'intossicazione da anidride solforosa alla Sasol di Terranova nel 2021. La pagina «Piani Emergenza Esterna» della Prefettura di Lodi è vuota, ma i piani esistono e in gran parte sono pubblicati altrove: sei PEE e sei informative alla popolazione, con sei aziende senza documenti trovati. Dove un dato non è stato riverificato è scritto «non riverificato»."
+   ],
+   "numeri": [
+    {
+     "v": "20",
+     "l": "stabilimenti RIR",
+     "n": "in 14 comuni della provincia"
+    },
+    {
+     "v": "10+10",
+     "l": "soglia superiore + inferiore",
+     "n": "Allegato 1 e Allegato 2"
+    },
+    {
+     "v": "46",
+     "l": "comuni senza impianti",
+     "n": "su 60 della provincia"
+    },
+    {
+     "v": "5",
+     "l": "eventi documentati",
+     "n": "in 4 stabilimenti, 2014-2021"
+    }
+   ],
+   "metodo": [
+    "Inventario ISPRA e notifiche pubbliche (sezioni A1, D, F, H, L) consultati il 9/12/2026, con verifica incrociata del dossier con il CSV degli stabilimenti.",
+    "Piani di emergenza esterna e informative alla popolazione della Prefettura di Lodi e archivio «Seveso query» di ISPRA.",
+    "Incidenti ricostruiti da fonti istituzionali e di stampa locale, con le divergenze riportate e non mediate.",
+    "Registro delle verifiche del 9/12/2026: cosa è confermato, cosa corretto e cosa non verificabile, dichiarato nel report."
+   ],
+   "fonti": [
+    "ISPRA — Portale Seveso, schede e notifiche pubbliche (consultato 9/12/2026)",
+    "Prefettura di Lodi — pagina Protezione Civile, PEE e informative alla popolazione",
+    "ARPA Lombardia — aziende a rischio di incidente rilevante",
+    "ISTAT — elenco dei comuni; Il Cittadino e Il Giorno per gli episodi"
+   ],
+   "limiti": [
+    "Non esiste un registro pubblico degli incidenti rilevanti per comune: «nessun episodio trovato» significa che la ricerca non ha prodotto risultati, non che l'evento non sia avvenuto.",
+    "I quantitativi detenuti non sono pubblici e sedici stabilimenti su venti non hanno episodi trovati, per lo più con ricerca ferma alla rassegna stampa.",
+    "Totali nazionali e regionali non riverificati nella revisione del 9/12/2026; schede ISPRA e pagine della Prefettura in parte non apribili con strumenti automatici.",
+    "Sei aziende senza PEE o informativa trovati nell'elenco letto; il PEE Euticals pubblicato è l'edizione del giugno 2018."
+   ],
+   "materiali": [
+    "Report completo con registro degli stabilimenti, registro degli incidenti, piani di emergenza e discrepanze",
+    "Registro delle verifiche del 9 dicembre 2026 e percorso di ricerca riutilizzabile"
+   ],
+   "correlati": [
+    "aziende-rischio-incidente-rilevante-sud-milano",
+    "morti-bianche-lodi",
+    "case-vuote-lodigiano"
+   ]
   }
  ],
  "articoli": [
@@ -2416,6 +2540,28 @@
    "sezione": "finanza",
    "data": "2026-12-15",
    "fonte": "articoli/oracle-vende-cloud-e-brucia-cassa-il-conto-precede-i-ricavi.md"
+  },
+  {
+   "slug": "aziende-rischio-incidente-rilevante-sud-milano-report",
+   "titolo": "Aziende a rischio di incidente rilevante nel Sud Milano",
+   "sommario": "Dieci stabilimenti Seveso nei quattordici comuni della zona Sud Est, cinque di soglia superiore e cinque di soglia inferiore, concentrati a San Giuliano Milanese e Tribiano. Registro degli stabilimenti e degli incidenti, discrepanze non mediate, ricerca chiusa il 9 dicembre 2026.",
+   "inchiesta": "aziende-rischio-incidente-rilevante-sud-milano",
+   "tema": "Ambiente",
+   "sezione": "inchieste",
+   "data": "2026-12-15",
+   "fonte": "articoli/aziende-rischio-incidente-rilevante-sud-milano-report.md",
+   "formato": "Report d'inchiesta"
+  },
+  {
+   "slug": "aziende-rischio-incidente-rilevante-provincia-lodi-report",
+   "titolo": "Aziende a rischio di incidente rilevante nella provincia di Lodi",
+   "sommario": "Venti stabilimenti Seveso in quattordici comuni della provincia di Lodi, dieci di soglia superiore e dieci di soglia inferiore; quarantasei comuni senza impianti. Registro degli stabilimenti e degli incidenti, piani di emergenza, discrepanze e registro delle verifiche del 9 dicembre 2026.",
+   "inchiesta": "aziende-rischio-incidente-rilevante-provincia-lodi",
+   "tema": "Ambiente",
+   "sezione": "inchieste",
+   "data": "2026-12-15",
+   "fonte": "articoli/aziende-rischio-incidente-rilevante-provincia-lodi-report.md",
+   "formato": "Report d'inchiesta"
   }
  ]
 }
