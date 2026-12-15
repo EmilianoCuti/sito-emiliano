@@ -6,7 +6,8 @@ pubblica_diretta.py — pubblica l'edizione corrente di Finanza Oggi nella sezio
 
 Tutto in uno script (niente ragionamento del modello):
   1. legge il post pronto (default: tools/fb_post_text.txt, l'edizione corrente)
-  2. add_diretta.aggiungi_post -> content/diretta.json (dedup per data+ora)
+  2. add_diretta.aggiungi_post -> content/diretta.json (dedup per data+ora;
+     ritenzione: solo le 3 edizioni più recenti, la più vecchia viene cancellata)
   3. build.py -> rigenera sito/
   4. git add feed+sito, commit, push origin main
   5. GitHub Actions rigenera e deploya su Pages (costo zero)

@@ -26,6 +26,7 @@ sys.path.insert(0, os.path.join(HERE, "vendor"))
 import markdown
 
 OUT_DEFAULT = os.path.join(HERE, "sito")
+MAX_EDIZIONI_DIRETTA = 3  # ritenzione News in diretta (cancellazione in add_diretta.py)
 
 MESI = ["", "gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno",
         "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
@@ -616,7 +617,7 @@ VUOTO_DIRETTA = ('<div class="diretta-vuoto"><p>La diretta si popolerà con le e
 
 
 def diretta_index(site, notizie):
-    """Pagina della sezione "News in diretta" con tutte le edizioni."""
+    """Pagina della sezione "News in diretta" con le edizioni più recenti (max 3)."""
     if notizie:
         corpo = "".join(diretta_card(n, "../") for n in notizie)
         conta = "%d edizioni" % len(notizie)
@@ -947,6 +948,16 @@ def main():
     notizie = []
     if os.path.exists(os.path.join(HERE, "content", "diretta.json")):
         notizie = leggi_json("content/diretta.json").get("diretta", [])
+    # Difesa coerente con la ritenzione: sul sito al massimo le 3 più recenti,
+    # anche se i dati non fossero ancora stati tagliati alla pubblicazione.
+    def _chiave_diretta(n):
+        parti = (n.get("ora") or "0:00").split(":")
+        try:
+            hh, mm = int(parti[0]), int(parti[1]) if len(parti) > 1 else 0
+        except ValueError:
+            hh, mm = 0, 0
+        return (n.get("data") or "", hh, mm)
+    notizie = sorted(notizie, key=_chiave_diretta, reverse=True)[:MAX_EDIZIONI_DIRETTA]
 
     if os.path.isdir(out):
         for nome in os.listdir(out):

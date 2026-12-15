@@ -17,7 +17,9 @@ Opzionale/manuale (NON usato per il backfill iniziale):
 I post vengono analizzati (intestazione, bullet con orario e fonte, sintesi,
 prospettiva, fonti) e salvati in content/diretta.json, ordinati dal più recente.
 Deduplica per (data, ora): una nuova edizione con la stessa chiave sostituisce
-la precedente. Dopo l'aggiornamento rigenera il sito (build.py), salvo --no-build.
+la precedente. Ritenzione: restano solo le 3 edizioni più recenti; quando se ne
+pubblica una nuova, la più vecchia viene cancellata dai dati (resta nella
+storia Git). Dopo l'aggiornamento rigenera il sito (build.py), salvo --no-build.
 """
 import argparse
 import json
@@ -28,6 +30,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIRETTA_REL = os.path.join("content", "diretta.json")
+MAX_EDIZIONI = 3  # ritenzione News in diretta: solo le 3 edizioni più recenti
 
 MESI = {
     "gennaio": "01", "febbraio": "02", "marzo": "03", "aprile": "04",
@@ -154,11 +157,34 @@ def parse_post(testo, data=None, ora=None):
     }
 
 
+def _chiave(n):
+    """Chiave cronologica (data, ora) con ora normalizzata: '9:00' < '10:00'."""
+    ora = (n.get("ora") or "0:00").strip()
+    parti = ora.split(":")
+    try:
+        hh, mm = int(parti[0]), int(parti[1]) if len(parti) > 1 else 0
+    except ValueError:
+        hh, mm = 0, 0
+    return (n.get("data") or "", hh, mm)
+
+
+def ordina_e_taglia(notizie, massimo=MAX_EDIZIONI):
+    """Deduplica per (data, ora), ordina dal più recente, tiene solo `massimo`."""
+    per_chiave = {}
+    for n in notizie:
+        per_chiave[_chiave(n)] = n
+    ordinate = sorted(per_chiave.values(), key=_chiave, reverse=True)
+    return ordinate[:massimo]
+
+
 def unisci(notizie, voce):
-    """Aggiunge/sostituisce per (data, ora) e riordina dal più recente."""
-    per_chiave = {(n["data"], n["ora"]): n for n in notizie}
-    per_chiave[(voce["data"], voce["ora"])] = voce
-    return sorted(per_chiave.values(), key=lambda n: (n["data"], n["ora"]), reverse=True)
+    """Aggiunge/sostituisce per (data, ora), riordina e applica la ritenzione.
+
+    Restano solo le MAX_EDIZIONI più recenti: pubblicando una nuova edizione
+    la più vecchia viene cancellata. Aggiornare un'edizione esistente (stessa
+    data+ora) la sostituisce senza far sparire le altre.
+    """
+    return ordina_e_taglia(list(notizie) + [voce])
 
 
 def carica_diretta(root=HERE):

@@ -66,6 +66,15 @@ class TestPipeline(unittest.TestCase):
         shutil.copytree(ROOT, cls.tmp, dirs_exist_ok=True,
                         ignore=shutil.ignore_patterns(".git", "sito", "__pycache__",
                                                       "*.pyc", "*.gif", "odd", "tests", "verifica"))
+        # feed seminato con 3 edizioni più vecchie della fixture: pubblicando
+        # la fixture (19/11 18:00) la più vecchia deve essere cancellata
+        seme = [{"slug": "%s-%s" % (d, o.replace(":", "")), "data": d, "ora": o,
+                 "finestra": "", "voci": [], "sintesi": "", "prospettiva": "",
+                 "fonti": []}
+                for d, o in [("2026-11-19", "10:00"), ("2026-11-18", "18:00"),
+                             ("2026-11-17", "18:00")]]
+        with open(os.path.join(cls.tmp, "content", "diretta.json"), "w", encoding="utf-8") as fh:
+            json.dump({"diretta": seme}, fh, ensure_ascii=False)
         git(cls.tmp, "init", "-b", "main")
         git(cls.tmp, "config", "user.email", "test@example.com")
         git(cls.tmp, "config", "user.name", "Test")
@@ -82,13 +91,17 @@ class TestPipeline(unittest.TestCase):
     def test_pipeline_e_dedup(self):
         import pubblica_diretta as P
         # 1) prima pubblicazione: feed + build + commit locale
-        # (il feed reale può già contenere edizioni: conteggi relativi)
+        # ritenzione: da 3 edizioni seminate resta a 3, la più vecchia sparisce
         n0 = len(feed(self.tmp))
+        self.assertEqual(n0, 3)
         code, msg = P.pubblica(self.post, self.tmp, push=False)
         self.assertEqual(code, 0, msg)
         self.assertIn("OK", msg)
         edizioni = feed(self.tmp)
-        self.assertEqual(len(edizioni), n0 + 1)
+        self.assertEqual(len(edizioni), 3)
+        self.assertEqual([(e["data"], e["ora"]) for e in edizioni],
+                         [("2026-11-19", "18:00"), ("2026-11-19", "10:00"),
+                          ("2026-11-18", "18:00")])
         fixture = [e for e in edizioni if e["data"] == "2026-11-19" and e["ora"] == "18:00"]
         self.assertEqual(len(fixture), 1)
         with open(os.path.join(self.tmp, "sito", "news-in-diretta", "index.html"), encoding="utf-8") as fh:
@@ -101,7 +114,7 @@ class TestPipeline(unittest.TestCase):
         code, msg = P.pubblica(self.post, self.tmp, push=False)
         self.assertEqual(code, 0, msg)
         self.assertIn("nessuna modifica", msg)
-        self.assertEqual(len(feed(self.tmp)), n0 + 1)
+        self.assertEqual(len(feed(self.tmp)), 3)
         n2 = git(self.tmp, "rev-list", "--count", "HEAD").stdout.strip()
         self.assertEqual(n1, n2)
 

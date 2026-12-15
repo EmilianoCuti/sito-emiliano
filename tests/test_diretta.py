@@ -61,6 +61,12 @@ class TestParser(unittest.TestCase):
         self.assertIsNone(D.da_nome_file("fb_post_text_backup_pre18_20261119.txt"))
 
 
+def edizione(data, ora, marker=""):
+    return {"slug": "%s-%s" % (data, ora.replace(":", "")), "data": data,
+            "ora": ora, "finestra": "", "voci": [], "sintesi": marker,
+            "prospettiva": "", "fonti": []}
+
+
 class TestUnione(unittest.TestCase):
     def test_dedup_per_data_ora(self):
         import add_diretta as D
@@ -74,6 +80,40 @@ class TestUnione(unittest.TestCase):
         # ordinamento: più recente in testa
         self.assertEqual(out[0]["ora"], "18:00")
         self.assertEqual(out[1]["ora"], "14:00")
+
+    def test_ritenzione_tre_edizioni(self):
+        import add_diretta as D
+        self.assertEqual(D.MAX_EDIZIONI, 3)
+        out = []
+        for data, ora in [("2026-12-12", "20:00"), ("2026-12-14", "18:00"),
+                          ("2026-12-15", "10:00")]:
+            out = D.unisci(out, edizione(data, ora))
+        self.assertEqual([(n["data"], n["ora"]) for n in out],
+                         [("2026-12-15", "10:00"), ("2026-12-14", "18:00"),
+                          ("2026-12-12", "20:00")])
+        # quarta edizione (la più recente): la più vecchia viene cancellata
+        out = D.unisci(out, edizione("2026-12-15", "18:00"))
+        self.assertEqual([(n["data"], n["ora"]) for n in out],
+                         [("2026-12-15", "18:00"), ("2026-12-15", "10:00"),
+                          ("2026-12-14", "18:00")])
+
+    def test_aggiornamento_edizione_esistente_non_cancella_altre(self):
+        import add_diretta as D
+        out = [edizione("2026-12-15", "10:00"), edizione("2026-12-14", "18:00"),
+               edizione("2026-12-12", "20:00")]
+        out = D.unisci(out, edizione("2026-12-14", "18:00", marker="aggiornata"))
+        self.assertEqual(len(out), 3)
+        self.assertEqual([n["data"] for n in out],
+                         ["2026-12-15", "2026-12-14", "2026-12-12"])
+        self.assertEqual(out[1]["sintesi"], "aggiornata")
+
+    def test_ordinamento_robusto_ora_senza_zero(self):
+        import add_diretta as D
+        out = D.ordina_e_taglia([edizione("2026-12-15", "9:00"),
+                                 edizione("2026-12-15", "10:00"),
+                                 edizione("2026-12-15", "18:00"),
+                                 edizione("2026-12-14", "18:00")])
+        self.assertEqual([n["ora"] for n in out], ["18:00", "10:00", "9:00"])
 
 
 class TestRender(unittest.TestCase):
@@ -149,7 +189,10 @@ class TestBuildReale(unittest.TestCase):
             with open(os.path.join(out, "news-in-diretta", "index.html"), encoding="utf-8") as fh:
                 news = fh.read()
             self.assertIn("News in diretta", news)
-            self.assertIn("diretta-card", news)
+            # ritenzione: al massimo 3 edizioni sul sito
+            self.assertLessEqual(news.count('class="diretta-card"'), 3)
+            with open(os.path.join(out, "index.html"), encoding="utf-8") as fh:
+                self.assertIn("edizioni", fh.read())
             with open(os.path.join(out, "finanza", "diretta.html"), encoding="utf-8") as fh:
                 self.assertIn("../news-in-diretta/", fh.read())
             for sez in ("ai", "informatica"):
