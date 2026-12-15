@@ -183,7 +183,7 @@ def voce(titolo, href, meta, prefix=""):
     )
 
 
-def home(site, inchieste, articoli, atlante):
+def home(site, inchieste, articoli, atlante, notizie=None):
     a = site["autore"]
     h = site["home"]
     i3 = h.get("intro_3d", {})
@@ -192,6 +192,8 @@ def home(site, inchieste, articoli, atlante):
     def conta(sid):
         if sid == "inchieste":
             return len(inchieste)
+        if sid == "news-in-diretta":
+            return len(notizie or [])
         return len([x for x in articoli if x.get("sezione") == sid])
 
     def ultime(sid):
@@ -200,7 +202,15 @@ def home(site, inchieste, articoli, atlante):
             sel.reverse()
             return "".join(voce(i["titolo"], "inchieste/%s.html" % i["slug"],
                                 "%s<br><b>%s</b>" % (esc(i["tema"]), data_breve(i["data"]))) for i in sel)
-        sel = [x for x in articoli if x.get("sezione") == sid][:2]
+        if sid == "news-in-diretta":
+            return "".join(
+                voce("Finanza oggi — %s · %s" % (data_it(n["data"]), n["ora"]),
+                     "news-in-diretta/#%s" % n["slug"],
+                     "%s<br><b>%s</b>" % (esc("finestra " + n["finestra"]) if n.get("finestra") else "Edizione",
+                                          data_breve(n["data"])))
+                for n in (notizie or [])[:2])
+        sel = sorted([x for x in articoli if x.get("sezione") == sid],
+                     key=lambda x: x.get("data", ""), reverse=True)[:2]
         return "".join(voce(x["titolo"], "articoli/%s.html" % x["slug"],
                             "%s<br><b>%s</b>" % (esc(x["tema"]), data_breve(x.get("data", "2026-01-01")))) for x in sel)
 
@@ -209,6 +219,8 @@ def home(site, inchieste, articoli, atlante):
         q = conta(s["id"])
         if s["id"] == "inchieste":
             unita = "inchiesta" if q == 1 else "inchieste"
+        elif s["id"] == "news-in-diretta":
+            unita = "edizione" if q == 1 else "edizioni"
         else:
             unita = "articolo" if q == 1 else "articoli"
         cards.append(
@@ -603,48 +615,47 @@ VUOTO_DIRETTA = ('<div class="diretta-vuoto"><p>La diretta si popolerà con le e
                  '(10:00 · 14:00 · 18:00) a partire dalla pubblicazione del sito.</p></div>')
 
 
-def diretta_block(notizie, prefix="../", limite=6):
-    """Blocco "News in diretta" in cima alla pagina Finanza (anche vuoto)."""
-    if not notizie:
-        corpo, link = VUOTO_DIRETTA, ""
-    else:
-        corpo = "".join(diretta_card(n, prefix) for n in notizie[:limite])
-        link = '<p class="diretta-tutte"><a class="bottone" href="diretta.html">Tutte le edizioni →</a></p>'
-    return """<div class="shell">
- <section class="diretta" aria-label="News in diretta">
-  <div class="diretta-intesta">
-   <p class="pagina-occhiello">In diretta</p>
-   <h2 class="diretta-titolo">News in diretta</h2>
-   <p class="diretta-sotto">Le edizioni di Finanza Oggi dai cron job, dalla più recente.</p>
-  </div>
-  %s
-  %s
- </section>
-</div>
-""" % (corpo, link)
-
-
 def diretta_index(site, notizie):
-    """Pagina dedicata con tutte le edizioni della diretta (finanza/diretta.html)."""
+    """Pagina della sezione "News in diretta" con tutte le edizioni."""
     if notizie:
         corpo = "".join(diretta_card(n, "../") for n in notizie)
         conta = "%d edizioni" % len(notizie)
     else:
         corpo, conta = VUOTO_DIRETTA, "0 edizioni"
     corpo = """<div class="shell">
- <p class="pagina-occhiello"><a href="index.html">Finanza</a> · In diretta</p>
+ <p class="pagina-occhiello">In diretta</p>
  <h1 class="archivio-titolo">News in diretta</h1>
- <p class="archivio-sommario">Le edizioni di Finanza Oggi prodotte dai cron job. %s.</p>
+ <p class="archivio-sommario">Le edizioni di Finanza Oggi prodotte dai cron job, dalla più recente. %s.</p>
  <section class="diretta diretta--pagina" aria-label="Edizioni">
  %s
  </section>
 </div>""" % (conta, corpo)
-    return pagina("News in diretta — Finanza — {AUTORE}",
+    return pagina("News in diretta — {AUTORE}",
                   "Le edizioni di Finanza Oggi dai cron job, in ordine cronologico.",
-                  corpo, "../", "finanza", site)
+                  corpo, "../", "news-in-diretta", site)
+
+
+def diretta_redirect(site):
+    """Rimando legacy: finanza/diretta.html -> sezione News in diretta."""
+    corpo = """<div class="shell">
+ <p class="pagina-occhiello">In diretta</p>
+ <h1 class="archivio-titolo">News in diretta</h1>
+ <p class="archivio-sommario">Le edizioni di Finanza Oggi sono ora nella sezione
+ <a href="../news-in-diretta/">News in diretta</a>.</p>
+</div>"""
+    html = pagina("News in diretta — {AUTORE}",
+                  "Le edizioni di Finanza Oggi dai cron job, in ordine cronologico.",
+                  corpo, "../", "news-in-diretta", site)
+    return html.replace(
+        '<meta name="viewport" content="width=device-width, initial-scale=1">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+        '<meta http-equiv="refresh" content="0; url=../news-in-diretta/">\n'
+        '<link rel="canonical" href="../news-in-diretta/">', 1)
 
 
 def sezione_index(site, sez, articoli, per_slug, notizie=None, inchieste=None):
+    if sez["id"] == "news-in-diretta":
+        return diretta_index(site, notizie or [])
     items = [a for a in articoli if a.get("sezione") == sez["id"]]
     dossiers = sorted([i for i in (inchieste or []) if i["tema"].lower() == sez["titolo"].lower()],
                       key=lambda i: i["data"], reverse=True)
@@ -707,8 +718,6 @@ def sezione_index(site, sez, articoli, per_slug, notizie=None, inchieste=None):
 </div>
 """ % (esc(sez["occhiello"]), esc(sez["titolo"]), esc(sez["descrizione"]), conteggio,
        "".join(chips), len(items), unita, blocco_inchieste, titolo_articoli, "".join(righe), vuoto)
-    if sez["id"] == "finanza" and notizie is not None:
-        corpo = diretta_block(notizie, "../") + corpo
     return pagina("%s — {AUTORE}" % sez["titolo"], sez["descrizione"], corpo, "../", sez["id"], site)
 
 
@@ -978,7 +987,7 @@ def main():
             fh.write(contenuto)
         pagine.append(rel)
 
-    scrivi("index.html", home(site, inchieste, articoli, dati))
+    scrivi("index.html", home(site, inchieste, articoli, dati, notizie))
     scrivi("inchieste/index.html", archivio_inchieste(site, inchieste))
     for i in inchieste:
         scrivi("inchieste/%s.html" % i["slug"], dossier(site, i, inchieste, articoli))
@@ -988,10 +997,10 @@ def main():
         scrivi("articoli/%s.html" % a["slug"], articolo(site, a, per_slug))
     for s in site["sezioni"]:
         if s["id"] != "inchieste":
-            nd = notizie if s["id"] == "finanza" else None
+            nd = notizie if s["id"] == "news-in-diretta" else None
             scrivi(s["url"] + "index.html", sezione_index(site, s, articoli, per_slug, notizie=nd, inchieste=inchieste))
     if any(s["id"] == "finanza" for s in site["sezioni"]):
-        scrivi("finanza/diretta.html", diretta_index(site, notizie))
+        scrivi("finanza/diretta.html", diretta_redirect(site))
     scrivi("chi-sono/index.html", chi_sono(site))
     scrivi("404.html", non_trovata(site))
 

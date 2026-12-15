@@ -1,4 +1,4 @@
-"""Test della sezione "News in diretta" (post dei cron finanza) in Finanza.
+"""Test della sezione a parte "News in diretta" (post dei cron finanza).
 
 Esegui:  python -m unittest discover -s tests -v
 Il parser/importer usa fixture temporanee; il test di build copia il progetto
@@ -77,21 +77,21 @@ class TestUnione(unittest.TestCase):
 
 
 class TestRender(unittest.TestCase):
-    def test_block_e_index(self):
+    def test_index_e_redirect_legacy(self):
         import add_diretta as D
         import build as B
         notizie = [D.parse_post(POST_ESEMPIO, data="2026-11-19", ora="18:00")]
-        block = B.diretta_block(notizie, "../", limite=6)
-        self.assertIn("News in diretta", block)
-        self.assertIn("1.500 miliardi", block)
-        self.assertIn("diretta.html", block)
         site = B.leggi_json("content/site.json")
         page = B.diretta_index(site, notizie)
         self.assertIn("News in diretta", page)
+        self.assertIn("1.500 miliardi", page)
         self.assertIn("Guardian Tech", page)
+        # vecchia collocazione: rimando alla nuova sezione
+        redirect = B.diretta_redirect(site)
+        self.assertIn("../news-in-diretta/", redirect)
 
 
-class TestBuildFinanza(unittest.TestCase):
+class TestBuildSezioneDiretta(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(prefix="sito-diretta-")
         shutil.copytree(ROOT, self.tmp, dirs_exist_ok=True,
@@ -104,25 +104,40 @@ class TestBuildFinanza(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
-    def test_diretta_in_finanza_non_altrove(self):
+    def test_diretta_sezione_a_parte_non_in_finanza(self):
         out = os.path.join(self.tmp, "sito")
         r = subprocess.run([sys.executable, os.path.join(self.tmp, "build.py"), "--out", out],
                            capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stderr)
+        # Finanza: solo articoli, nessun blocco/card della diretta
+        # (il nome resta solo nella navigazione, come voce di sezione)
         with open(os.path.join(out, "finanza", "index.html"), encoding="utf-8") as fh:
             fin = fh.read()
-        self.assertIn("News in diretta", fin)
-        self.assertIn("1.500 miliardi", fin)
-        self.assertTrue(os.path.exists(os.path.join(out, "finanza", "diretta.html")))
+        self.assertNotIn("diretta-card", fin)
+        self.assertNotIn("1.500 miliardi", fin)
+        self.assertIn("news-in-diretta/", fin)  # voce in navigazione
+        # sezione a parte con le edizioni
+        with open(os.path.join(out, "news-in-diretta", "index.html"), encoding="utf-8") as fh:
+            news = fh.read()
+        self.assertIn("News in diretta", news)
+        self.assertIn("1.500 miliardi", news)
+        # rimando legacy dai vecchi link
+        with open(os.path.join(out, "finanza", "diretta.html"), encoding="utf-8") as fh:
+            self.assertIn("../news-in-diretta/", fh.read())
+        # home: card della nuova sezione con conteggio edizioni
+        with open(os.path.join(out, "index.html"), encoding="utf-8") as fh:
+            home = fh.read()
+        self.assertIn("news-in-diretta/", home)
+        self.assertIn("1 edizione", home)
         for sez in ("ai", "informatica"):
             with open(os.path.join(out, sez, "index.html"), encoding="utf-8") as fh:
-                self.assertNotIn("News in diretta", fh.read(), sez)
+                self.assertNotIn("diretta-card", fh.read(), sez)
 
 
-class TestBuildVuoto(unittest.TestCase):
-    """Condizione reale iniziale: nessuna edizione, sezione preparata ma vuota."""
+class TestBuildReale(unittest.TestCase):
+    """Build sul repo reale: edizioni presenti nella nuova sezione."""
 
-    def test_sezione_preparata_vuota(self):
+    def test_sezione_con_edizioni_reali(self):
         out = tempfile.mkdtemp(prefix="sito-diretta-vuoto-")
         try:
             r = subprocess.run([sys.executable, os.path.join(ROOT, "build.py"), "--out", out],
@@ -130,12 +145,16 @@ class TestBuildVuoto(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stderr)
             with open(os.path.join(out, "finanza", "index.html"), encoding="utf-8") as fh:
                 fin = fh.read()
-            self.assertIn("News in diretta", fin)
-            self.assertIn("diretta-vuoto", fin)
-            self.assertTrue(os.path.exists(os.path.join(out, "finanza", "diretta.html")))
+            self.assertNotIn("diretta-card", fin)
+            with open(os.path.join(out, "news-in-diretta", "index.html"), encoding="utf-8") as fh:
+                news = fh.read()
+            self.assertIn("News in diretta", news)
+            self.assertIn("diretta-card", news)
+            with open(os.path.join(out, "finanza", "diretta.html"), encoding="utf-8") as fh:
+                self.assertIn("../news-in-diretta/", fh.read())
             for sez in ("ai", "informatica"):
                 with open(os.path.join(out, sez, "index.html"), encoding="utf-8") as fh:
-                    self.assertNotIn("News in diretta", fh.read(), sez)
+                    self.assertNotIn("diretta-card", fh.read(), sez)
         finally:
             shutil.rmtree(out, ignore_errors=True)
 

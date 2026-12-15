@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-add_diretta.py — alimenta la sezione "News in diretta" della Finanza.
+add_diretta.py — alimenta la sezione "News in diretta" del sito.
 
 La diretta pubblica SOLO i post dei cron job (edizioni FINANZA OGGI 10/14/18),
 a partire dalla pubblicazione del sito. Niente archivio storico: il feed parte
