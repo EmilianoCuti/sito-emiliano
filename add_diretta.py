@@ -97,7 +97,8 @@ def parse_post(testo, data=None, ora=None):
         s = r.strip()
         if not s:
             continue
-        if "SINTESI MERCATO" in s:
+        if "SINTESI" in s and not s.startswith(("•", "- ")):
+            # intestazione "📊 SINTESI MERCATO" oppure solo "📊 SINTESI"
             sezione = "sintesi"
             continue
         if "PROSPETTIVA" in s:
@@ -111,7 +112,7 @@ def parse_post(testo, data=None, ora=None):
             bullet = s.lstrip("•- ").strip()
             if sezione == "voci":
                 m = RE_CODA.search(bullet)
-                testo = bullet[:m.start()].strip() if m else bullet
+                testo_voce = bullet[:m.start()].strip() if m else bullet
                 if not m:
                     # La coda orario/fonte può essere su una riga successiva:
                     # il testo comprende la voce e le righe descrittive fino a quella riga.
@@ -127,9 +128,9 @@ def parse_post(testo, data=None, ora=None):
                             break
                     parti = [p for p in parti if p]
                     sep = "" if parti[0].endswith((".", "!", "?", ":")) else ". "
-                    testo = sep.join(parti).strip() if len(parti) > 1 else parti[0]
+                    testo_voce = sep.join(parti).strip() if len(parti) > 1 else parti[0]
                 if m:
-                    voci.append({"testo": testo, "ora": m.group(1), "fonte": m.group(2).strip()})
+                    voci.append({"testo": testo_voce, "ora": m.group(1), "fonte": m.group(2).strip()})
                 else:
                     voci.append({"testo": bullet, "ora": "", "fonte": ""})
             elif sezione == "sintesi":

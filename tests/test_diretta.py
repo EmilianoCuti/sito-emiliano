@@ -54,6 +54,20 @@ class TestParser(unittest.TestCase):
         self.assertEqual(v["ora"], "18:00")
         self.assertEqual(v["data"], "2026-11-19")
 
+    def test_parse_sintesi_senza_mercato_e_senza_finestra(self):
+        # Edizione 16/12/2026 ore 10: intestazione "ore 10", nessuna
+        # finestra dichiarata, sezione "📊 SINTESI" (senza MERCATO).
+        import add_diretta as D
+        post = POST_ESEMPIO.replace("📊 SINTESI MERCATO", "📊 SINTESI")
+        post = post.replace(" — finestra 14:00-18:00", "")
+        v = D.parse_post(post, data="2026-11-19", ora="10:00")
+        self.assertEqual(v["finestra"], "")
+        self.assertIn("Anthropic esordisce", v["sintesi"])
+        self.assertIn("prima seduta", v["prospettiva"])
+        self.assertEqual(len(v["voci"]), 2)
+        # il campo testo conserva il post integrale, non l'ultima voce
+        self.assertEqual(v["testo"], post.strip())
+
     def test_nome_file(self):
         import add_diretta as D
         self.assertEqual(D.da_nome_file("fb_post_2026-11-19_1800.txt"),

@@ -1,6 +1,53 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-16-1000",
+      "data": "2026-12-16",
+      "ora": "10:00",
+      "finestra": "",
+      "voci": [
+        {
+          "testo": "Il mercato giapponese considera quasi certo il rialzo dei tassi della Bank of Japan a 1,5% venerdì, il livello più alto in 31 anni, con inflazione elevata, economia in ripresa e yen debole",
+          "ora": "04:56",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "I titoli di Stato cinesi a 10 anni scendono a minimi storici: 1,5% alla chiusura di martedì, 1,485% nella mattinata di mercoledì, poi un rimbalzo; il divario con i Treasury americani resta ampio e le azioni continentali sono deboli da luglio",
+          "ora": "07:02",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Nvidia torna al centro del dibattito sulla valutazione dell'intelligenza artificiale: dopo il -50,2% dal massimo di 239,24 dollari del 6 ottobre, chiude martedì a 119,22 dollari, -3,6%, e ha perso il 36% nel 2026; circa 2,9 trilioni di capitalizzazione svaniscono, mentre l'indice PHLX Semiconductor resta in plus di circa 25%",
+          "ora": "07:53",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Bitcoin scende intorno a 44 mila dollari, con un minimo a -2,4%, e il calo dell'anno resta intorno al 50%: da quasi 88 mila dollari a inizio anno è il peggior asset principale del 2026, contro +37% del Brent, +12,7% dell'indice Bloomberg materie prime e -15% dell'oro; le uscite nette dagli ETF spot superano i 7 miliardi e il mercato crypto ha perso oltre 1,3 trilioni",
+          "ora": "07:57",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "L'inflazione al consumo del Regno Unito resta ferma al 3,6% e la decisione della Bank of England si avvicina",
+          "ora": "08:49",
+          "fonte": "Guardian Business"
+        },
+        {
+          "testo": "I futures americani recuperano: Nasdaq +1%, S&P 500 +0,6%, Anthropic +4% in apertura; il Treasury a 10 anni sale di 2 punti base al 4,85%, l'euro scende a 1,0740 dollaro e lo yen resta intorno a 162",
+          "ora": "09:02",
+          "fonte": "Wallstreetcn"
+        }
+      ],
+      "sintesi": "Un anno in cui il ruolo di asset difensivo si è incrinato: l'intelligenza artificiale torna sotto la lente del mercato con Nvidia, la Cina sposta i capitali verso i titoli di Stato, il Giappone avvicina una normalizzazione già quasi comprata dal mercato e l'inflazione britannica resta testarda. Bitcoin, doveva funzionare da copertura in un anno segnato dalla guerra in Iran, dai dazi e dai tassi in salita, è il peggior asset principale, mentre i primi mercati americani rispondono con una ripresa fragile.",
+      "prospettiva": "La data chiave è venerdì 18 dicembre, con la decisione della Bank of Japan: un rialzo a 1,5% confermerebbe una traiettoria che il mercato ha già quasi incorporato. In Regno Unito resta da vedere come la Bank of England gestisce un'inflazione ferma al 3,6%.",
+      "fonti": [
+        "SCMP Business",
+        "Japan Times",
+        "Guardian Business",
+        "Wallstreetcn"
+      ],
+      "testo": "📌 FINANZA OGGI — 16 dicembre 2026, ore 10\n• Nvidia torna al centro del dibattito sulla valutazione dell'intelligenza artificiale: dopo il -50,2% dal massimo di 239,24 dollari del 6 ottobre, chiude martedì a 119,22 dollari, -3,6%, e ha perso il 36% nel 2026; circa 2,9 trilioni di capitalizzazione svaniscono, mentre l'indice PHLX Semiconductor resta in plus di circa 25% (07:53, SCMP Business)\n• I titoli di Stato cinesi a 10 anni scendono a minimi storici: 1,5% alla chiusura di martedì, 1,485% nella mattinata di mercoledì, poi un rimbalzo; il divario con i Treasury americani resta ampio e le azioni continentali sono deboli da luglio (07:02, SCMP Business)\n• Il mercato giapponese considera quasi certo il rialzo dei tassi della Bank of Japan a 1,5% venerdì, il livello più alto in 31 anni, con inflazione elevata, economia in ripresa e yen debole (04:56, Japan Times)\n• L'inflazione al consumo del Regno Unito resta ferma al 3,6% e la decisione della Bank of England si avvicina (08:49, Guardian Business)\n• Bitcoin scende intorno a 44 mila dollari, con un minimo a -2,4%, e il calo dell'anno resta intorno al 50%: da quasi 88 mila dollari a inizio anno è il peggior asset principale del 2026, contro +37% del Brent, +12,7% dell'indice Bloomberg materie prime e -15% dell'oro; le uscite nette dagli ETF spot superano i 7 miliardi e il mercato crypto ha perso oltre 1,3 trilioni (07:57, Wallstreetcn)\n• I futures americani recuperano: Nasdaq +1%, S&P 500 +0,6%, Anthropic +4% in apertura; il Treasury a 10 anni sale di 2 punti base al 4,85%, l'euro scende a 1,0740 dollaro e lo yen resta intorno a 162 (09:02, Wallstreetcn)\n📊 SINTESI\nUn anno in cui il ruolo di asset difensivo si è incrinato: l'intelligenza artificiale torna sotto la lente del mercato con Nvidia, la Cina sposta i capitali verso i titoli di Stato, il Giappone avvicina una normalizzazione già quasi comprata dal mercato e l'inflazione britannica resta testarda. Bitcoin, doveva funzionare da copertura in un anno segnato dalla guerra in Iran, dai dazi e dai tassi in salita, è il peggior asset principale, mentre i primi mercati americani rispondono con una ripresa fragile.\n🔮 PROSPETTIVA\nLa data chiave è venerdì 18 dicembre, con la decisione della Bank of Japan: un rialzo a 1,5% confermerebbe una traiettoria che il mercato ha già quasi incorporato. In Regno Unito resta da vedere come la Bank of England gestisce un'inflazione ferma al 3,6%.\n— Fonti: SCMP Business, Japan Times, Guardian Business, Wallstreetcn"
+    },
+    {
       "slug": "2026-12-15-1758",
       "data": "2026-12-15",
       "ora": "17:58",
@@ -111,65 +158,6 @@
         "Bloomberg Markets"
       ],
       "testo": "Hong Kong: diverse banche riprendono i mutui per i negozi retail, dopo due anni di congelamento, tra cui Bank of Singapore, OCBC e Shanghai Commercial Bank, con proprietà commerciali deprecate di oltre il 50%"
-    },
-    {
-      "slug": "2026-12-14-1800",
-      "data": "2026-12-14",
-      "ora": "18:00",
-      "finestra": "14:00-18:00",
-      "voci": [
-        {
-          "testo": "ClickHouse ha raccolto 500 milioni di dollari nel nuovo round di capitale, portando la valutazione a 25,5 miliardi compresi i fondi raccolti; l'azienda prevede di annunciarlo lunedì e punta a un'offerta pubblica nel 2028",
-          "ora": "14:00",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Wall Street apre leggermente su: S&P 500 +0,22%, Dow +0,05%, Nasdaq +0,15%. L'indice dei semiconduttori sale oltre il 3%, con SK hynix, azionaria quotata a New York, +1,8%; Tesla +3,8%, mentre Merck perde l'8,8%, la perdita intraday più ampia dall'aprile 2024, e Boeing -4,7%",
-          "ora": "14:46",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Goldman Sachs rileva che i fondi speculativi usano l'intelligenza artificiale generativa soprattutto per efficienza: circa metà dei manager intervistati a novembre l'ha usata per ampliare la copertura delle ricerche",
-          "ora": "15:27",
-          "fonte": "CNBC Markets"
-        },
-        {
-          "testo": "Oracle, in linea per il peggior anno di performance nella sua storia di 25 anni, con gli utili attesi dopo la chiusura: le azioni sono scese del 50% nel 2026. Meta e Microsoft si muovono sui titoli di OpenAI, il cui nuovo modello Astra ha ottenuto risultati di benchmark solidi ed elogi agli utenti iniziali, dopo un lancio deludente poche settimane fa",
-          "ora": "15:29",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "L'Arcom ha annunciato due nuove sanzioni contro CNews, del gruppo Bolloré, per un complessivo di 650 mila euro",
-          "ora": "15:42",
-          "fonte": "Le Monde Eco"
-        },
-        {
-          "testo": "I banchi che hanno sostenuto l'offerta pubblica di Anthropic, ormai chiuso il periodo di quiete post-quotazione, indicano un solo consiglio: comprare",
-          "ora": "16:11",
-          "fonte": "MarketWatch"
-        },
-        {
-          "testo": "Il gas naturale europeo scende sotto i 70 euro per megawatt-ora, il primo sotto questa stagione di riscaldamento, dopo settimane di paura di una nuova crisi energetica",
-          "ora": "16:34",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Vinci Concessions minaccia aumenti dei pedaggi fino al 61,8%, legati all'inflazione ma strettamente vincolati",
-          "ora": "17:09",
-          "fonte": "Le Monde Eco"
-        }
-      ],
-      "sintesi": "La seduta di lunedì si apre con i mercati americani in leggero rialzo, ma la fiducia resta condizionata alla gara tra OpenAI e Anthropic e agli utili in arrivo: i semiconduttori guidano, mentre le grandi software restano in flessione. In Europa il gas retrocede a livelli storici per la stagione di riscaldamento e la pressione regolatoria si sposta su tariffe e contenuti, con sanzioni e minacce di rincaro che pesano sui margini.",
-      "prospettiva": "Da seguire gli utili di Oracle e il lockup che pesa su Anthropic, con un possibile nuovo rimbalzo o una nuova vendita delle azioni; poi gli utili di Micron e gli incontri di BCE, Bank of England e Bank of Japan, attesi con rialzi dei tassi, e il vertice G20 a Miami. Sul fronte energetico il ribasso del gas andrà verificato contro le aspettative di inverno.",
-      "fonti": [
-        "Wallstreetcn",
-        "Bloomberg Tech",
-        "MarketWatch",
-        "CNBC Markets",
-        "Bloomberg Markets",
-        "Le Monde Eco"
-      ],
-      "testo": "L'Arcom ha annunciato due nuove sanzioni contro CNews, del gruppo Bolloré, per un complessivo di 650 mila euro"
     }
   ]
 }
