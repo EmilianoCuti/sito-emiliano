@@ -1,6 +1,84 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-17-1800",
+      "data": "2026-12-17",
+      "ora": "18:00",
+      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
+      "voci": [
+        {
+          "testo": "La Banca centrale europea alza i tre tassi chiave di 25 punti base: il tasso sui depositi sale al 2,75% dal 23 dicembre, terzo rialzo del 2026, in linea con le attese",
+          "ora": "13:36",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Le nuove proiezioni della BCE vedono l'inflazione al 3,1% nel 2026 e nel 2027, con ritorno all'obiettivo del 2% solo nel 2029; la crescita del PIL è stimata all'1,4% nel 2027",
+          "ora": "15:09",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Aggiornamento: dopo la pausa sui tassi al 4%, il governatore della Bank of England Andrew Bailey avverte di non poter escludere nuovi rialzi in futuro",
+          "ora": "15:23",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Lo yen si rafforza nettamente sul dollaro alla vigilia della decisione della Bank of Japan, attesa in rialzo, mentre gli operatori valutano il rischio di un intervento",
+          "ora": "13:13",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Le nuove richieste di sussidi di disoccupazione negli Stati Uniti scendono a 181 mila, minimo da 57 anni, ma gli attacchi informatici ai sistemi di almeno 17 Stati rendono il dato poco affidabile",
+          "ora": "14:27",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Aggiornamento: Wall Street rimbalza con i tecnologici, Nvidia sale del 6,3% e il Nasdaq 100 dell'1,8%, mentre il rendimento del Treasury decennale sale al 4,95%",
+          "ora": "14:52",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Micron entra in Wolfspeed con un accordo strategico da 600 milioni di dollari, investimento azionario con premio del 20%: il titolo Wolfspeed balza del 29%",
+          "ora": "15:10",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Le vendite di case esistenti con contratto firmato negli Stati Uniti calano dello 0,6% a novembre, indice a 62,7, minimo storico, con mutui al 7,3%",
+          "ora": "15:25",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "L'Agenzia internazionale dell'energia stima la domanda mondiale di carbone a 8,9 miliardi di tonnellate nel 2026, in crescita dello 0,7%: sesto record consecutivo",
+          "ora": "15:30",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Approvata la condotta di gas naturale per alimentare il grande centro dati che Oracle costruirà per OpenAI in Nuovo Messico",
+          "ora": "15:58",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Il presidente della Federal Reserve di Chicago Austan Goolsbee avverte che l'intelligenza artificiale pone una minaccia pericolosa per l'inflazione",
+          "ora": "16:27",
+          "fonte": "CNBC Finance"
+        },
+        {
+          "testo": "Alibaba, Tencent e ByteDance cercano di ridurre gli ordini di memorie a Samsung e SK hynix e di rinegoziare i prezzi, secondo The Information",
+          "ora": "16:28",
+          "fonte": "Wallstreetcn"
+        }
+      ],
+      "sintesi": "Francoforte stringe, con Christine Lagarde che lascia la porta aperta a un'ulteriore stretta, e Londra non chiude la porta a nuovi rialzi, mentre Wall Street rimbalza sui semiconduttori nonostante rendimenti in salita e dati statunitensi distorti dagli attacchi informatici.",
+      "prospettiva": "Domani, venerdì 18 dicembre, la decisione della Bank of Japan, attesa a 1,5%: dopo BCE e Bank of England, tocca a Tokyo dire quanto resta della stretta globale.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Bloomberg Tech",
+        "CNBC Finance",
+        "CNBC World",
+        "Wallstreetcn"
+      ],
+      "testo": "📌 FINANZA OGGI — giovedì 17 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC)\n\n• La Banca centrale europea alza i tre tassi chiave di 25 punti base: il tasso sui depositi sale al 2,75% dal 23 dicembre, terzo rialzo del 2026, in linea con le attese (13:36, Wallstreetcn)\n\n• Le nuove proiezioni della BCE vedono l'inflazione al 3,1% nel 2026 e nel 2027, con ritorno all'obiettivo del 2% solo nel 2029; la crescita del PIL è stimata all'1,4% nel 2027 (15:09, CNBC World)\n\n• Aggiornamento: dopo la pausa sui tassi al 4%, il governatore della Bank of England Andrew Bailey avverte di non poter escludere nuovi rialzi in futuro (15:23, Bloomberg Markets)\n\n• Lo yen si rafforza nettamente sul dollaro alla vigilia della decisione della Bank of Japan, attesa in rialzo, mentre gli operatori valutano il rischio di un intervento (13:13, Bloomberg Markets)\n\n• Le nuove richieste di sussidi di disoccupazione negli Stati Uniti scendono a 181 mila, minimo da 57 anni, ma gli attacchi informatici ai sistemi di almeno 17 Stati rendono il dato poco affidabile (14:27, Wallstreetcn)\n\n• Aggiornamento: Wall Street rimbalza con i tecnologici, Nvidia sale del 6,3% e il Nasdaq 100 dell'1,8%, mentre il rendimento del Treasury decennale sale al 4,95% (14:52, Wallstreetcn)\n\n• Micron entra in Wolfspeed con un accordo strategico da 600 milioni di dollari, investimento azionario con premio del 20%: il titolo Wolfspeed balza del 29% (15:10, Wallstreetcn)\n\n• Le vendite di case esistenti con contratto firmato negli Stati Uniti calano dello 0,6% a novembre, indice a 62,7, minimo storico, con mutui al 7,3% (15:25, Wallstreetcn)\n\n• L'Agenzia internazionale dell'energia stima la domanda mondiale di carbone a 8,9 miliardi di tonnellate nel 2026, in crescita dello 0,7%: sesto record consecutivo (15:30, Wallstreetcn)\n\n• Approvata la condotta di gas naturale per alimentare il grande centro dati che Oracle costruirà per OpenAI in Nuovo Messico (15:58, Bloomberg Tech)\n\n• Il presidente della Federal Reserve di Chicago Austan Goolsbee avverte che l'intelligenza artificiale pone una minaccia pericolosa per l'inflazione (16:27, CNBC Finance)\n\n• Alibaba, Tencent e ByteDance cercano di ridurre gli ordini di memorie a Samsung e SK hynix e di rinegoziare i prezzi, secondo The Information (16:28, Wallstreetcn)\n\n📊 SINTESI MERCATO\nFrancoforte stringe, con Christine Lagarde che lascia la porta aperta a un'ulteriore stretta, e Londra non chiude la porta a nuovi rialzi, mentre Wall Street rimbalza sui semiconduttori nonostante rendimenti in salita e dati statunitensi distorti dagli attacchi informatici.\n\n🔮 PROSPETTIVA\nDomani, venerdì 18 dicembre, la decisione della Bank of Japan, attesa a 1,5%: dopo BCE e Bank of England, tocca a Tokyo dire quanto resta della stretta globale.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC Finance, CNBC World, Wallstreetcn"
+    },
+    {
       "slug": "2026-12-17-1400",
       "data": "2026-12-17",
       "ora": "14:00",
@@ -139,74 +217,6 @@
         "Wallstreetcn"
       ],
       "testo": "📌 FINANZA OGGI — giovedì 17 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Aggiornamento: oggi Banca centrale europea e Bank of England sono attese alzare i tassi di 25 punti base, al 2,75% e al 4,25%, seguendo la Federal Reserve (00:01, CNBC World)\n\n• Petrolio in rialzo per il secondo giorno dopo nuovi attacchi iraniani alla navigazione in Medio Oriente: almeno quattro navi colpite questa settimana, mentre l'Agenzia internazionale dell'energia prevede un surplus di 2,5 milioni di barili al giorno nel 2027 (07:28, Bloomberg Markets)\n\n• Anthropic tratta 17 miliardi di dollari di finanziamento per comprare chip Nvidia, prima operazione del partenariato da 500 miliardi annunciato quest'anno (00:35, Bloomberg Tech)\n\n• India e Unione europea firmano il libero scambio dopo quasi vent'anni: dazi ridotti o cancellati sul 96,6% delle merci europee verso l'India e sul 99,5% delle esportazioni indiane, in attesa del Parlamento europeo (00:12, Wallstreetcn)\n\n• Stellantis rinvia pagamenti ad almeno quattro fornitori, una somma oltre 50 milioni di euro al 2027: titolo in calo di oltre il 70% da inizio anno, chiuso a Milano a 2,55 euro (01:31, Wallstreetcn)\n\n• La gestione patrimoniale di UBS vince il mandato su 70 miliardi di sterline di azioni Scottish Widows, pari a 89,4 miliardi di dollari (07:36, Bloomberg Markets)\n\n• ExxonMobil e partner investono 14,5 miliardi di dollari in Papua Nuova Guinea, che punta quasi a raddoppiare il gas naturale liquefatto per l'Asia (08:01, CNBC World)\n\n• Google pagherà 1 miliardo di dollari e lascerà alle scuole statunitensi limitare l'intelligenza artificiale nelle ricerche, dopo i rilievi sull'avviso a genitori e scuole (04:11, Japan Times)\n\n• Azioni italiane più che raddoppiate in quattro anni, davanti a gran parte dell'Europa: da verificare la forza per prolungare la serie nel 2027 (07:21, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nMattinata di tassi europei in salita e petrolio sostenuto dagli attacchi alla navigazione; sul fronte industriale convivono il credito per i chip e le tensioni finanziarie di Stellantis.\n\n🔮 PROSPETTIVA\nOggi le decisioni di Banca centrale europea e Bank of England, attese al 2,75% e al 4,25%: conferme o sorprese misureranno la spinta della stretta globale.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Japan Times, Wallstreetcn"
-    },
-    {
-      "slug": "2026-12-16-1800",
-      "data": "2026-12-16",
-      "ora": "18:00",
-      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
-      "voci": [
-        {
-          "testo": "Samsung porta a 133 miliardi di dollari l'investimento nei chip in Texas, con tre nuovi impianti: l'impegno precedente superava i 37 miliardi e la corsa texana ai semiconduttori si allarga",
-          "ora": "15:56",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Aggiornamento: Banca centrale europea, Bank of England e Bank of Japan sono attese alzare i tassi in questa stessa settimana, in una rara ondata sincronizzata di strette monetarie",
-          "ora": "15:41",
-          "fonte": "MarketWatch"
-        },
-        {
-          "testo": "Negli Stati Uniti il PMI manifatturiero di dicembre scende a 52,2 da 53,8, minimo da dieci mesi; a novembre la produzione industriale cala dello 0,1% e quella manifatturiera dello 0,2%, con la componente della produzione in contrazione al minimo da 21 mesi",
-          "ora": "15:43",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "La fiducia dei costruttori di case statunitensi cade a dicembre al livello più basso da 15 anni, tra tassi ipotecari alti, incertezza e costi in aumento, con rischi per l'economia del 2027",
-          "ora": "15:27",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "I trader obbligazionari scommettono su un rally di fine anno: una puntata da 16 milioni di dollari punta a rendimenti decennali statunitensi sotto il 4,7%, livelli di agosto",
-          "ora": "16:17",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Il vertice dell'Opec respinge le previsioni diffuse di un surplus globale di petrolio: il gruppo «assolutamente non» si aspetta un mercato in eccesso di offerta",
-          "ora": "16:44",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Le spedizioni saudite di greggio nel Golfo Persiano salgono al massimo da tre settimane nonostante l'aumento degli attacchi iraniani alle petroliere, segnale di tenuta dei flussi regionali",
-          "ora": "15:13",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "AppLovin offre 1,5 miliardi di dollari per la francese Criteo, società parigina di tecnologia pubblicitaria, per espandersi in Europa",
-          "ora": "14:20",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Altria e Japan Tobacco alzano a 28,5 miliardi di sterline, pari a 36,3 miliardi di dollari, l'offerta per Imperial Brands, dopo due proposte respinte dal gruppo britannico",
-          "ora": "16:17",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "OpenAI incontra resistenze tra le banche nell'ampliare la linea di credito rotativa da 5,2 miliardi di dollari in vista della quotazione: alcuni istituti esitano a esporsi di più",
-          "ora": "15:57",
-          "fonte": "Wallstreetcn"
-        }
-      ],
-      "sintesi": "La finestra mette insieme strette monetarie in arrivo su tre fronti e dati statunitensi più deboli, tra manifattura e edilizia abitativa. Sul fronte societario dominano i grandi numeri dei chip e delle acquisizioni, mentre il credito all'intelligenza artificiale diventa più selettivo e il petrolio resta sostenuto da flussi sauditi resilienti.",
-      "prospettiva": "Da seguire in settimana le decisioni di Banca centrale europea, Bank of England e Bank of Japan: tre rialzi sincronizzati confermerebbero una stretta globale proprio mentre la manifattura statunitense rallenta.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Bloomberg Tech",
-        "CNBC World",
-        "MarketWatch",
-        "Wallstreetcn"
-      ],
-      "testo": "📌 FINANZA OGGI — mercoledì 16 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC)\n\n• Samsung porta a 133 miliardi di dollari l'investimento nei chip in Texas, con tre nuovi impianti: l'impegno precedente superava i 37 miliardi e la corsa texana ai semiconduttori si allarga (15:56, Bloomberg Tech)\n\n• Aggiornamento: Banca centrale europea, Bank of England e Bank of Japan sono attese alzare i tassi in questa stessa settimana, in una rara ondata sincronizzata di strette monetarie (15:41, MarketWatch)\n\n• Negli Stati Uniti il PMI manifatturiero di dicembre scende a 52,2 da 53,8, minimo da dieci mesi; a novembre la produzione industriale cala dello 0,1% e quella manifatturiera dello 0,2%, con la componente della produzione in contrazione al minimo da 21 mesi (15:43, Wallstreetcn)\n\n• La fiducia dei costruttori di case statunitensi cade a dicembre al livello più basso da 15 anni, tra tassi ipotecari alti, incertezza e costi in aumento, con rischi per l'economia del 2027 (15:27, CNBC World)\n\n• I trader obbligazionari scommettono su un rally di fine anno: una puntata da 16 milioni di dollari punta a rendimenti decennali statunitensi sotto il 4,7%, livelli di agosto (16:17, Bloomberg Markets)\n\n• Il vertice dell'Opec respinge le previsioni diffuse di un surplus globale di petrolio: il gruppo «assolutamente non» si aspetta un mercato in eccesso di offerta (16:44, Bloomberg Markets)\n\n• Le spedizioni saudite di greggio nel Golfo Persiano salgono al massimo da tre settimane nonostante l'aumento degli attacchi iraniani alle petroliere, segnale di tenuta dei flussi regionali (15:13, Bloomberg Markets)\n\n• AppLovin offre 1,5 miliardi di dollari per la francese Criteo, società parigina di tecnologia pubblicitaria, per espandersi in Europa (14:20, Bloomberg Tech)\n\n• Altria e Japan Tobacco alzano a 28,5 miliardi di sterline, pari a 36,3 miliardi di dollari, l'offerta per Imperial Brands, dopo due proposte respinte dal gruppo britannico (16:17, Bloomberg Markets)\n\n• OpenAI incontra resistenze tra le banche nell'ampliare la linea di credito rotativa da 5,2 miliardi di dollari in vista della quotazione: alcuni istituti esitano a esporsi di più (15:57, Wallstreetcn)\n\n📊 SINTESI MERCATO\nLa finestra mette insieme strette monetarie in arrivo su tre fronti e dati statunitensi più deboli, tra manifattura e edilizia abitativa. Sul fronte societario dominano i grandi numeri dei chip e delle acquisizioni, mentre il credito all'intelligenza artificiale diventa più selettivo e il petrolio resta sostenuto da flussi sauditi resilienti.\n\n🔮 PROSPETTIVA\nDa seguire in settimana le decisioni di Banca centrale europea, Bank of England e Bank of Japan: tre rialzi sincronizzati confermerebbero una stretta globale proprio mentre la manifattura statunitense rallenta.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, MarketWatch, Wallstreetcn"
     }
   ]
 }
