@@ -1,6 +1,68 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-18-1000",
+      "data": "2026-12-18",
+      "ora": "10:00",
+      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
+      "voci": [
+        {
+          "testo": "La Bank of Japan alza i tassi di 25 punti base all'1,5%, massimo da 31 anni, con voto 7-2: terzo rialzo del 2026, ritmo di stretta più rapido dall'epoca della bolla del 1989",
+          "ora": "03:23",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Almeno otto petroliere colpite in un giorno, record dall'inizio del conflitto: il Brent di febbraio sale del 3,6% sopra 86 dollari e si avvicina a 90, Goldman Sachs segnala il rischio di nuovi balzi",
+          "ora": "06:12",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Micron chiude il trimestre con ricavi in crescita del 366% a 63,6 miliardi di dollari e annuncia altri 36 miliardi di riacquisti, ma il titolo cede quasi il 7% dopo la chiusura",
+          "ora": "00:36",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Le grandi banche di Singapore hanno perso 44 miliardi di dollari di valore da metà novembre, dopo la stretta statunitense sui chip: pesano i timori sui prestiti ai centri dati asiatici",
+          "ora": "05:22",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Meta prepara Muse for Enterprise per la prima metà del 2027, con investimenti in infrastrutture di intelligenza artificiale a 145 miliardi di dollari nel 2026, il doppio del 2025",
+          "ora": "05:40",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "La giapponese Renesas compra la statunitense Aras per 2,25 miliardi di dollari, spingendo sul software industriale, più redditizio dei chip",
+          "ora": "03:28",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "La Food and Drug Administration approva Glemway, iniezione di nuova generazione di Novo contro l'obesità, primo farmaco a combinare il principio di Wegovy con un composto sull'amilina",
+          "ora": "23:15",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "La cinese Rayson balza del 52% al debutto a Hong Kong dopo aver raccolto 129 milioni di dollari: offerta ai risparmiatori sottoscritta 713 volte",
+          "ora": "03:17",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "A Hong Kong il patrimonio dei fondi locali cala del 2,3% nel terzo trimestre nonostante 4,7 miliardi di dollari di afflussi netti, tra rendimenti in salita e borse incerte",
+          "ora": "06:53",
+          "fonte": "SCMP Business"
+        }
+      ],
+      "sintesi": "Tokyo stringe come Francoforte e il petrolio corre sugli attacchi alle petroliere: stretta globale e rischio energetico dominano la mattinata, sui chip utili record e timori sul credito.",
+      "prospettiva": "Il governatore Kazuo Ueda valuterà un nuovo rialzo a ogni riunione, inclusa la prossima di gennaio: il cambio resta tra i fattori decisivi per la Bank of Japan.",
+      "fonti": [
+        "Bloomberg Tech",
+        "CNBC World",
+        "SCMP Business",
+        "Wallstreetcn"
+      ],
+      "testo": "📌 FINANZA OGGI — venerdì 18 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• La Bank of Japan alza i tassi di 25 punti base all'1,5%, massimo da 31 anni, con voto 7-2: terzo rialzo del 2026, ritmo di stretta più rapido dall'epoca della bolla del 1989 (03:23, Wallstreetcn)\n\n• Almeno otto petroliere colpite in un giorno, record dall'inizio del conflitto: il Brent di febbraio sale del 3,6% sopra 86 dollari e si avvicina a 90, Goldman Sachs segnala il rischio di nuovi balzi (06:12, Wallstreetcn)\n\n• Micron chiude il trimestre con ricavi in crescita del 366% a 63,6 miliardi di dollari e annuncia altri 36 miliardi di riacquisti, ma il titolo cede quasi il 7% dopo la chiusura (00:36, Wallstreetcn)\n\n• Le grandi banche di Singapore hanno perso 44 miliardi di dollari di valore da metà novembre, dopo la stretta statunitense sui chip: pesano i timori sui prestiti ai centri dati asiatici (05:22, Bloomberg Tech)\n\n• Meta prepara Muse for Enterprise per la prima metà del 2027, con investimenti in infrastrutture di intelligenza artificiale a 145 miliardi di dollari nel 2026, il doppio del 2025 (05:40, Wallstreetcn)\n\n• La giapponese Renesas compra la statunitense Aras per 2,25 miliardi di dollari, spingendo sul software industriale, più redditizio dei chip (03:28, Bloomberg Tech)\n\n• La Food and Drug Administration approva Glemway, iniezione di nuova generazione di Novo contro l'obesità, primo farmaco a combinare il principio di Wegovy con un composto sull'amilina (23:15, CNBC World)\n\n• La cinese Rayson balza del 52% al debutto a Hong Kong dopo aver raccolto 129 milioni di dollari: offerta ai risparmiatori sottoscritta 713 volte (03:17, SCMP Business)\n\n• A Hong Kong il patrimonio dei fondi locali cala del 2,3% nel terzo trimestre nonostante 4,7 miliardi di dollari di afflussi netti, tra rendimenti in salita e borse incerte (06:53, SCMP Business)\n\n📊 SINTESI MERCATO\nTokyo stringe come Francoforte e il petrolio corre sugli attacchi alle petroliere: stretta globale e rischio energetico dominano la mattinata, sui chip utili record e timori sul credito.\n\n🔮 PROSPETTIVA\nIl governatore Kazuo Ueda valuterà un nuovo rialzo a ogni riunione, inclusa la prossima di gennaio: il cambio resta tra i fattori decisivi per la Bank of Japan.\n\n— Fonti: Bloomberg Tech, CNBC World, SCMP Business, Wallstreetcn"
+    },
+    {
       "slug": "2026-12-17-1800",
       "data": "2026-12-17",
       "ora": "18:00",
@@ -154,69 +216,6 @@
         "MarketWatch"
       ],
       "testo": "📌 FINANZA OGGI — giovedì 17 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC)\n\n• Aggiornamento: la Bank of England lascia i tassi al 4% con voto 5-4, contro le attese di un rialzo al 4,25% che l'avrebbe allineata alla Federal Reserve (12:34, CNBC World)\n\n• L'Unione europea multa TikTok per 1,91 miliardi di euro per le funzioni che creano dipendenza negli utenti: è la sanzione record prevista dal regolamento sui contenuti online (11:00, Bloomberg Tech)\n\n• Nvidia è arrivata a perdere il 50% dai massimi storici questa settimana, con circa 2.900 miliardi di dollari di capitalizzazione bruciati, ai minimi da maggio 2025 (12:17, Bloomberg Tech)\n\n• Micron pubblica i conti del primo trimestre dopo la chiusura di Wall Street: crescita forte attesa, ma gli investitori dubitano basti a rilanciare il titolo (10:00, Bloomberg Tech)\n\n• Moderna balza in Borsa: il vaccino antitumorale sviluppato con Merck mostra risultati incoraggianti nella fase 2 sul cancro alla vescica, secondo l'aggiornamento delle due società (12:11, MarketWatch)\n\n• Accenture chiude i tre mesi a novembre con nuovi ordini per 21,45 miliardi di dollari, sopra le stime, e prevede un anno di crescita della domanda (12:05, Bloomberg Tech)\n\n• Il progetto di intelligenza artificiale di Hyundai Motor ottiene un prestito da 1.760 miliardi di won, pari a 1,3 miliardi di dollari, dalla Korea Development Bank per comprare processori grafici (09:39, Bloomberg Tech)\n\n• Amazon: secondo l'amministratore delegato Andy Jassy, il cloud AWS e il commercio al dettaglio possono arrivare ciascuno a 1.000 miliardi di ricavi annui in 10-20 anni, con investimenti per 220 miliardi (11:26, MarketWatch)\n\n• La Cina multa Kuaishou per 417 milioni di yuan, pari a 62,2 milioni di dollari, per non aver controllato i venditori di cibo sulla sua piattaforma (10:17, Bloomberg Markets)\n\n• UST Global, società tecnologici sostenuta da Temasek, valuta una quotazione in India per raccogliere fino a 1 miliardo di dollari (10:34, Bloomberg Markets)\n\n• Il Senato statunitense approva il divieto per le case automobilistiche cinesi di operare negli Stati Uniti almeno fino al 2042 (12:48, CNBC World)\n\n• La banca centrale del Brasile dimezza la previsione di crescita per il 2027: il rallentamento rafforza la richiesta di tagliare tassi a due cifre, ma l'inflazione resta persistente (11:48, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nLa sorpresa di Londra tiene alta la tensione sui tassi, mentre la tecnologia resta divisa tra conti attesi in forte crescita, nuove multe europee e cinesi e la caduta di Nvidia dai massimi storici.\n\n🔮 PROSPETTIVA\nAlle 14:15 la decisione della Banca centrale europea e alle 14:45 la conferenza stampa di Christine Lagarde: dopo la pausa inglese, i mercati misurano quanto resta della stretta globale.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, MarketWatch"
-    },
-    {
-      "slug": "2026-12-17-1000",
-      "data": "2026-12-17",
-      "ora": "10:00",
-      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
-      "voci": [
-        {
-          "testo": "Aggiornamento: oggi Banca centrale europea e Bank of England sono attese alzare i tassi di 25 punti base, al 2,75% e al 4,25%, seguendo la Federal Reserve",
-          "ora": "00:01",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Petrolio in rialzo per il secondo giorno dopo nuovi attacchi iraniani alla navigazione in Medio Oriente: almeno quattro navi colpite questa settimana, mentre l'Agenzia internazionale dell'energia prevede un surplus di 2,5 milioni di barili al giorno nel 2027",
-          "ora": "07:28",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Anthropic tratta 17 miliardi di dollari di finanziamento per comprare chip Nvidia, prima operazione del partenariato da 500 miliardi annunciato quest'anno",
-          "ora": "00:35",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "India e Unione europea firmano il libero scambio dopo quasi vent'anni: dazi ridotti o cancellati sul 96,6% delle merci europee verso l'India e sul 99,5% delle esportazioni indiane, in attesa del Parlamento europeo",
-          "ora": "00:12",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Stellantis rinvia pagamenti ad almeno quattro fornitori, una somma oltre 50 milioni di euro al 2027: titolo in calo di oltre il 70% da inizio anno, chiuso a Milano a 2,55 euro",
-          "ora": "01:31",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "La gestione patrimoniale di UBS vince il mandato su 70 miliardi di sterline di azioni Scottish Widows, pari a 89,4 miliardi di dollari",
-          "ora": "07:36",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "ExxonMobil e partner investono 14,5 miliardi di dollari in Papua Nuova Guinea, che punta quasi a raddoppiare il gas naturale liquefatto per l'Asia",
-          "ora": "08:01",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Google pagherà 1 miliardo di dollari e lascerà alle scuole statunitensi limitare l'intelligenza artificiale nelle ricerche, dopo i rilievi sull'avviso a genitori e scuole",
-          "ora": "04:11",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Azioni italiane più che raddoppiate in quattro anni, davanti a gran parte dell'Europa: da verificare la forza per prolungare la serie nel 2027",
-          "ora": "07:21",
-          "fonte": "Bloomberg Markets"
-        }
-      ],
-      "sintesi": "Mattinata di tassi europei in salita e petrolio sostenuto dagli attacchi alla navigazione; sul fronte industriale convivono il credito per i chip e le tensioni finanziarie di Stellantis.",
-      "prospettiva": "Oggi le decisioni di Banca centrale europea e Bank of England, attese al 2,75% e al 4,25%: conferme o sorprese misureranno la spinta della stretta globale.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Bloomberg Tech",
-        "CNBC World",
-        "Japan Times",
-        "Wallstreetcn"
-      ],
-      "testo": "📌 FINANZA OGGI — giovedì 17 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Aggiornamento: oggi Banca centrale europea e Bank of England sono attese alzare i tassi di 25 punti base, al 2,75% e al 4,25%, seguendo la Federal Reserve (00:01, CNBC World)\n\n• Petrolio in rialzo per il secondo giorno dopo nuovi attacchi iraniani alla navigazione in Medio Oriente: almeno quattro navi colpite questa settimana, mentre l'Agenzia internazionale dell'energia prevede un surplus di 2,5 milioni di barili al giorno nel 2027 (07:28, Bloomberg Markets)\n\n• Anthropic tratta 17 miliardi di dollari di finanziamento per comprare chip Nvidia, prima operazione del partenariato da 500 miliardi annunciato quest'anno (00:35, Bloomberg Tech)\n\n• India e Unione europea firmano il libero scambio dopo quasi vent'anni: dazi ridotti o cancellati sul 96,6% delle merci europee verso l'India e sul 99,5% delle esportazioni indiane, in attesa del Parlamento europeo (00:12, Wallstreetcn)\n\n• Stellantis rinvia pagamenti ad almeno quattro fornitori, una somma oltre 50 milioni di euro al 2027: titolo in calo di oltre il 70% da inizio anno, chiuso a Milano a 2,55 euro (01:31, Wallstreetcn)\n\n• La gestione patrimoniale di UBS vince il mandato su 70 miliardi di sterline di azioni Scottish Widows, pari a 89,4 miliardi di dollari (07:36, Bloomberg Markets)\n\n• ExxonMobil e partner investono 14,5 miliardi di dollari in Papua Nuova Guinea, che punta quasi a raddoppiare il gas naturale liquefatto per l'Asia (08:01, CNBC World)\n\n• Google pagherà 1 miliardo di dollari e lascerà alle scuole statunitensi limitare l'intelligenza artificiale nelle ricerche, dopo i rilievi sull'avviso a genitori e scuole (04:11, Japan Times)\n\n• Azioni italiane più che raddoppiate in quattro anni, davanti a gran parte dell'Europa: da verificare la forza per prolungare la serie nel 2027 (07:21, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nMattinata di tassi europei in salita e petrolio sostenuto dagli attacchi alla navigazione; sul fronte industriale convivono il credito per i chip e le tensioni finanziarie di Stellantis.\n\n🔮 PROSPETTIVA\nOggi le decisioni di Banca centrale europea e Bank of England, attese al 2,75% e al 4,25%: conferme o sorprese misureranno la spinta della stretta globale.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Japan Times, Wallstreetcn"
     }
   ]
 }
