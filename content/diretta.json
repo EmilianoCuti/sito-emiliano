@@ -1,6 +1,67 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-20-1800",
+      "data": "2026-12-20",
+      "ora": "18:00",
+      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
+      "voci": [
+        {
+          "testo": "Wall Street taglia le attese sul 2027 ma resta rialzista: 22 strateghi vedono in media lo S&P 500 a 8.250 punti a fine 2027, +13% dai livelli attuali, con utili +20% dopo il +30% di quest'anno; Jefferies taglia l'obiettivo da 9.000 a 8.200",
+          "ora": "14:00",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Mercati emergenti, Pimco e BlackRock diventano selettivi: per Pimco i rendimenti reali fuori dalla Cina sono circa il 3,5%, 2,4 punti sopra gli Stati Uniti, inflazione dell'area dal 4,5% al 3,4% a fine 2027; sovrani di qualità al 6,5% circa",
+          "ora": "13:30",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Il Senato statunitense conferma con 50 voti a 47 i nuovi vertici della vigilanza finanziaria: Brian Johnson guiderà per cinque anni la tutela dei consumatori, con due nuovi commissari alla Sec e due alla Cftc",
+          "ora": "14:33",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Un drone degli Houthi ha colpito la società del gas Khazeen a Gedda, sul Mar Rosso, secondo la coalizione guidata dall'Arabia Saudita: nessun bilancio diffuso, nessuna rivendicazione, un giorno dopo le minacce ai porti sauditi",
+          "ora": "13:26",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Micron diventa una macchina da utili: risultato operativo 2027 stimato in 240,8 miliardi di dollari, secondo solo a Nvidia nello S&P 500, dai 144,4 miliardi attesi quest'anno; 52,8 miliardi già nel trimestre a novembre",
+          "ora": "15:01",
+          "fonte": "MarketWatch"
+        },
+        {
+          "testo": "Aggiornamento: lo S&P 500 ha chiuso venerdì a 7.317,13 punti, riducendo la perdita di dicembre allo 0,6% dopo un calo arrivato al 6,1%; chiudere il mese in positivo dopo una caduta simile non accade dal 2008; restano tre sedute piene",
+          "ora": "14:59",
+          "fonte": "MarketWatch"
+        },
+        {
+          "testo": "South East Water, fornitore idrico britannico con 2,4 milioni di clienti, valuta nuovi investitori: due volte in tre mesi ha rinunciato a raccogliere fondi, l'ultima con un prestito da 250 milioni di sterline offerto fino all'11%",
+          "ora": "16:05",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Le compagnie aeree statunitensi puntano su chi spende di più: i biglietti di fascia alta sono il 44% dei ricavi passeggeri di Delta nei primi nove mesi, dal 37% del 2022; utili netti globali Iata attesi a 13,9 miliardi di dollari nel 2027 dai 21,6 del 2026",
+          "ora": "13:08",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Le scarpe da corsa trainano la calzatura statunitense: 11% delle vendite ma circa 60% della crescita nei dodici mesi a settembre, prezzi online +21% in tre anni; On, Deckers e Amer Sports perdono in Borsa da un anno",
+          "ora": "13:00",
+          "fonte": "CNBC World"
+        }
+      ],
+      "sintesi": "Domenica, borse chiuse: sguardo al 2027, tra obiettivi ridotti ma rialzisti su Wall Street, emergenti selettivi e vigilanza statunitense ricomposta; resta il rischio Mar Rosso.",
+      "prospettiva": "Lunedì 21 dicembre Anthropic entra nel Nasdaq-100 e la Camera statunitense vota cinque leggi su chip e controlli all'export di intelligenza artificiale; mercoledì 23 dicembre indice dei prezzi PCE di novembre.",
+      "fonti": [
+        "Bloomberg Markets",
+        "CNBC World",
+        "MarketWatch"
+      ],
+      "testo": "📌 FINANZA OGGI — domenica 20 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Wall Street taglia le attese sul 2027 ma resta rialzista: 22 strateghi vedono in media lo S&P 500 a 8.250 punti a fine 2027, +13% dai livelli attuali, con utili +20% dopo il +30% di quest'anno; Jefferies taglia l'obiettivo da 9.000 a 8.200 (14:00, Bloomberg Markets)\n\n• Mercati emergenti, Pimco e BlackRock diventano selettivi: per Pimco i rendimenti reali fuori dalla Cina sono circa il 3,5%, 2,4 punti sopra gli Stati Uniti, inflazione dell'area dal 4,5% al 3,4% a fine 2027; sovrani di qualità al 6,5% circa (13:30, Bloomberg Markets)\n\n• Il Senato statunitense conferma con 50 voti a 47 i nuovi vertici della vigilanza finanziaria: Brian Johnson guiderà per cinque anni la tutela dei consumatori, con due nuovi commissari alla Sec e due alla Cftc (14:33, Bloomberg Markets)\n\n• Un drone degli Houthi ha colpito la società del gas Khazeen a Gedda, sul Mar Rosso, secondo la coalizione guidata dall'Arabia Saudita: nessun bilancio diffuso, nessuna rivendicazione, un giorno dopo le minacce ai porti sauditi (13:26, CNBC World)\n\n• Micron diventa una macchina da utili: risultato operativo 2027 stimato in 240,8 miliardi di dollari, secondo solo a Nvidia nello S&P 500, dai 144,4 miliardi attesi quest'anno; 52,8 miliardi già nel trimestre a novembre (15:01, MarketWatch)\n\n• Aggiornamento: lo S&P 500 ha chiuso venerdì a 7.317,13 punti, riducendo la perdita di dicembre allo 0,6% dopo un calo arrivato al 6,1%; chiudere il mese in positivo dopo una caduta simile non accade dal 2008; restano tre sedute piene (14:59, MarketWatch)\n\n• South East Water, fornitore idrico britannico con 2,4 milioni di clienti, valuta nuovi investitori: due volte in tre mesi ha rinunciato a raccogliere fondi, l'ultima con un prestito da 250 milioni di sterline offerto fino all'11% (16:05, Bloomberg Markets)\n\n• Le compagnie aeree statunitensi puntano su chi spende di più: i biglietti di fascia alta sono il 44% dei ricavi passeggeri di Delta nei primi nove mesi, dal 37% del 2022; utili netti globali Iata attesi a 13,9 miliardi di dollari nel 2027 dai 21,6 del 2026 (13:08, CNBC World)\n\n• Le scarpe da corsa trainano la calzatura statunitense: 11% delle vendite ma circa 60% della crescita nei dodici mesi a settembre, prezzi online +21% in tre anni; On, Deckers e Amer Sports perdono in Borsa da un anno (13:00, CNBC World)\n\n📊 SINTESI MERCATO\nDomenica, borse chiuse: sguardo al 2027, tra obiettivi ridotti ma rialzisti su Wall Street, emergenti selettivi e vigilanza statunitense ricomposta; resta il rischio Mar Rosso.\n\n🔮 PROSPETTIVA\nLunedì 21 dicembre Anthropic entra nel Nasdaq-100 e la Camera statunitense vota cinque leggi su chip e controlli all'export di intelligenza artificiale; mercoledì 23 dicembre indice dei prezzi PCE di novembre.\n\n— Fonti: Bloomberg Markets, CNBC World, MarketWatch"
+    },
+    {
       "slug": "2026-12-20-1400",
       "data": "2026-12-20",
       "ora": "14:00",
@@ -118,67 +179,6 @@
         "SCMP Business"
       ],
       "testo": "📌 FINANZA OGGI — domenica 20 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Il 91% degli indici globali è sotto le medie a 50 e 200 giorni, sopra la soglia dell'88% che per Bank of America segnala ipervenduto: lo S&P 500 è salito del 5,9% in tre sedute a 7.301 punti, ma Hartnett resta difensivo (05:33, Wallstreetcn)\n\n• Per Goldman Sachs il petrolio sconta un eccesso di offerta: surplus di circa 1,3 milioni di barili al giorno a ottobre e 0,8 milioni a dicembre, Brent nella parte alta dei 70 dollari a fine 2027 (06:50, Wallstreetcn)\n\n• A Hong Kong il boom delle quotazioni perde slancio con circa 600 operazioni in attesa, tra rallentamento del tema intelligenza artificiale e controlli più severi (01:00, Bloomberg Markets)\n\n• Le scommesse di Wall Street sulle azioni cinesi vanno di nuovo male dopo un calo del 20%: la ripresa attesa continua a essere rimandata (00:00, Bloomberg Tech)\n\n• Settimana di Natale corta e con poca liquidità: il 23 dicembre indice dei prezzi PCE di novembre atteso al 3,7% annuo dal 3,8%, lunedì Anthropic nel Nasdaq-100 con oltre 10 miliardi di acquisti passivi stimati (03:11, Wallstreetcn)\n\n• Per Nomura il 2027 sarà la calma prima della tempesta: fase favorevole da primavera se la Federal Reserve si fermerà a marzo, rischi convergenti nel 2028 (08:18, Wallstreetcn)\n\n• Il Giappone alza del 10% la quota di acciaio esente da dazi verso l'Unione europea, a circa 891 mila tonnellate l'anno dalle 798 mila attuali (03:41, Japan Times)\n\n• Il Giappone darà all'Ucraina 3,5 miliardi di dollari di sostegno al bilancio, secondo Zelenskyy; Kiev stima un fabbisogno di circa 17 miliardi di euro per il 2027 (01:13, Japan Times)\n\n• JAC richiama 25.321 veicoli elettrici di lusso Maextro, marchio sostenuto da Huawei, per un difetto del pedale del freno: 21.161 sono berline S800 (08:31, SCMP Business)\n\n📊 SINTESI MERCATO\nDomenica, borse chiuse: l'ultima sessione resta segnata dal rimbalzo tecnico statunitense, mentre Asia e petrolio raccontano un rischio ancora alto.\n\n🔮 PROSPETTIVA\nLunedì 21 dicembre Anthropic entra nel Nasdaq-100 prima dell'apertura; mercoledì 23 dicembre indice PCE di novembre e prodotto interno lordo finale del terzo trimestre.\n\n— Fonti: Wallstreetcn, Bloomberg Markets, Bloomberg Tech, Japan Times, SCMP Business"
-    },
-    {
-      "slug": "2026-12-19-1800",
-      "data": "2026-12-19",
-      "ora": "18:00",
-      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
-      "voci": [
-        {
-          "testo": "La politica asiatica di Trump alza i rischi per gli alleati statunitensi: possibile ritiro dalla Corea del Sud, dubbi sui chip di Taiwan e tensioni Bessent-Lutnick su Nvidia",
-          "ora": "13:12",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Il «chipdollar» spinge il dollaro, salito di oltre l'8% nel 2026: i ricavi trimestrali Nvidia sono cresciuti del 103% a quasi 116 miliardi, ma il titolo perde quasi il 9% a dicembre e la teoria resta contestata",
-          "ora": "13:20",
-          "fonte": "MarketWatch"
-        },
-        {
-          "testo": "Un indicatore obbligazionario segnala che la correzione azionaria potrebbe non essere finita: i differenziali di credito non sono ancora abbastanza ampi rispetto a quanto richiederebbe un minimo dello S&P 500",
-          "ora": "13:31",
-          "fonte": "MarketWatch"
-        },
-        {
-          "testo": "Un gruppo di pirati informatici rivendica il furto di documenti riservati dello studio legale italiano Chiomenti, consulente in alcune delle maggiori operazioni societarie del Paese; la rivendicazione non è confermata",
-          "ora": "13:55",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Il mercato dell'intelligenza artificiale si è incrinato: lo S&P 500 ha perso oltre 4.500 miliardi dal massimo del 6 ottobre e sale solo del 6,7% nel 2026, con Nvidia in calo di oltre il 40% dal picco; nel 2027 Microsoft, Alphabet, Amazon e Meta prevedono investimenti sopra 1.000 miliardi, dai 763 miliardi del 2026",
-          "ora": "14:00",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Anglo American deve fermare per 10 giorni la miniera di rame Los Bronces in Cile dopo un nuovo sversamento verso il fiume Mapocho, che alimenta Santiago; il regolatore aveva chiesto 30 giorni dopo uno sversamento di circa 340 litri al secondo e le accuse del 17 dicembre espongono la società a multe fino a 13,8 milioni",
-          "ora": "14:01",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "«Avengers» e «Dune» puntano a un fine settimana da record al botteghino e possono portare gli incassi statunitensi del 2026 sopra 10 miliardi di dollari, prima volta dal 2019",
-          "ora": "14:17",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "L'Iraq offre contratti remunerativi per riportare Exxon e Chevron nei suoi giacimenti, finanziare oleodotti che aggirino Hormuz e aumentare le entrate, con tensioni crescenti verso l'OPEC: gli accordi preliminari puntano a 970 mila barili al giorno a Majnoon e 800 mila a West Qurna 2",
-          "ora": "14:56",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Titoli delle criptovalute ai minimi da anni a inizio dicembre e Bitcoin ha restituito tutti i guadagni seguiti alle elezioni statunitensi del 2024, tra attacchi informatici, timori sull'intelligenza artificiale e politica",
-          "ora": "15:00",
-          "fonte": "Bloomberg Markets"
-        }
-      ],
-      "sintesi": "Sabato, borse chiuse: l'ultima sessione resta segnata dal calo dei titoli dell'intelligenza artificiale e delle criptovalute, mentre energia, rame e botteghino raccontano rischi e consumi fuori dai listini.",
-      "prospettiva": "Domani le prime stime del botteghino diranno se il fine settimana è da record; lunedì 21 dicembre riaprono le borse con il dollaro e Nvidia sotto osservazione.",
-      "fonti": [
-        "Bloomberg Tech",
-        "MarketWatch",
-        "Bloomberg Markets"
-      ],
-      "testo": "📌 FINANZA OGGI — sabato 19 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• La politica asiatica di Trump alza i rischi per gli alleati statunitensi: possibile ritiro dalla Corea del Sud, dubbi sui chip di Taiwan e tensioni Bessent-Lutnick su Nvidia (13:12, Bloomberg Tech)\n\n• Il «chipdollar» spinge il dollaro, salito di oltre l'8% nel 2026: i ricavi trimestrali Nvidia sono cresciuti del 103% a quasi 116 miliardi, ma il titolo perde quasi il 9% a dicembre e la teoria resta contestata (13:20, MarketWatch)\n\n• Un indicatore obbligazionario segnala che la correzione azionaria potrebbe non essere finita: i differenziali di credito non sono ancora abbastanza ampi rispetto a quanto richiederebbe un minimo dello S&P 500 (13:31, MarketWatch)\n\n• Un gruppo di pirati informatici rivendica il furto di documenti riservati dello studio legale italiano Chiomenti, consulente in alcune delle maggiori operazioni societarie del Paese; la rivendicazione non è confermata (13:55, Bloomberg Tech)\n\n• Il mercato dell'intelligenza artificiale si è incrinato: lo S&P 500 ha perso oltre 4.500 miliardi dal massimo del 6 ottobre e sale solo del 6,7% nel 2026, con Nvidia in calo di oltre il 40% dal picco; nel 2027 Microsoft, Alphabet, Amazon e Meta prevedono investimenti sopra 1.000 miliardi, dai 763 miliardi del 2026 (14:00, Bloomberg Markets)\n\n• Anglo American deve fermare per 10 giorni la miniera di rame Los Bronces in Cile dopo un nuovo sversamento verso il fiume Mapocho, che alimenta Santiago; il regolatore aveva chiesto 30 giorni dopo uno sversamento di circa 340 litri al secondo e le accuse del 17 dicembre espongono la società a multe fino a 13,8 milioni (14:01, Bloomberg Markets)\n\n• «Avengers» e «Dune» puntano a un fine settimana da record al botteghino e possono portare gli incassi statunitensi del 2026 sopra 10 miliardi di dollari, prima volta dal 2019 (14:17, Bloomberg Markets)\n\n• L'Iraq offre contratti remunerativi per riportare Exxon e Chevron nei suoi giacimenti, finanziare oleodotti che aggirino Hormuz e aumentare le entrate, con tensioni crescenti verso l'OPEC: gli accordi preliminari puntano a 970 mila barili al giorno a Majnoon e 800 mila a West Qurna 2 (14:56, Bloomberg Markets)\n\n• Titoli delle criptovalute ai minimi da anni a inizio dicembre e Bitcoin ha restituito tutti i guadagni seguiti alle elezioni statunitensi del 2024, tra attacchi informatici, timori sull'intelligenza artificiale e politica (15:00, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nSabato, borse chiuse: l'ultima sessione resta segnata dal calo dei titoli dell'intelligenza artificiale e delle criptovalute, mentre energia, rame e botteghino raccontano rischi e consumi fuori dai listini.\n\n🔮 PROSPETTIVA\nDomani le prime stime del botteghino diranno se il fine settimana è da record; lunedì 21 dicembre riaprono le borse con il dollaro e Nvidia sotto osservazione.\n\n— Fonti: Bloomberg Tech, MarketWatch, Bloomberg Markets"
     }
   ]
 }
