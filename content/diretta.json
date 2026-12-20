@@ -1,6 +1,62 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-20-1400",
+      "data": "2026-12-20",
+      "ora": "14:00",
+      "finestra": "10:00-14:00 Italia (09:00-13:00 UTC)",
+      "voci": [
+        {
+          "testo": "OpenAI trova credito più caro: per i prestiti garantiti dai chip le banche chiedono scadenze ridotte da cinque anni a un minimo di tre, secondo il Financial Times; la società ha raccolto 11 miliardi di dollari a una valutazione di 1.250 miliardi, ma la cassa bruciata nel 2026 è stimata in 45 miliardi e i mercati di previsione prezzano al 7% un fallimento entro fine 2027",
+          "ora": "12:17",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Il Senato statunitense blocca la legge di autorizzazione alla difesa da 1.150 miliardi di dollari: 56 voti a 42, sotto la soglia dei 60; senza altre sedute nel 2026 si interrompe la serie di 65 anni di approvazioni annuali, tra divisioni su bilancio e limiti alle azioni offensive contro l'Iran",
+          "ora": "09:16",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "I prezzi dei modelli di intelligenza artificiale risalgono: tra il 12 novembre e il 6 dicembre il costo medio dei modelli chiusi è salito del 35%, da 1,92 a 2,59 dollari per milione di token, e al 12 dicembre era a 2,67 dollari, il 39% sopra i minimi di novembre; la quota d'uso dei modelli da almeno 3 dollari è salita dal 28% al 47%",
+          "ora": "11:54",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "In Cina i fondi quantitativi chiudono un semestre da dimenticare: molti prodotti hanno perso tra il 20% e il 30% e alcuni di High-Flyer circa il 35% nella seconda metà dell'anno, con cali annui vicini al 20% nonostante i guadagni del primo semestre",
+          "ora": "10:06",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "La rete elettrica tedesca è frammentata e invecchiata e spesso non ha capacità per collegare rapidamente i grandi progetti: è il collo di bottiglia che rallenta la transizione energetica della prima economia europea",
+          "ora": "09:14",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Secondo Washington dietro l'esplosione del 12 dicembre nella fabbrica di esplosivi Prva Iskra in Serbia ci sarebbe la Russia: almeno 16 morti e oltre 1.800 feriti nella cittadina di Baric, riferisce il New York Times",
+          "ora": "09:21",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Giappone, Cina e Corea del Sud rafforzano la cooperazione sul clima, ma per la prima volta dal 1999 Pechino non ha inviato un ministro alla riunione trilaterale annuale: segnale delle tensioni regionali",
+          "ora": "11:27",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Christy Walton, erede del fondatore di Walmart, si dice allarmata dal ritmo della spesa in intelligenza artificiale e avverte che la tecnologia finirà per danneggiare umanità e pianeta",
+          "ora": "12:00",
+          "fonte": "Bloomberg Tech"
+        }
+      ],
+      "sintesi": "Domenica, borse chiuse: la finestra parla di credito più selettivo per l'intelligenza artificiale, prezzi dei modelli in risalita e un Congresso statunitense bloccato sulla difesa e fondi quantitativi cinesi in forte arretramento dopo un semestre di perdite diffuse.",
+      "prospettiva": "Lunedì 21 dicembre la Camera statunitense vota cinque leggi su chip e controlli all'export di intelligenza artificiale; mercoledì 23 dicembre indice dei prezzi PCE di novembre.",
+      "fonti": [
+        "Wallstreetcn",
+        "Japan Times",
+        "Bloomberg Tech"
+      ],
+      "testo": "📌 FINANZA OGGI — domenica 20 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• OpenAI trova credito più caro: per i prestiti garantiti dai chip le banche chiedono scadenze ridotte da cinque anni a un minimo di tre, secondo il Financial Times; la società ha raccolto 11 miliardi di dollari a una valutazione di 1.250 miliardi, ma la cassa bruciata nel 2026 è stimata in 45 miliardi e i mercati di previsione prezzano al 7% un fallimento entro fine 2027 (12:17, Wallstreetcn)\n\n• Il Senato statunitense blocca la legge di autorizzazione alla difesa da 1.150 miliardi di dollari: 56 voti a 42, sotto la soglia dei 60; senza altre sedute nel 2026 si interrompe la serie di 65 anni di approvazioni annuali, tra divisioni su bilancio e limiti alle azioni offensive contro l'Iran (09:16, Wallstreetcn)\n\n• I prezzi dei modelli di intelligenza artificiale risalgono: tra il 12 novembre e il 6 dicembre il costo medio dei modelli chiusi è salito del 35%, da 1,92 a 2,59 dollari per milione di token, e al 12 dicembre era a 2,67 dollari, il 39% sopra i minimi di novembre; la quota d'uso dei modelli da almeno 3 dollari è salita dal 28% al 47% (11:54, Wallstreetcn)\n\n• In Cina i fondi quantitativi chiudono un semestre da dimenticare: molti prodotti hanno perso tra il 20% e il 30% e alcuni di High-Flyer circa il 35% nella seconda metà dell'anno, con cali annui vicini al 20% nonostante i guadagni del primo semestre (10:06, Wallstreetcn)\n\n• La rete elettrica tedesca è frammentata e invecchiata e spesso non ha capacità per collegare rapidamente i grandi progetti: è il collo di bottiglia che rallenta la transizione energetica della prima economia europea (09:14, Japan Times)\n\n• Secondo Washington dietro l'esplosione del 12 dicembre nella fabbrica di esplosivi Prva Iskra in Serbia ci sarebbe la Russia: almeno 16 morti e oltre 1.800 feriti nella cittadina di Baric, riferisce il New York Times (09:21, Japan Times)\n\n• Giappone, Cina e Corea del Sud rafforzano la cooperazione sul clima, ma per la prima volta dal 1999 Pechino non ha inviato un ministro alla riunione trilaterale annuale: segnale delle tensioni regionali (11:27, Japan Times)\n\n• Christy Walton, erede del fondatore di Walmart, si dice allarmata dal ritmo della spesa in intelligenza artificiale e avverte che la tecnologia finirà per danneggiare umanità e pianeta (12:00, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nDomenica, borse chiuse: la finestra parla di credito più selettivo per l'intelligenza artificiale, prezzi dei modelli in risalita e un Congresso statunitense bloccato sulla difesa e fondi quantitativi cinesi in forte arretramento dopo un semestre di perdite diffuse.\n\n🔮 PROSPETTIVA\nLunedì 21 dicembre la Camera statunitense vota cinque leggi su chip e controlli all'export di intelligenza artificiale; mercoledì 23 dicembre indice dei prezzi PCE di novembre.\n\n— Fonti: Wallstreetcn, Japan Times, Bloomberg Tech"
+    },
+    {
       "slug": "2026-12-20-1000",
       "data": "2026-12-20",
       "ora": "10:00",
@@ -123,67 +179,6 @@
         "Bloomberg Markets"
       ],
       "testo": "📌 FINANZA OGGI — sabato 19 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• La politica asiatica di Trump alza i rischi per gli alleati statunitensi: possibile ritiro dalla Corea del Sud, dubbi sui chip di Taiwan e tensioni Bessent-Lutnick su Nvidia (13:12, Bloomberg Tech)\n\n• Il «chipdollar» spinge il dollaro, salito di oltre l'8% nel 2026: i ricavi trimestrali Nvidia sono cresciuti del 103% a quasi 116 miliardi, ma il titolo perde quasi il 9% a dicembre e la teoria resta contestata (13:20, MarketWatch)\n\n• Un indicatore obbligazionario segnala che la correzione azionaria potrebbe non essere finita: i differenziali di credito non sono ancora abbastanza ampi rispetto a quanto richiederebbe un minimo dello S&P 500 (13:31, MarketWatch)\n\n• Un gruppo di pirati informatici rivendica il furto di documenti riservati dello studio legale italiano Chiomenti, consulente in alcune delle maggiori operazioni societarie del Paese; la rivendicazione non è confermata (13:55, Bloomberg Tech)\n\n• Il mercato dell'intelligenza artificiale si è incrinato: lo S&P 500 ha perso oltre 4.500 miliardi dal massimo del 6 ottobre e sale solo del 6,7% nel 2026, con Nvidia in calo di oltre il 40% dal picco; nel 2027 Microsoft, Alphabet, Amazon e Meta prevedono investimenti sopra 1.000 miliardi, dai 763 miliardi del 2026 (14:00, Bloomberg Markets)\n\n• Anglo American deve fermare per 10 giorni la miniera di rame Los Bronces in Cile dopo un nuovo sversamento verso il fiume Mapocho, che alimenta Santiago; il regolatore aveva chiesto 30 giorni dopo uno sversamento di circa 340 litri al secondo e le accuse del 17 dicembre espongono la società a multe fino a 13,8 milioni (14:01, Bloomberg Markets)\n\n• «Avengers» e «Dune» puntano a un fine settimana da record al botteghino e possono portare gli incassi statunitensi del 2026 sopra 10 miliardi di dollari, prima volta dal 2019 (14:17, Bloomberg Markets)\n\n• L'Iraq offre contratti remunerativi per riportare Exxon e Chevron nei suoi giacimenti, finanziare oleodotti che aggirino Hormuz e aumentare le entrate, con tensioni crescenti verso l'OPEC: gli accordi preliminari puntano a 970 mila barili al giorno a Majnoon e 800 mila a West Qurna 2 (14:56, Bloomberg Markets)\n\n• Titoli delle criptovalute ai minimi da anni a inizio dicembre e Bitcoin ha restituito tutti i guadagni seguiti alle elezioni statunitensi del 2024, tra attacchi informatici, timori sull'intelligenza artificiale e politica (15:00, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nSabato, borse chiuse: l'ultima sessione resta segnata dal calo dei titoli dell'intelligenza artificiale e delle criptovalute, mentre energia, rame e botteghino raccontano rischi e consumi fuori dai listini.\n\n🔮 PROSPETTIVA\nDomani le prime stime del botteghino diranno se il fine settimana è da record; lunedì 21 dicembre riaprono le borse con il dollaro e Nvidia sotto osservazione.\n\n— Fonti: Bloomberg Tech, MarketWatch, Bloomberg Markets"
-    },
-    {
-      "slug": "2026-12-19-1400",
-      "data": "2026-12-19",
-      "ora": "14:00",
-      "finestra": "10:00-14:00 Italia (09:00-13:00 UTC)",
-      "voci": [
-        {
-          "testo": "Attacchi informatici assistiti dall'intelligenza artificiale in aumento di 91 volte a novembre rispetto a luglio, secondo CrowdStrike: colpiti tra gli altri Visa, Mastercard e JPMorgan, e quasi 40 Stati statunitensi nei sistemi di disoccupazione, con pagamenti sospesi a centinaia di migliaia di persone",
-          "ora": "09:43",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Le vecchie regole di Wall Street non funzionano più: nel 2026 lo S&P 500 sale di quasi il 7%, peggior anno su quattro, l'oro perde il 16% e i titoli di crescita restano indietro come non accadeva dall'epoca della bolla internet",
-          "ora": "10:03",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Azioni cinesi in zona di minimo secondo China Merchants Securities: l'indice ampio è sceso del 25,8% dal massimo del 13 maggio al 18 novembre, circa il 73% della caduta mediana delle otto svolte dal 2005, con due ondate di acquisti di fondi indicizzati",
-          "ora": "10:16",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Il Fondo monetario internazionale aumenta di circa 530 milioni di dollari i finanziamenti alla Repubblica democratica del Congo, portando i due programmi sopra i 3 miliardi, tra epidemia di Ebola e conflitto nell'est minerario",
-          "ora": "10:57",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Il ministro degli Esteri cinese Wang Yi avverte contro sviluppo e competizione incontrollati nell'intelligenza artificiale e chiede protezioni internazionali più forti contro i rischi della tecnologia",
-          "ora": "11:03",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Negli Stati Uniti in due anni quasi 3 milioni di abitazioni nette in più, spazio per circa 7,45 milioni di persone, mentre la popolazione cresce di 1,62 milioni: per Wolf Richter mancano case accessibili, non case",
-          "ora": "11:09",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "I democratici al Senato statunitense faranno della regolazione dell'intelligenza artificiale la massima priorità del nuovo Congresso, con protezioni entro i primi sei mesi, limiti ai centri dati e bollette elettriche più basse",
-          "ora": "11:34",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "L'Unione europea vieta dal 1° gennaio 2027 tutto il gas naturale liquefatto russo, seconda fonte con circa il 7% dei consumi, con stoccaggi al 56,75% contro una media quinquennale del 76% circa e prezzo TTF vicino a 70 euro",
-          "ora": "11:46",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Per Goldman Sachs i centri dati statunitensi si giocano nei parlamenti statali: Virginia e Texas valgono il 15,1% e l'11,1% della domanda aggiuntiva dei prossimi due anni, ma le sessioni sono brevi o biennali",
-          "ora": "11:48",
-          "fonte": "Wallstreetcn"
-        }
-      ],
-      "sintesi": "Sabato, borse chiuse: la finestra parla di rischi, non di prezzi — attacchi informatici, regole di mercato in crisi, gas europeo e regolazione dell'intelligenza artificiale su entrambe le sponde del Pacifico.",
-      "prospettiva": "Lunedì 21 dicembre riaprono le borse e Anthropic entra nel Nasdaq-100; il 1° gennaio 2027 scatta il divieto europeo sul gas liquefatto russo.",
-      "fonti": [
-        "Wallstreetcn",
-        "Bloomberg Markets",
-        "Bloomberg Tech"
-      ],
-      "testo": "📌 FINANZA OGGI — sabato 19 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• Attacchi informatici assistiti dall'intelligenza artificiale in aumento di 91 volte a novembre rispetto a luglio, secondo CrowdStrike: colpiti tra gli altri Visa, Mastercard e JPMorgan, e quasi 40 Stati statunitensi nei sistemi di disoccupazione, con pagamenti sospesi a centinaia di migliaia di persone (09:43, Wallstreetcn)\n\n• Le vecchie regole di Wall Street non funzionano più: nel 2026 lo S&P 500 sale di quasi il 7%, peggior anno su quattro, l'oro perde il 16% e i titoli di crescita restano indietro come non accadeva dall'epoca della bolla internet (10:03, Wallstreetcn)\n\n• Azioni cinesi in zona di minimo secondo China Merchants Securities: l'indice ampio è sceso del 25,8% dal massimo del 13 maggio al 18 novembre, circa il 73% della caduta mediana delle otto svolte dal 2005, con due ondate di acquisti di fondi indicizzati (10:16, Wallstreetcn)\n\n• Il Fondo monetario internazionale aumenta di circa 530 milioni di dollari i finanziamenti alla Repubblica democratica del Congo, portando i due programmi sopra i 3 miliardi, tra epidemia di Ebola e conflitto nell'est minerario (10:57, Bloomberg Markets)\n\n• Il ministro degli Esteri cinese Wang Yi avverte contro sviluppo e competizione incontrollati nell'intelligenza artificiale e chiede protezioni internazionali più forti contro i rischi della tecnologia (11:03, Bloomberg Tech)\n\n• Negli Stati Uniti in due anni quasi 3 milioni di abitazioni nette in più, spazio per circa 7,45 milioni di persone, mentre la popolazione cresce di 1,62 milioni: per Wolf Richter mancano case accessibili, non case (11:09, Wallstreetcn)\n\n• I democratici al Senato statunitense faranno della regolazione dell'intelligenza artificiale la massima priorità del nuovo Congresso, con protezioni entro i primi sei mesi, limiti ai centri dati e bollette elettriche più basse (11:34, Wallstreetcn)\n\n• L'Unione europea vieta dal 1° gennaio 2027 tutto il gas naturale liquefatto russo, seconda fonte con circa il 7% dei consumi, con stoccaggi al 56,75% contro una media quinquennale del 76% circa e prezzo TTF vicino a 70 euro (11:46, Wallstreetcn)\n\n• Per Goldman Sachs i centri dati statunitensi si giocano nei parlamenti statali: Virginia e Texas valgono il 15,1% e l'11,1% della domanda aggiuntiva dei prossimi due anni, ma le sessioni sono brevi o biennali (11:48, Wallstreetcn)\n\n📊 SINTESI MERCATO\nSabato, borse chiuse: la finestra parla di rischi, non di prezzi — attacchi informatici, regole di mercato in crisi, gas europeo e regolazione dell'intelligenza artificiale su entrambe le sponde del Pacifico.\n\n🔮 PROSPETTIVA\nLunedì 21 dicembre riaprono le borse e Anthropic entra nel Nasdaq-100; il 1° gennaio 2027 scatta il divieto europeo sul gas liquefatto russo.\n\n— Fonti: Wallstreetcn, Bloomberg Markets, Bloomberg Tech"
     }
   ]
 }
