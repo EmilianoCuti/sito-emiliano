@@ -1,6 +1,74 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-21-1800",
+      "data": "2026-12-21",
+      "ora": "18:00",
+      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
+      "voci": [
+        {
+          "testo": "Aggiornamento: Anthropic crolla nel primo giorno nel Nasdaq 100, fino a -11% a 138,35 dollari dopo sei rialzi di fila per oltre il 30%; resta circa +67% sul prezzo di quotazione di novembre, mentre il Nasdaq 100 cedeva lo 0,5%",
+          "ora": "16:03",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Il rendimento del titolo di Stato statunitense a dieci anni torna sopra il 5% nella settimana corta di Natale, con gli investitori in attesa del dato chiave sull'inflazione e rendimenti in salita anche lunedì",
+          "ora": "16:55",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Capital One compra Cars.com per circa 993 milioni di dollari: l'acquisizione allarga il suo portafoglio auto oltre Auto Navigator e Dealer Navigator, in una nuova spinta sul finanziamento dei veicoli",
+          "ora": "16:36",
+          "fonte": "CNBC Finance"
+        },
+        {
+          "testo": "X-Energy sale forte, il maggior balzo in sei mesi, dopo la conferma del piano con Amazon per aggiungere 12 reattori a un sito Vistra in Pennsylvania e alimentare l'espansione dell'intelligenza artificiale",
+          "ora": "14:06",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "La terza nave per il gas naturale liquefatto di Eni nelle acque del Mozambico condividerà il titolo di più grande al mondo e costerà meno di 6 miliardi di dollari, ha detto la società",
+          "ora": "13:14",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Stellantis rinuncia a partecipare al CES 2027, la grande fiera tecnologica: l'amministratore delegato Antonio Filosa accelera i tagli mentre il gruppo stringe sui costi",
+          "ora": "14:12",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "USA Rare Earth, scelta dall'amministrazione Trump per rilanciare la produzione statunitense di minerali critici, avverte del rischio di non rispettare i termini di 1,6 miliardi di dollari di fondi pubblici",
+          "ora": "14:39",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "OpenAI lancia Voyager: aziende e ricercatori selezionati potranno usare modelli avanzati non ancora pubblici, tra cui GPT-Ada, descritto come trasformativo all'interno della società",
+          "ora": "14:37",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Citi punta a 8.300 punti per l'S&P 500 nel 2027, scommettendo sul ritorno dei titoli di crescita, pur avvertendo che gli utili dei semiconduttori possono deludere e Nvidia ha rischi propri",
+          "ora": "16:29",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "I gettoni d'oro in circolazione valgono 4,35 miliardi di dollari a fine novembre, con Tether Gold a circa 2,6 miliardi: le grandi banche spingono la digitalizzazione del metallo, con HSBC che offre ai clienti di Hong Kong frazioni da 0,001 oncia",
+          "ora": "14:34",
+          "fonte": "Wallstreetcn"
+        }
+      ],
+      "sintesi": "Settimana corta con rendimenti statunitensi di nuovo sopra il 5% e Anthropic in forte calo all'esordio nel Nasdaq 100: tra energia per i centri dati e operazioni societarie, il rischio resta sui tassi e sulla tenuta dei titoli dell'intelligenza artificiale.",
+      "prospettiva": "Mercoledì 23 dicembre indice dei prezzi PCE statunitense di novembre, il dato sull'inflazione atteso dai mercati prima della pausa natalizia.",
+      "fonti": [
+        "Wallstreetcn",
+        "CNBC World",
+        "CNBC Finance",
+        "Bloomberg Tech",
+        "Bloomberg Markets"
+      ],
+      "testo": "📌 FINANZA OGGI — lunedì 21 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Aggiornamento: Anthropic crolla nel primo giorno nel Nasdaq 100, fino a -11% a 138,35 dollari dopo sei rialzi di fila per oltre il 30%; resta circa +67% sul prezzo di quotazione di novembre, mentre il Nasdaq 100 cedeva lo 0,5% (16:03, Wallstreetcn)\n\n• Il rendimento del titolo di Stato statunitense a dieci anni torna sopra il 5% nella settimana corta di Natale, con gli investitori in attesa del dato chiave sull'inflazione e rendimenti in salita anche lunedì (16:55, CNBC World)\n\n• Capital One compra Cars.com per circa 993 milioni di dollari: l'acquisizione allarga il suo portafoglio auto oltre Auto Navigator e Dealer Navigator, in una nuova spinta sul finanziamento dei veicoli (16:36, CNBC Finance)\n\n• X-Energy sale forte, il maggior balzo in sei mesi, dopo la conferma del piano con Amazon per aggiungere 12 reattori a un sito Vistra in Pennsylvania e alimentare l'espansione dell'intelligenza artificiale (14:06, Bloomberg Tech)\n\n• La terza nave per il gas naturale liquefatto di Eni nelle acque del Mozambico condividerà il titolo di più grande al mondo e costerà meno di 6 miliardi di dollari, ha detto la società (13:14, Bloomberg Markets)\n\n• Stellantis rinuncia a partecipare al CES 2027, la grande fiera tecnologica: l'amministratore delegato Antonio Filosa accelera i tagli mentre il gruppo stringe sui costi (14:12, Bloomberg Tech)\n\n• USA Rare Earth, scelta dall'amministrazione Trump per rilanciare la produzione statunitense di minerali critici, avverte del rischio di non rispettare i termini di 1,6 miliardi di dollari di fondi pubblici (14:39, Bloomberg Markets)\n\n• OpenAI lancia Voyager: aziende e ricercatori selezionati potranno usare modelli avanzati non ancora pubblici, tra cui GPT-Ada, descritto come trasformativo all'interno della società (14:37, CNBC World)\n\n• Citi punta a 8.300 punti per l'S&P 500 nel 2027, scommettendo sul ritorno dei titoli di crescita, pur avvertendo che gli utili dei semiconduttori possono deludere e Nvidia ha rischi propri (16:29, Bloomberg Tech)\n\n• I gettoni d'oro in circolazione valgono 4,35 miliardi di dollari a fine novembre, con Tether Gold a circa 2,6 miliardi: le grandi banche spingono la digitalizzazione del metallo, con HSBC che offre ai clienti di Hong Kong frazioni da 0,001 oncia (14:34, Wallstreetcn)\n\n📊 SINTESI MERCATO\nSettimana corta con rendimenti statunitensi di nuovo sopra il 5% e Anthropic in forte calo all'esordio nel Nasdaq 100: tra energia per i centri dati e operazioni societarie, il rischio resta sui tassi e sulla tenuta dei titoli dell'intelligenza artificiale.\n\n🔮 PROSPETTIVA\nMercoledì 23 dicembre indice dei prezzi PCE statunitense di novembre, il dato sull'inflazione atteso dai mercati prima della pausa natalizia.\n\n— Fonti: Wallstreetcn, CNBC World, CNBC Finance, Bloomberg Tech, Bloomberg Markets"
+    },
+    {
       "slug": "2026-12-21-1400",
       "data": "2026-12-21",
       "ora": "14:00",
@@ -128,67 +196,6 @@
         "SCMP Business"
       ],
       "testo": "📌 FINANZA OGGI — lunedì 21 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Il Brent resta sopra i 90 dollari dopo il +6% della scorsa settimana: due petroliere colpite al largo dell'Iraq e attacchi houthi a siti sauditi tengono alto il rischio su Hormuz e Mar Rosso (07:12, Bloomberg Markets)\n\n• Il Senato statunitense approva all'unanimità i controlli sulle esportazioni di chip per l'intelligenza artificiale verso la Cina: licenze e tracciamento dei chip; oggi il voto alla Camera (06:46, Bloomberg Markets)\n\n• Pechino avverte Washington contro una «cortina di silicio» sull'intelligenza artificiale: le nuove restrizioni sui semiconduttori minacciano la fragile tregua commerciale e rischiano ritorsioni (08:05, Bloomberg Tech)\n\n• Kering svaluta di 1,2 miliardi di euro la quota del 30% in Valentino: pesano i risultati in calo della casa di moda italiana (07:02, Bloomberg Markets)\n\n• Altria e Japan Tobacco alzano per la quarta volta l'offerta su Imperial Brands: 38,50 sterline ad azione, quasi 29 miliardi di sterline in tutto, circa 37 miliardi di dollari (07:11, Bloomberg Markets)\n\n• A Hong Kong le quotazioni chiudono l'anno in tono minore: sei debutti attesi entro fine dicembre, 13 nel mese contro i 25 di un anno fa; la piazza resta la seconda al mondo nel 2026 (06:34, SCMP Business)\n\n• In India le fusioni e acquisizioni raggiungono 68 miliardi di dollari nel 2026: imprese e fondi accelerano l'impiego di capitali, con prospettive di operazioni solide anche nel 2027 (02:00, Bloomberg Tech)\n\n• I fondi GQG Partners vendono circa 1 miliardo di dollari di azioni della società ammiraglia di Gautam Adani sul mercato aperto, secondo una fonte (07:47, Bloomberg Markets)\n\n• I contratti a termine sul riso statunitense salgono ai massimi dal 2008: scorte in calo nei principali Paesi produttori e timori che il cereale alimenti l'inflazione alimentare (07:32, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nSettimana corta per le festività: petrolio sopra i 90 dollari, stretta statunitense sui chip e grandi operazioni europee tra lusso e tabacco.\n\n🔮 PROSPETTIVA\nOggi voto alla Camera statunitense sul pacchetto chip e ingresso di Anthropic nel Nasdaq-100; mercoledì 23 dicembre indice dei prezzi PCE di novembre.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, SCMP Business"
-    },
-    {
-      "slug": "2026-12-20-1800",
-      "data": "2026-12-20",
-      "ora": "18:00",
-      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
-      "voci": [
-        {
-          "testo": "Wall Street taglia le attese sul 2027 ma resta rialzista: 22 strateghi vedono in media lo S&P 500 a 8.250 punti a fine 2027, +13% dai livelli attuali, con utili +20% dopo il +30% di quest'anno; Jefferies taglia l'obiettivo da 9.000 a 8.200",
-          "ora": "14:00",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Mercati emergenti, Pimco e BlackRock diventano selettivi: per Pimco i rendimenti reali fuori dalla Cina sono circa il 3,5%, 2,4 punti sopra gli Stati Uniti, inflazione dell'area dal 4,5% al 3,4% a fine 2027; sovrani di qualità al 6,5% circa",
-          "ora": "13:30",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Il Senato statunitense conferma con 50 voti a 47 i nuovi vertici della vigilanza finanziaria: Brian Johnson guiderà per cinque anni la tutela dei consumatori, con due nuovi commissari alla Sec e due alla Cftc",
-          "ora": "14:33",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Un drone degli Houthi ha colpito la società del gas Khazeen a Gedda, sul Mar Rosso, secondo la coalizione guidata dall'Arabia Saudita: nessun bilancio diffuso, nessuna rivendicazione, un giorno dopo le minacce ai porti sauditi",
-          "ora": "13:26",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Micron diventa una macchina da utili: risultato operativo 2027 stimato in 240,8 miliardi di dollari, secondo solo a Nvidia nello S&P 500, dai 144,4 miliardi attesi quest'anno; 52,8 miliardi già nel trimestre a novembre",
-          "ora": "15:01",
-          "fonte": "MarketWatch"
-        },
-        {
-          "testo": "Aggiornamento: lo S&P 500 ha chiuso venerdì a 7.317,13 punti, riducendo la perdita di dicembre allo 0,6% dopo un calo arrivato al 6,1%; chiudere il mese in positivo dopo una caduta simile non accade dal 2008; restano tre sedute piene",
-          "ora": "14:59",
-          "fonte": "MarketWatch"
-        },
-        {
-          "testo": "South East Water, fornitore idrico britannico con 2,4 milioni di clienti, valuta nuovi investitori: due volte in tre mesi ha rinunciato a raccogliere fondi, l'ultima con un prestito da 250 milioni di sterline offerto fino all'11%",
-          "ora": "16:05",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Le compagnie aeree statunitensi puntano su chi spende di più: i biglietti di fascia alta sono il 44% dei ricavi passeggeri di Delta nei primi nove mesi, dal 37% del 2022; utili netti globali Iata attesi a 13,9 miliardi di dollari nel 2027 dai 21,6 del 2026",
-          "ora": "13:08",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Le scarpe da corsa trainano la calzatura statunitense: 11% delle vendite ma circa 60% della crescita nei dodici mesi a settembre, prezzi online +21% in tre anni; On, Deckers e Amer Sports perdono in Borsa da un anno",
-          "ora": "13:00",
-          "fonte": "CNBC World"
-        }
-      ],
-      "sintesi": "Domenica, borse chiuse: sguardo al 2027, tra obiettivi ridotti ma rialzisti su Wall Street, emergenti selettivi e vigilanza statunitense ricomposta; resta il rischio Mar Rosso.",
-      "prospettiva": "Lunedì 21 dicembre Anthropic entra nel Nasdaq-100 e la Camera statunitense vota cinque leggi su chip e controlli all'export di intelligenza artificiale; mercoledì 23 dicembre indice dei prezzi PCE di novembre.",
-      "fonti": [
-        "Bloomberg Markets",
-        "CNBC World",
-        "MarketWatch"
-      ],
-      "testo": "📌 FINANZA OGGI — domenica 20 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Wall Street taglia le attese sul 2027 ma resta rialzista: 22 strateghi vedono in media lo S&P 500 a 8.250 punti a fine 2027, +13% dai livelli attuali, con utili +20% dopo il +30% di quest'anno; Jefferies taglia l'obiettivo da 9.000 a 8.200 (14:00, Bloomberg Markets)\n\n• Mercati emergenti, Pimco e BlackRock diventano selettivi: per Pimco i rendimenti reali fuori dalla Cina sono circa il 3,5%, 2,4 punti sopra gli Stati Uniti, inflazione dell'area dal 4,5% al 3,4% a fine 2027; sovrani di qualità al 6,5% circa (13:30, Bloomberg Markets)\n\n• Il Senato statunitense conferma con 50 voti a 47 i nuovi vertici della vigilanza finanziaria: Brian Johnson guiderà per cinque anni la tutela dei consumatori, con due nuovi commissari alla Sec e due alla Cftc (14:33, Bloomberg Markets)\n\n• Un drone degli Houthi ha colpito la società del gas Khazeen a Gedda, sul Mar Rosso, secondo la coalizione guidata dall'Arabia Saudita: nessun bilancio diffuso, nessuna rivendicazione, un giorno dopo le minacce ai porti sauditi (13:26, CNBC World)\n\n• Micron diventa una macchina da utili: risultato operativo 2027 stimato in 240,8 miliardi di dollari, secondo solo a Nvidia nello S&P 500, dai 144,4 miliardi attesi quest'anno; 52,8 miliardi già nel trimestre a novembre (15:01, MarketWatch)\n\n• Aggiornamento: lo S&P 500 ha chiuso venerdì a 7.317,13 punti, riducendo la perdita di dicembre allo 0,6% dopo un calo arrivato al 6,1%; chiudere il mese in positivo dopo una caduta simile non accade dal 2008; restano tre sedute piene (14:59, MarketWatch)\n\n• South East Water, fornitore idrico britannico con 2,4 milioni di clienti, valuta nuovi investitori: due volte in tre mesi ha rinunciato a raccogliere fondi, l'ultima con un prestito da 250 milioni di sterline offerto fino all'11% (16:05, Bloomberg Markets)\n\n• Le compagnie aeree statunitensi puntano su chi spende di più: i biglietti di fascia alta sono il 44% dei ricavi passeggeri di Delta nei primi nove mesi, dal 37% del 2022; utili netti globali Iata attesi a 13,9 miliardi di dollari nel 2027 dai 21,6 del 2026 (13:08, CNBC World)\n\n• Le scarpe da corsa trainano la calzatura statunitense: 11% delle vendite ma circa 60% della crescita nei dodici mesi a settembre, prezzi online +21% in tre anni; On, Deckers e Amer Sports perdono in Borsa da un anno (13:00, CNBC World)\n\n📊 SINTESI MERCATO\nDomenica, borse chiuse: sguardo al 2027, tra obiettivi ridotti ma rialzisti su Wall Street, emergenti selettivi e vigilanza statunitense ricomposta; resta il rischio Mar Rosso.\n\n🔮 PROSPETTIVA\nLunedì 21 dicembre Anthropic entra nel Nasdaq-100 e la Camera statunitense vota cinque leggi su chip e controlli all'export di intelligenza artificiale; mercoledì 23 dicembre indice dei prezzi PCE di novembre.\n\n— Fonti: Bloomberg Markets, CNBC World, MarketWatch"
     }
   ]
 }
