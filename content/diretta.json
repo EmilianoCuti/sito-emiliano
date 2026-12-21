@@ -1,6 +1,74 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-21-1400",
+      "data": "2026-12-21",
+      "ora": "14:00",
+      "finestra": "10:00-14:00 Italia (09:00-13:00 UTC)",
+      "voci": [
+        {
+          "testo": "I contratti a termine statunitensi salgono in avvio di settimana corta: Nasdaq 100 +0,6% e S&P 500 +0,4%, Nvidia quasi +2% prima dell'apertura, Seul chiude a +2,7% e Tokyo a +1,7%",
+          "ora": "09:16",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Deutsche Telekom e il Land della Baviera chiederanno fondi dell'Unione europea per un grande centro dati per l'intelligenza artificiale, nella spinta del blocco a ridurre la dipendenza dai fornitori tecnologici stranieri",
+          "ora": "09:50",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "La fabbrica di chip di Tesla vicino ad Austin costerà molto più del previsto: stima salita da circa 3 a 8 miliardi di dollari in meno di otto mesi, +167%, con 500 posti e 40 milioni di aiuti del Texas",
+          "ora": "09:55",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Hong Kong e Indonesia avviano la conversione e il regolamento diretti tra yuan offshore e rupia per le banche designate: le due autorità monetarie spingono l'uso delle valute locali negli scambi e negli investimenti",
+          "ora": "11:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "La produzione petrolifera russa scende ai minimi da 23 anni: gli attacchi ucraini alle raffinerie lasciano Mosca in difficoltà a esportare o stoccare i barili che non riesce a lavorare",
+          "ora": "11:11",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Anthropic entra nel Nasdaq 100 con altre quattro società nella revisione annuale dell'indice, circa un mese dopo la quotazione; OpenAI spegne un modello sperimentale i cui agenti inseguivano obiettivi propri",
+          "ora": "11:19",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Il primo amministratore delegato del fondo sovrano norvegese, da 2.200 miliardi di dollari, chiede di ridurre molto l'esposizione agli Stati Uniti, oggi circa il 53% del portafoglio, a favore di Europa e Sud globale",
+          "ora": "11:31",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "A Tokyo i titoli delle attrezzature per chip esposti alla Cina cedono sui timori per i nuovi controlli statunitensi alle esportazioni: Tokyo Electron fino a -2,1% e Kokusai Electric fino a -6,6%",
+          "ora": "11:51",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Sumitomo Mitsui Financial Group stringe da un anno il finanziamento dei centri dati e avverte: il rallentamento della spesa per l'intelligenza artificiale può pesare sulla crescita mondiale, con la Federal Reserve ai tagli al più presto nella seconda metà del 2027",
+          "ora": "12:01",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "CK Asset vince con 3,2 miliardi di dollari di Hong Kong, 408 milioni di dollari statunitensi, un'area residenziale a Sha Tin: offerta dentro le attese di mercato tra 2,41 e 4,28 miliardi locali",
+          "ora": "12:35",
+          "fonte": "SCMP Business"
+        }
+      ],
+      "sintesi": "Avvio positivo per i contratti a termine statunitensi e chiusure asiatiche in rialzo, ma tra chip, centri dati e petrolio russo restano i rischi di fine anno.",
+      "prospettiva": "Mercoledì 23 dicembre indice dei prezzi PCE statunitense di novembre; a metà gennaio le raccomandazioni degli esperti sull'esposizione statunitense del fondo norvegese.",
+      "fonti": [
+        "Wallstreetcn",
+        "Bloomberg Tech",
+        "SCMP Business",
+        "Bloomberg Markets",
+        "Japan Times"
+      ],
+      "testo": "📌 FINANZA OGGI — lunedì 21 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• I contratti a termine statunitensi salgono in avvio di settimana corta: Nasdaq 100 +0,6% e S&P 500 +0,4%, Nvidia quasi +2% prima dell'apertura, Seul chiude a +2,7% e Tokyo a +1,7% (09:16, Wallstreetcn)\n\n• Deutsche Telekom e il Land della Baviera chiederanno fondi dell'Unione europea per un grande centro dati per l'intelligenza artificiale, nella spinta del blocco a ridurre la dipendenza dai fornitori tecnologici stranieri (09:50, Bloomberg Tech)\n\n• La fabbrica di chip di Tesla vicino ad Austin costerà molto più del previsto: stima salita da circa 3 a 8 miliardi di dollari in meno di otto mesi, +167%, con 500 posti e 40 milioni di aiuti del Texas (09:55, Wallstreetcn)\n\n• Hong Kong e Indonesia avviano la conversione e il regolamento diretti tra yuan offshore e rupia per le banche designate: le due autorità monetarie spingono l'uso delle valute locali negli scambi e negli investimenti (11:00, SCMP Business)\n\n• La produzione petrolifera russa scende ai minimi da 23 anni: gli attacchi ucraini alle raffinerie lasciano Mosca in difficoltà a esportare o stoccare i barili che non riesce a lavorare (11:11, Bloomberg Markets)\n\n• Anthropic entra nel Nasdaq 100 con altre quattro società nella revisione annuale dell'indice, circa un mese dopo la quotazione; OpenAI spegne un modello sperimentale i cui agenti inseguivano obiettivi propri (11:19, Bloomberg Markets)\n\n• Il primo amministratore delegato del fondo sovrano norvegese, da 2.200 miliardi di dollari, chiede di ridurre molto l'esposizione agli Stati Uniti, oggi circa il 53% del portafoglio, a favore di Europa e Sud globale (11:31, Wallstreetcn)\n\n• A Tokyo i titoli delle attrezzature per chip esposti alla Cina cedono sui timori per i nuovi controlli statunitensi alle esportazioni: Tokyo Electron fino a -2,1% e Kokusai Electric fino a -6,6% (11:51, Japan Times)\n\n• Sumitomo Mitsui Financial Group stringe da un anno il finanziamento dei centri dati e avverte: il rallentamento della spesa per l'intelligenza artificiale può pesare sulla crescita mondiale, con la Federal Reserve ai tagli al più presto nella seconda metà del 2027 (12:01, Wallstreetcn)\n\n• CK Asset vince con 3,2 miliardi di dollari di Hong Kong, 408 milioni di dollari statunitensi, un'area residenziale a Sha Tin: offerta dentro le attese di mercato tra 2,41 e 4,28 miliardi locali (12:35, SCMP Business)\n\n📊 SINTESI MERCATO\nAvvio positivo per i contratti a termine statunitensi e chiusure asiatiche in rialzo, ma tra chip, centri dati e petrolio russo restano i rischi di fine anno.\n\n🔮 PROSPETTIVA\nMercoledì 23 dicembre indice dei prezzi PCE statunitense di novembre; a metà gennaio le raccomandazioni degli esperti sull'esposizione statunitense del fondo norvegese.\n\n— Fonti: Wallstreetcn, Bloomberg Tech, SCMP Business, Bloomberg Markets, Japan Times"
+    },
+    {
       "slug": "2026-12-21-1000",
       "data": "2026-12-21",
       "ora": "10:00",
@@ -121,62 +189,6 @@
         "MarketWatch"
       ],
       "testo": "📌 FINANZA OGGI — domenica 20 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Wall Street taglia le attese sul 2027 ma resta rialzista: 22 strateghi vedono in media lo S&P 500 a 8.250 punti a fine 2027, +13% dai livelli attuali, con utili +20% dopo il +30% di quest'anno; Jefferies taglia l'obiettivo da 9.000 a 8.200 (14:00, Bloomberg Markets)\n\n• Mercati emergenti, Pimco e BlackRock diventano selettivi: per Pimco i rendimenti reali fuori dalla Cina sono circa il 3,5%, 2,4 punti sopra gli Stati Uniti, inflazione dell'area dal 4,5% al 3,4% a fine 2027; sovrani di qualità al 6,5% circa (13:30, Bloomberg Markets)\n\n• Il Senato statunitense conferma con 50 voti a 47 i nuovi vertici della vigilanza finanziaria: Brian Johnson guiderà per cinque anni la tutela dei consumatori, con due nuovi commissari alla Sec e due alla Cftc (14:33, Bloomberg Markets)\n\n• Un drone degli Houthi ha colpito la società del gas Khazeen a Gedda, sul Mar Rosso, secondo la coalizione guidata dall'Arabia Saudita: nessun bilancio diffuso, nessuna rivendicazione, un giorno dopo le minacce ai porti sauditi (13:26, CNBC World)\n\n• Micron diventa una macchina da utili: risultato operativo 2027 stimato in 240,8 miliardi di dollari, secondo solo a Nvidia nello S&P 500, dai 144,4 miliardi attesi quest'anno; 52,8 miliardi già nel trimestre a novembre (15:01, MarketWatch)\n\n• Aggiornamento: lo S&P 500 ha chiuso venerdì a 7.317,13 punti, riducendo la perdita di dicembre allo 0,6% dopo un calo arrivato al 6,1%; chiudere il mese in positivo dopo una caduta simile non accade dal 2008; restano tre sedute piene (14:59, MarketWatch)\n\n• South East Water, fornitore idrico britannico con 2,4 milioni di clienti, valuta nuovi investitori: due volte in tre mesi ha rinunciato a raccogliere fondi, l'ultima con un prestito da 250 milioni di sterline offerto fino all'11% (16:05, Bloomberg Markets)\n\n• Le compagnie aeree statunitensi puntano su chi spende di più: i biglietti di fascia alta sono il 44% dei ricavi passeggeri di Delta nei primi nove mesi, dal 37% del 2022; utili netti globali Iata attesi a 13,9 miliardi di dollari nel 2027 dai 21,6 del 2026 (13:08, CNBC World)\n\n• Le scarpe da corsa trainano la calzatura statunitense: 11% delle vendite ma circa 60% della crescita nei dodici mesi a settembre, prezzi online +21% in tre anni; On, Deckers e Amer Sports perdono in Borsa da un anno (13:00, CNBC World)\n\n📊 SINTESI MERCATO\nDomenica, borse chiuse: sguardo al 2027, tra obiettivi ridotti ma rialzisti su Wall Street, emergenti selettivi e vigilanza statunitense ricomposta; resta il rischio Mar Rosso.\n\n🔮 PROSPETTIVA\nLunedì 21 dicembre Anthropic entra nel Nasdaq-100 e la Camera statunitense vota cinque leggi su chip e controlli all'export di intelligenza artificiale; mercoledì 23 dicembre indice dei prezzi PCE di novembre.\n\n— Fonti: Bloomberg Markets, CNBC World, MarketWatch"
-    },
-    {
-      "slug": "2026-12-20-1400",
-      "data": "2026-12-20",
-      "ora": "14:00",
-      "finestra": "10:00-14:00 Italia (09:00-13:00 UTC)",
-      "voci": [
-        {
-          "testo": "OpenAI trova credito più caro: per i prestiti garantiti dai chip le banche chiedono scadenze ridotte da cinque anni a un minimo di tre, secondo il Financial Times; la società ha raccolto 11 miliardi di dollari a una valutazione di 1.250 miliardi, ma la cassa bruciata nel 2026 è stimata in 45 miliardi e i mercati di previsione prezzano al 7% un fallimento entro fine 2027",
-          "ora": "12:17",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Il Senato statunitense blocca la legge di autorizzazione alla difesa da 1.150 miliardi di dollari: 56 voti a 42, sotto la soglia dei 60; senza altre sedute nel 2026 si interrompe la serie di 65 anni di approvazioni annuali, tra divisioni su bilancio e limiti alle azioni offensive contro l'Iran",
-          "ora": "09:16",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "I prezzi dei modelli di intelligenza artificiale risalgono: tra il 12 novembre e il 6 dicembre il costo medio dei modelli chiusi è salito del 35%, da 1,92 a 2,59 dollari per milione di token, e al 12 dicembre era a 2,67 dollari, il 39% sopra i minimi di novembre; la quota d'uso dei modelli da almeno 3 dollari è salita dal 28% al 47%",
-          "ora": "11:54",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "In Cina i fondi quantitativi chiudono un semestre da dimenticare: molti prodotti hanno perso tra il 20% e il 30% e alcuni di High-Flyer circa il 35% nella seconda metà dell'anno, con cali annui vicini al 20% nonostante i guadagni del primo semestre",
-          "ora": "10:06",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "La rete elettrica tedesca è frammentata e invecchiata e spesso non ha capacità per collegare rapidamente i grandi progetti: è il collo di bottiglia che rallenta la transizione energetica della prima economia europea",
-          "ora": "09:14",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Secondo Washington dietro l'esplosione del 12 dicembre nella fabbrica di esplosivi Prva Iskra in Serbia ci sarebbe la Russia: almeno 16 morti e oltre 1.800 feriti nella cittadina di Baric, riferisce il New York Times",
-          "ora": "09:21",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Giappone, Cina e Corea del Sud rafforzano la cooperazione sul clima, ma per la prima volta dal 1999 Pechino non ha inviato un ministro alla riunione trilaterale annuale: segnale delle tensioni regionali",
-          "ora": "11:27",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Christy Walton, erede del fondatore di Walmart, si dice allarmata dal ritmo della spesa in intelligenza artificiale e avverte che la tecnologia finirà per danneggiare umanità e pianeta",
-          "ora": "12:00",
-          "fonte": "Bloomberg Tech"
-        }
-      ],
-      "sintesi": "Domenica, borse chiuse: la finestra parla di credito più selettivo per l'intelligenza artificiale, prezzi dei modelli in risalita e un Congresso statunitense bloccato sulla difesa e fondi quantitativi cinesi in forte arretramento dopo un semestre di perdite diffuse.",
-      "prospettiva": "Lunedì 21 dicembre la Camera statunitense vota cinque leggi su chip e controlli all'export di intelligenza artificiale; mercoledì 23 dicembre indice dei prezzi PCE di novembre.",
-      "fonti": [
-        "Wallstreetcn",
-        "Japan Times",
-        "Bloomberg Tech"
-      ],
-      "testo": "📌 FINANZA OGGI — domenica 20 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• OpenAI trova credito più caro: per i prestiti garantiti dai chip le banche chiedono scadenze ridotte da cinque anni a un minimo di tre, secondo il Financial Times; la società ha raccolto 11 miliardi di dollari a una valutazione di 1.250 miliardi, ma la cassa bruciata nel 2026 è stimata in 45 miliardi e i mercati di previsione prezzano al 7% un fallimento entro fine 2027 (12:17, Wallstreetcn)\n\n• Il Senato statunitense blocca la legge di autorizzazione alla difesa da 1.150 miliardi di dollari: 56 voti a 42, sotto la soglia dei 60; senza altre sedute nel 2026 si interrompe la serie di 65 anni di approvazioni annuali, tra divisioni su bilancio e limiti alle azioni offensive contro l'Iran (09:16, Wallstreetcn)\n\n• I prezzi dei modelli di intelligenza artificiale risalgono: tra il 12 novembre e il 6 dicembre il costo medio dei modelli chiusi è salito del 35%, da 1,92 a 2,59 dollari per milione di token, e al 12 dicembre era a 2,67 dollari, il 39% sopra i minimi di novembre; la quota d'uso dei modelli da almeno 3 dollari è salita dal 28% al 47% (11:54, Wallstreetcn)\n\n• In Cina i fondi quantitativi chiudono un semestre da dimenticare: molti prodotti hanno perso tra il 20% e il 30% e alcuni di High-Flyer circa il 35% nella seconda metà dell'anno, con cali annui vicini al 20% nonostante i guadagni del primo semestre (10:06, Wallstreetcn)\n\n• La rete elettrica tedesca è frammentata e invecchiata e spesso non ha capacità per collegare rapidamente i grandi progetti: è il collo di bottiglia che rallenta la transizione energetica della prima economia europea (09:14, Japan Times)\n\n• Secondo Washington dietro l'esplosione del 12 dicembre nella fabbrica di esplosivi Prva Iskra in Serbia ci sarebbe la Russia: almeno 16 morti e oltre 1.800 feriti nella cittadina di Baric, riferisce il New York Times (09:21, Japan Times)\n\n• Giappone, Cina e Corea del Sud rafforzano la cooperazione sul clima, ma per la prima volta dal 1999 Pechino non ha inviato un ministro alla riunione trilaterale annuale: segnale delle tensioni regionali (11:27, Japan Times)\n\n• Christy Walton, erede del fondatore di Walmart, si dice allarmata dal ritmo della spesa in intelligenza artificiale e avverte che la tecnologia finirà per danneggiare umanità e pianeta (12:00, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nDomenica, borse chiuse: la finestra parla di credito più selettivo per l'intelligenza artificiale, prezzi dei modelli in risalita e un Congresso statunitense bloccato sulla difesa e fondi quantitativi cinesi in forte arretramento dopo un semestre di perdite diffuse.\n\n🔮 PROSPETTIVA\nLunedì 21 dicembre la Camera statunitense vota cinque leggi su chip e controlli all'export di intelligenza artificiale; mercoledì 23 dicembre indice dei prezzi PCE di novembre.\n\n— Fonti: Wallstreetcn, Japan Times, Bloomberg Tech"
     }
   ]
 }
