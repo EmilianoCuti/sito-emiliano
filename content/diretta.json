@@ -1,6 +1,67 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-21-1000",
+      "data": "2026-12-21",
+      "ora": "10:00",
+      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
+      "voci": [
+        {
+          "testo": "Il Brent resta sopra i 90 dollari dopo il +6% della scorsa settimana: due petroliere colpite al largo dell'Iraq e attacchi houthi a siti sauditi tengono alto il rischio su Hormuz e Mar Rosso",
+          "ora": "07:12",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Il Senato statunitense approva all'unanimità i controlli sulle esportazioni di chip per l'intelligenza artificiale verso la Cina: licenze e tracciamento dei chip; oggi il voto alla Camera",
+          "ora": "06:46",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Pechino avverte Washington contro una «cortina di silicio» sull'intelligenza artificiale: le nuove restrizioni sui semiconduttori minacciano la fragile tregua commerciale e rischiano ritorsioni",
+          "ora": "08:05",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Kering svaluta di 1,2 miliardi di euro la quota del 30% in Valentino: pesano i risultati in calo della casa di moda italiana",
+          "ora": "07:02",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Altria e Japan Tobacco alzano per la quarta volta l'offerta su Imperial Brands: 38,50 sterline ad azione, quasi 29 miliardi di sterline in tutto, circa 37 miliardi di dollari",
+          "ora": "07:11",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "A Hong Kong le quotazioni chiudono l'anno in tono minore: sei debutti attesi entro fine dicembre, 13 nel mese contro i 25 di un anno fa; la piazza resta la seconda al mondo nel 2026",
+          "ora": "06:34",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "In India le fusioni e acquisizioni raggiungono 68 miliardi di dollari nel 2026: imprese e fondi accelerano l'impiego di capitali, con prospettive di operazioni solide anche nel 2027",
+          "ora": "02:00",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "I fondi GQG Partners vendono circa 1 miliardo di dollari di azioni della società ammiraglia di Gautam Adani sul mercato aperto, secondo una fonte",
+          "ora": "07:47",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "I contratti a termine sul riso statunitense salgono ai massimi dal 2008: scorte in calo nei principali Paesi produttori e timori che il cereale alimenti l'inflazione alimentare",
+          "ora": "07:32",
+          "fonte": "Bloomberg Markets"
+        }
+      ],
+      "sintesi": "Settimana corta per le festività: petrolio sopra i 90 dollari, stretta statunitense sui chip e grandi operazioni europee tra lusso e tabacco.",
+      "prospettiva": "Oggi voto alla Camera statunitense sul pacchetto chip e ingresso di Anthropic nel Nasdaq-100; mercoledì 23 dicembre indice dei prezzi PCE di novembre.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Bloomberg Tech",
+        "SCMP Business"
+      ],
+      "testo": "📌 FINANZA OGGI — lunedì 21 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Il Brent resta sopra i 90 dollari dopo il +6% della scorsa settimana: due petroliere colpite al largo dell'Iraq e attacchi houthi a siti sauditi tengono alto il rischio su Hormuz e Mar Rosso (07:12, Bloomberg Markets)\n\n• Il Senato statunitense approva all'unanimità i controlli sulle esportazioni di chip per l'intelligenza artificiale verso la Cina: licenze e tracciamento dei chip; oggi il voto alla Camera (06:46, Bloomberg Markets)\n\n• Pechino avverte Washington contro una «cortina di silicio» sull'intelligenza artificiale: le nuove restrizioni sui semiconduttori minacciano la fragile tregua commerciale e rischiano ritorsioni (08:05, Bloomberg Tech)\n\n• Kering svaluta di 1,2 miliardi di euro la quota del 30% in Valentino: pesano i risultati in calo della casa di moda italiana (07:02, Bloomberg Markets)\n\n• Altria e Japan Tobacco alzano per la quarta volta l'offerta su Imperial Brands: 38,50 sterline ad azione, quasi 29 miliardi di sterline in tutto, circa 37 miliardi di dollari (07:11, Bloomberg Markets)\n\n• A Hong Kong le quotazioni chiudono l'anno in tono minore: sei debutti attesi entro fine dicembre, 13 nel mese contro i 25 di un anno fa; la piazza resta la seconda al mondo nel 2026 (06:34, SCMP Business)\n\n• In India le fusioni e acquisizioni raggiungono 68 miliardi di dollari nel 2026: imprese e fondi accelerano l'impiego di capitali, con prospettive di operazioni solide anche nel 2027 (02:00, Bloomberg Tech)\n\n• I fondi GQG Partners vendono circa 1 miliardo di dollari di azioni della società ammiraglia di Gautam Adani sul mercato aperto, secondo una fonte (07:47, Bloomberg Markets)\n\n• I contratti a termine sul riso statunitense salgono ai massimi dal 2008: scorte in calo nei principali Paesi produttori e timori che il cereale alimenti l'inflazione alimentare (07:32, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nSettimana corta per le festività: petrolio sopra i 90 dollari, stretta statunitense sui chip e grandi operazioni europee tra lusso e tabacco.\n\n🔮 PROSPETTIVA\nOggi voto alla Camera statunitense sul pacchetto chip e ingresso di Anthropic nel Nasdaq-100; mercoledì 23 dicembre indice dei prezzi PCE di novembre.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, SCMP Business"
+    },
+    {
       "slug": "2026-12-20-1800",
       "data": "2026-12-20",
       "ora": "18:00",
@@ -116,69 +177,6 @@
         "Bloomberg Tech"
       ],
       "testo": "📌 FINANZA OGGI — domenica 20 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• OpenAI trova credito più caro: per i prestiti garantiti dai chip le banche chiedono scadenze ridotte da cinque anni a un minimo di tre, secondo il Financial Times; la società ha raccolto 11 miliardi di dollari a una valutazione di 1.250 miliardi, ma la cassa bruciata nel 2026 è stimata in 45 miliardi e i mercati di previsione prezzano al 7% un fallimento entro fine 2027 (12:17, Wallstreetcn)\n\n• Il Senato statunitense blocca la legge di autorizzazione alla difesa da 1.150 miliardi di dollari: 56 voti a 42, sotto la soglia dei 60; senza altre sedute nel 2026 si interrompe la serie di 65 anni di approvazioni annuali, tra divisioni su bilancio e limiti alle azioni offensive contro l'Iran (09:16, Wallstreetcn)\n\n• I prezzi dei modelli di intelligenza artificiale risalgono: tra il 12 novembre e il 6 dicembre il costo medio dei modelli chiusi è salito del 35%, da 1,92 a 2,59 dollari per milione di token, e al 12 dicembre era a 2,67 dollari, il 39% sopra i minimi di novembre; la quota d'uso dei modelli da almeno 3 dollari è salita dal 28% al 47% (11:54, Wallstreetcn)\n\n• In Cina i fondi quantitativi chiudono un semestre da dimenticare: molti prodotti hanno perso tra il 20% e il 30% e alcuni di High-Flyer circa il 35% nella seconda metà dell'anno, con cali annui vicini al 20% nonostante i guadagni del primo semestre (10:06, Wallstreetcn)\n\n• La rete elettrica tedesca è frammentata e invecchiata e spesso non ha capacità per collegare rapidamente i grandi progetti: è il collo di bottiglia che rallenta la transizione energetica della prima economia europea (09:14, Japan Times)\n\n• Secondo Washington dietro l'esplosione del 12 dicembre nella fabbrica di esplosivi Prva Iskra in Serbia ci sarebbe la Russia: almeno 16 morti e oltre 1.800 feriti nella cittadina di Baric, riferisce il New York Times (09:21, Japan Times)\n\n• Giappone, Cina e Corea del Sud rafforzano la cooperazione sul clima, ma per la prima volta dal 1999 Pechino non ha inviato un ministro alla riunione trilaterale annuale: segnale delle tensioni regionali (11:27, Japan Times)\n\n• Christy Walton, erede del fondatore di Walmart, si dice allarmata dal ritmo della spesa in intelligenza artificiale e avverte che la tecnologia finirà per danneggiare umanità e pianeta (12:00, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nDomenica, borse chiuse: la finestra parla di credito più selettivo per l'intelligenza artificiale, prezzi dei modelli in risalita e un Congresso statunitense bloccato sulla difesa e fondi quantitativi cinesi in forte arretramento dopo un semestre di perdite diffuse.\n\n🔮 PROSPETTIVA\nLunedì 21 dicembre la Camera statunitense vota cinque leggi su chip e controlli all'export di intelligenza artificiale; mercoledì 23 dicembre indice dei prezzi PCE di novembre.\n\n— Fonti: Wallstreetcn, Japan Times, Bloomberg Tech"
-    },
-    {
-      "slug": "2026-12-20-1000",
-      "data": "2026-12-20",
-      "ora": "10:00",
-      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
-      "voci": [
-        {
-          "testo": "Il 91% degli indici globali è sotto le medie a 50 e 200 giorni, sopra la soglia dell'88% che per Bank of America segnala ipervenduto: lo S&P 500 è salito del 5,9% in tre sedute a 7.301 punti, ma Hartnett resta difensivo",
-          "ora": "05:33",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Per Goldman Sachs il petrolio sconta un eccesso di offerta: surplus di circa 1,3 milioni di barili al giorno a ottobre e 0,8 milioni a dicembre, Brent nella parte alta dei 70 dollari a fine 2027",
-          "ora": "06:50",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "A Hong Kong il boom delle quotazioni perde slancio con circa 600 operazioni in attesa, tra rallentamento del tema intelligenza artificiale e controlli più severi",
-          "ora": "01:00",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Le scommesse di Wall Street sulle azioni cinesi vanno di nuovo male dopo un calo del 20%: la ripresa attesa continua a essere rimandata",
-          "ora": "00:00",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Settimana di Natale corta e con poca liquidità: il 23 dicembre indice dei prezzi PCE di novembre atteso al 3,7% annuo dal 3,8%, lunedì Anthropic nel Nasdaq-100 con oltre 10 miliardi di acquisti passivi stimati",
-          "ora": "03:11",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Per Nomura il 2027 sarà la calma prima della tempesta: fase favorevole da primavera se la Federal Reserve si fermerà a marzo, rischi convergenti nel 2028",
-          "ora": "08:18",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Il Giappone alza del 10% la quota di acciaio esente da dazi verso l'Unione europea, a circa 891 mila tonnellate l'anno dalle 798 mila attuali",
-          "ora": "03:41",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Il Giappone darà all'Ucraina 3,5 miliardi di dollari di sostegno al bilancio, secondo Zelenskyy; Kiev stima un fabbisogno di circa 17 miliardi di euro per il 2027",
-          "ora": "01:13",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "JAC richiama 25.321 veicoli elettrici di lusso Maextro, marchio sostenuto da Huawei, per un difetto del pedale del freno: 21.161 sono berline S800",
-          "ora": "08:31",
-          "fonte": "SCMP Business"
-        }
-      ],
-      "sintesi": "Domenica, borse chiuse: l'ultima sessione resta segnata dal rimbalzo tecnico statunitense, mentre Asia e petrolio raccontano un rischio ancora alto.",
-      "prospettiva": "Lunedì 21 dicembre Anthropic entra nel Nasdaq-100 prima dell'apertura; mercoledì 23 dicembre indice PCE di novembre e prodotto interno lordo finale del terzo trimestre.",
-      "fonti": [
-        "Wallstreetcn",
-        "Bloomberg Markets",
-        "Bloomberg Tech",
-        "Japan Times",
-        "SCMP Business"
-      ],
-      "testo": "📌 FINANZA OGGI — domenica 20 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Il 91% degli indici globali è sotto le medie a 50 e 200 giorni, sopra la soglia dell'88% che per Bank of America segnala ipervenduto: lo S&P 500 è salito del 5,9% in tre sedute a 7.301 punti, ma Hartnett resta difensivo (05:33, Wallstreetcn)\n\n• Per Goldman Sachs il petrolio sconta un eccesso di offerta: surplus di circa 1,3 milioni di barili al giorno a ottobre e 0,8 milioni a dicembre, Brent nella parte alta dei 70 dollari a fine 2027 (06:50, Wallstreetcn)\n\n• A Hong Kong il boom delle quotazioni perde slancio con circa 600 operazioni in attesa, tra rallentamento del tema intelligenza artificiale e controlli più severi (01:00, Bloomberg Markets)\n\n• Le scommesse di Wall Street sulle azioni cinesi vanno di nuovo male dopo un calo del 20%: la ripresa attesa continua a essere rimandata (00:00, Bloomberg Tech)\n\n• Settimana di Natale corta e con poca liquidità: il 23 dicembre indice dei prezzi PCE di novembre atteso al 3,7% annuo dal 3,8%, lunedì Anthropic nel Nasdaq-100 con oltre 10 miliardi di acquisti passivi stimati (03:11, Wallstreetcn)\n\n• Per Nomura il 2027 sarà la calma prima della tempesta: fase favorevole da primavera se la Federal Reserve si fermerà a marzo, rischi convergenti nel 2028 (08:18, Wallstreetcn)\n\n• Il Giappone alza del 10% la quota di acciaio esente da dazi verso l'Unione europea, a circa 891 mila tonnellate l'anno dalle 798 mila attuali (03:41, Japan Times)\n\n• Il Giappone darà all'Ucraina 3,5 miliardi di dollari di sostegno al bilancio, secondo Zelenskyy; Kiev stima un fabbisogno di circa 17 miliardi di euro per il 2027 (01:13, Japan Times)\n\n• JAC richiama 25.321 veicoli elettrici di lusso Maextro, marchio sostenuto da Huawei, per un difetto del pedale del freno: 21.161 sono berline S800 (08:31, SCMP Business)\n\n📊 SINTESI MERCATO\nDomenica, borse chiuse: l'ultima sessione resta segnata dal rimbalzo tecnico statunitense, mentre Asia e petrolio raccontano un rischio ancora alto.\n\n🔮 PROSPETTIVA\nLunedì 21 dicembre Anthropic entra nel Nasdaq-100 prima dell'apertura; mercoledì 23 dicembre indice PCE di novembre e prodotto interno lordo finale del terzo trimestre.\n\n— Fonti: Wallstreetcn, Bloomberg Markets, Bloomberg Tech, Japan Times, SCMP Business"
     }
   ]
 }
