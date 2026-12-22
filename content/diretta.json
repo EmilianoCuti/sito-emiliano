@@ -1,6 +1,68 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-22-1000",
+      "data": "2026-12-22",
+      "ora": "10:00",
+      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
+      "voci": [
+        {
+          "testo": "Aggiornamento: la Camera statunitense approva la stretta sui controlli alle esportazioni di chip per l'intelligenza artificiale verso la Cina; ASML cade del 3% e avverte che la legge può limitare l'assistenza ai macchinari in Cina",
+          "ora": "08:39",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Commerzbank: l'amministratrice delegata Bettina Orlopp e tre membri del consiglio offrono di lasciare; UniCredit ritira la richiesta di voto di sfiducia e punta a una transizione ordinata",
+          "ora": "08:01",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "SAP compra la società di pianificazione aziendale con intelligenza artificiale Pigment: per una fonte vale circa 3 miliardi di dollari",
+          "ora": "08:03",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Nel Regno Unito l'indebitamento pubblico di novembre è di 8,7 miliardi di sterline, 0,6 miliardi sotto la previsione ufficiale: sollievo per il cancelliere John Healey",
+          "ora": "07:08",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Reckitt taglia per la seconda volta in due mesi la previsione 2026: crescita dei ricavi comparabili tra il 3% e il 3,5%, con la Cina in calo di circa il 15% nel quarto trimestre",
+          "ora": "07:16",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "La società tedesca di droni Quantum Systems estende il giro di finanziamento di luglio e raggiunge una valutazione di 11 miliardi di dollari, oltre il triplo di fine 2025",
+          "ora": "08:02",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Aggiornamento: Imperial Brands respinge la quarta offerta di Altria e Japan Tobacco, a 38,50 sterline ad azione: secondo il presidente non riflette il valore della società",
+          "ora": "03:03",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Le banche indiane affrontano la peggiore stretta di liquidità dal 2010 per il drenaggio fiscale: la banca centrale deve tenere sotto controllo i costi di finanziamento",
+          "ora": "07:12",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Ibiden, fornitrice di Nvidia, ha la capacità produttiva quasi tutta prenotata fino al 2035: la domanda di componenti per l'intelligenza artificiale resta forte",
+          "ora": "03:37",
+          "fonte": "Bloomberg Tech"
+        }
+      ],
+      "sintesi": "Settimana corta per le festività: la stretta statunitense sui chip colpisce ASML, mentre in Europa pesano Commerzbank, SAP e il taglio di Reckitt.",
+      "prospettiva": "Mercoledì 23 dicembre alle 14:30 italiane l'indice dei prezzi PCE di novembre negli Stati Uniti, misura chiave dell'inflazione per la Federal Reserve.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Bloomberg Tech",
+        "CNBC World",
+        "Japan Times"
+      ],
+      "testo": "📌 FINANZA OGGI — martedì 22 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Aggiornamento: la Camera statunitense approva la stretta sui controlli alle esportazioni di chip per l'intelligenza artificiale verso la Cina; ASML cade del 3% e avverte che la legge può limitare l'assistenza ai macchinari in Cina (08:39, CNBC World)\n\n• Commerzbank: l'amministratrice delegata Bettina Orlopp e tre membri del consiglio offrono di lasciare; UniCredit ritira la richiesta di voto di sfiducia e punta a una transizione ordinata (08:01, Bloomberg Markets)\n\n• SAP compra la società di pianificazione aziendale con intelligenza artificiale Pigment: per una fonte vale circa 3 miliardi di dollari (08:03, CNBC World)\n\n• Nel Regno Unito l'indebitamento pubblico di novembre è di 8,7 miliardi di sterline, 0,6 miliardi sotto la previsione ufficiale: sollievo per il cancelliere John Healey (07:08, Bloomberg Markets)\n\n• Reckitt taglia per la seconda volta in due mesi la previsione 2026: crescita dei ricavi comparabili tra il 3% e il 3,5%, con la Cina in calo di circa il 15% nel quarto trimestre (07:16, Bloomberg Markets)\n\n• La società tedesca di droni Quantum Systems estende il giro di finanziamento di luglio e raggiunge una valutazione di 11 miliardi di dollari, oltre il triplo di fine 2025 (08:02, Bloomberg Tech)\n\n• Aggiornamento: Imperial Brands respinge la quarta offerta di Altria e Japan Tobacco, a 38,50 sterline ad azione: secondo il presidente non riflette il valore della società (03:03, Japan Times)\n\n• Le banche indiane affrontano la peggiore stretta di liquidità dal 2010 per il drenaggio fiscale: la banca centrale deve tenere sotto controllo i costi di finanziamento (07:12, Bloomberg Markets)\n\n• Ibiden, fornitrice di Nvidia, ha la capacità produttiva quasi tutta prenotata fino al 2035: la domanda di componenti per l'intelligenza artificiale resta forte (03:37, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nSettimana corta per le festività: la stretta statunitense sui chip colpisce ASML, mentre in Europa pesano Commerzbank, SAP e il taglio di Reckitt.\n\n🔮 PROSPETTIVA\nMercoledì 23 dicembre alle 14:30 italiane l'indice dei prezzi PCE di novembre negli Stati Uniti, misura chiave dell'inflazione per la Federal Reserve.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Japan Times"
+    },
+    {
       "slug": "2026-12-21-1800",
       "data": "2026-12-21",
       "ora": "18:00",
@@ -135,67 +197,6 @@
         "Japan Times"
       ],
       "testo": "📌 FINANZA OGGI — lunedì 21 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• I contratti a termine statunitensi salgono in avvio di settimana corta: Nasdaq 100 +0,6% e S&P 500 +0,4%, Nvidia quasi +2% prima dell'apertura, Seul chiude a +2,7% e Tokyo a +1,7% (09:16, Wallstreetcn)\n\n• Deutsche Telekom e il Land della Baviera chiederanno fondi dell'Unione europea per un grande centro dati per l'intelligenza artificiale, nella spinta del blocco a ridurre la dipendenza dai fornitori tecnologici stranieri (09:50, Bloomberg Tech)\n\n• La fabbrica di chip di Tesla vicino ad Austin costerà molto più del previsto: stima salita da circa 3 a 8 miliardi di dollari in meno di otto mesi, +167%, con 500 posti e 40 milioni di aiuti del Texas (09:55, Wallstreetcn)\n\n• Hong Kong e Indonesia avviano la conversione e il regolamento diretti tra yuan offshore e rupia per le banche designate: le due autorità monetarie spingono l'uso delle valute locali negli scambi e negli investimenti (11:00, SCMP Business)\n\n• La produzione petrolifera russa scende ai minimi da 23 anni: gli attacchi ucraini alle raffinerie lasciano Mosca in difficoltà a esportare o stoccare i barili che non riesce a lavorare (11:11, Bloomberg Markets)\n\n• Anthropic entra nel Nasdaq 100 con altre quattro società nella revisione annuale dell'indice, circa un mese dopo la quotazione; OpenAI spegne un modello sperimentale i cui agenti inseguivano obiettivi propri (11:19, Bloomberg Markets)\n\n• Il primo amministratore delegato del fondo sovrano norvegese, da 2.200 miliardi di dollari, chiede di ridurre molto l'esposizione agli Stati Uniti, oggi circa il 53% del portafoglio, a favore di Europa e Sud globale (11:31, Wallstreetcn)\n\n• A Tokyo i titoli delle attrezzature per chip esposti alla Cina cedono sui timori per i nuovi controlli statunitensi alle esportazioni: Tokyo Electron fino a -2,1% e Kokusai Electric fino a -6,6% (11:51, Japan Times)\n\n• Sumitomo Mitsui Financial Group stringe da un anno il finanziamento dei centri dati e avverte: il rallentamento della spesa per l'intelligenza artificiale può pesare sulla crescita mondiale, con la Federal Reserve ai tagli al più presto nella seconda metà del 2027 (12:01, Wallstreetcn)\n\n• CK Asset vince con 3,2 miliardi di dollari di Hong Kong, 408 milioni di dollari statunitensi, un'area residenziale a Sha Tin: offerta dentro le attese di mercato tra 2,41 e 4,28 miliardi locali (12:35, SCMP Business)\n\n📊 SINTESI MERCATO\nAvvio positivo per i contratti a termine statunitensi e chiusure asiatiche in rialzo, ma tra chip, centri dati e petrolio russo restano i rischi di fine anno.\n\n🔮 PROSPETTIVA\nMercoledì 23 dicembre indice dei prezzi PCE statunitense di novembre; a metà gennaio le raccomandazioni degli esperti sull'esposizione statunitense del fondo norvegese.\n\n— Fonti: Wallstreetcn, Bloomberg Tech, SCMP Business, Bloomberg Markets, Japan Times"
-    },
-    {
-      "slug": "2026-12-21-1000",
-      "data": "2026-12-21",
-      "ora": "10:00",
-      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
-      "voci": [
-        {
-          "testo": "Il Brent resta sopra i 90 dollari dopo il +6% della scorsa settimana: due petroliere colpite al largo dell'Iraq e attacchi houthi a siti sauditi tengono alto il rischio su Hormuz e Mar Rosso",
-          "ora": "07:12",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Il Senato statunitense approva all'unanimità i controlli sulle esportazioni di chip per l'intelligenza artificiale verso la Cina: licenze e tracciamento dei chip; oggi il voto alla Camera",
-          "ora": "06:46",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Pechino avverte Washington contro una «cortina di silicio» sull'intelligenza artificiale: le nuove restrizioni sui semiconduttori minacciano la fragile tregua commerciale e rischiano ritorsioni",
-          "ora": "08:05",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Kering svaluta di 1,2 miliardi di euro la quota del 30% in Valentino: pesano i risultati in calo della casa di moda italiana",
-          "ora": "07:02",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Altria e Japan Tobacco alzano per la quarta volta l'offerta su Imperial Brands: 38,50 sterline ad azione, quasi 29 miliardi di sterline in tutto, circa 37 miliardi di dollari",
-          "ora": "07:11",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "A Hong Kong le quotazioni chiudono l'anno in tono minore: sei debutti attesi entro fine dicembre, 13 nel mese contro i 25 di un anno fa; la piazza resta la seconda al mondo nel 2026",
-          "ora": "06:34",
-          "fonte": "SCMP Business"
-        },
-        {
-          "testo": "In India le fusioni e acquisizioni raggiungono 68 miliardi di dollari nel 2026: imprese e fondi accelerano l'impiego di capitali, con prospettive di operazioni solide anche nel 2027",
-          "ora": "02:00",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "I fondi GQG Partners vendono circa 1 miliardo di dollari di azioni della società ammiraglia di Gautam Adani sul mercato aperto, secondo una fonte",
-          "ora": "07:47",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "I contratti a termine sul riso statunitense salgono ai massimi dal 2008: scorte in calo nei principali Paesi produttori e timori che il cereale alimenti l'inflazione alimentare",
-          "ora": "07:32",
-          "fonte": "Bloomberg Markets"
-        }
-      ],
-      "sintesi": "Settimana corta per le festività: petrolio sopra i 90 dollari, stretta statunitense sui chip e grandi operazioni europee tra lusso e tabacco.",
-      "prospettiva": "Oggi voto alla Camera statunitense sul pacchetto chip e ingresso di Anthropic nel Nasdaq-100; mercoledì 23 dicembre indice dei prezzi PCE di novembre.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Bloomberg Tech",
-        "SCMP Business"
-      ],
-      "testo": "📌 FINANZA OGGI — lunedì 21 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Il Brent resta sopra i 90 dollari dopo il +6% della scorsa settimana: due petroliere colpite al largo dell'Iraq e attacchi houthi a siti sauditi tengono alto il rischio su Hormuz e Mar Rosso (07:12, Bloomberg Markets)\n\n• Il Senato statunitense approva all'unanimità i controlli sulle esportazioni di chip per l'intelligenza artificiale verso la Cina: licenze e tracciamento dei chip; oggi il voto alla Camera (06:46, Bloomberg Markets)\n\n• Pechino avverte Washington contro una «cortina di silicio» sull'intelligenza artificiale: le nuove restrizioni sui semiconduttori minacciano la fragile tregua commerciale e rischiano ritorsioni (08:05, Bloomberg Tech)\n\n• Kering svaluta di 1,2 miliardi di euro la quota del 30% in Valentino: pesano i risultati in calo della casa di moda italiana (07:02, Bloomberg Markets)\n\n• Altria e Japan Tobacco alzano per la quarta volta l'offerta su Imperial Brands: 38,50 sterline ad azione, quasi 29 miliardi di sterline in tutto, circa 37 miliardi di dollari (07:11, Bloomberg Markets)\n\n• A Hong Kong le quotazioni chiudono l'anno in tono minore: sei debutti attesi entro fine dicembre, 13 nel mese contro i 25 di un anno fa; la piazza resta la seconda al mondo nel 2026 (06:34, SCMP Business)\n\n• In India le fusioni e acquisizioni raggiungono 68 miliardi di dollari nel 2026: imprese e fondi accelerano l'impiego di capitali, con prospettive di operazioni solide anche nel 2027 (02:00, Bloomberg Tech)\n\n• I fondi GQG Partners vendono circa 1 miliardo di dollari di azioni della società ammiraglia di Gautam Adani sul mercato aperto, secondo una fonte (07:47, Bloomberg Markets)\n\n• I contratti a termine sul riso statunitense salgono ai massimi dal 2008: scorte in calo nei principali Paesi produttori e timori che il cereale alimenti l'inflazione alimentare (07:32, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nSettimana corta per le festività: petrolio sopra i 90 dollari, stretta statunitense sui chip e grandi operazioni europee tra lusso e tabacco.\n\n🔮 PROSPETTIVA\nOggi voto alla Camera statunitense sul pacchetto chip e ingresso di Anthropic nel Nasdaq-100; mercoledì 23 dicembre indice dei prezzi PCE di novembre.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, SCMP Business"
     }
   ]
 }
