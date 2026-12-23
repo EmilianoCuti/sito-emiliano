@@ -2779,6 +2779,16 @@
    "data": "2026-12-23",
    "fonte": "articoli/redditi-60-comuni-lodigiano-2024-report.md",
    "formato": "Report d'inchiesta"
+  },
+  {
+   "slug": "quant-forecast-ai-skill-prezzi-possibili-5-10-30-giorni",
+   "titolo": "Quant Forecast AI, la skill che stima i prezzi possibili a 5, 10 e 30 giorni: prova reale e dove acquistarla",
+   "sommario": "Il progetto che ho costruito in Python, ora skill per agenti AI in vendita su Agensi a 9 dollari (circa 9 euro): da un ticker, un ISIN o un nome, il range di prezzo atteso a 5, 10 e 30 giorni con 20.000 simulazioni Monte Carlo tra GARCH/EWMA-t, Jump-Diffusion e Block Bootstrap, più tecnica, storica, macro e sentiment. Prova reale su ENI.MI del 23 dicembre 2026: prezzo 24,45 euro, minimo e massimo attesi a ogni orizzonte. Tutte le creazioni su agensi.io, cercando Emiliano Cuti.",
+   "tema": "Strumenti e agenti",
+   "formato": "Prova pratica",
+   "sezione": "app-skill",
+   "data": "2026-12-23",
+   "fonte": "articoli/quant-forecast-ai-skill-prezzi-possibili-5-10-30-giorni.md"
   }
  ]
 }

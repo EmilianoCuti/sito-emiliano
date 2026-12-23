@@ -989,6 +989,16 @@ def main():
             if nome.endswith(".svg"):
                 shutil.copyfile(os.path.join(grafici_dir, nome),
                                 os.path.join(out, "assets", "grafici", nome))
+    # immagini delle schede App&skill (foto e schermate)
+    for cartella in ("app-skill",):
+        sorgente_dir = os.path.join(HERE, "assets", cartella)
+        if os.path.isdir(sorgente_dir):
+            destinazione_dir = os.path.join(out, "assets", cartella)
+            os.makedirs(destinazione_dir, exist_ok=True)
+            for nome in os.listdir(sorgente_dir):
+                percorso = os.path.join(sorgente_dir, nome)
+                if os.path.isfile(percorso):
+                    shutil.copyfile(percorso, os.path.join(destinazione_dir, nome))
     foto = site["autore"].get("foto")
     if foto and os.path.exists(os.path.join(HERE, foto)):
         site["autore"]["ritratto"] = foto

@@ -141,6 +141,13 @@
       "url": "informatica/",
       "occhiello": "Software e tecnologia",
       "descrizione": "Software, guide e sicurezza informatica. Codice verificato e passi riproducibili, con le fonti."
+    },
+    {
+      "id": "app-skill",
+      "titolo": "App&skill",
+      "url": "app-skill/",
+      "occhiello": "App e skill per agenti",
+      "descrizione": "Le applicazioni e le skill che ho costruito per agenti AI e persone: come funzionano, cosa fanno e dove si acquistano su agensi.io. Con grafici, esempi reali e i limiti dichiarati."
     }
   ]
 }
