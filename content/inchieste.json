@@ -2441,6 +2441,73 @@
     "aziende-rischio-incidente-rilevante-sud-milano",
     "aziende-rischio-incidente-rilevante-provincia-lodi"
    ]
+  },
+  {
+   "slug": "redditi-60-comuni-lodigiano-2024",
+   "titolo": "I redditi dei comuni del Lodigiano — anno d'imposta 2024",
+   "occhiello": "Redditi dichiarati",
+   "data": "2026-12-23",
+   "tema": "Denaro pubblico",
+   "territorio": "60 comuni del Lodigiano (provincia di Lodi)",
+   "sintesi": "Nei sessanta comuni della provincia di Lodi 172.929 contribuenti dichiarano un reddito medio provinciale di 27.848 €: il 7,9% sopra la media nazionale (25.816 €), ma il 7,8% sotto quella lombarda (30.202 €) e circa 3.650 € sotto il Sudmilano (31.497 €). In classifica su 59 comuni Montanaso Lombardo è primo con 31.895 €, Lodi seconda con 31.815 €, Cornovecchio ultimo con 23.389 €: 8.506 € di divario. Maccastorna (76 contribuenti, 72.157 €) è esclusa dalla classifica perché il suo dato è un artefatto statistico. Anno d'imposta 2024, report del 10 dicembre 2026.",
+   "punto": [
+    "Solo 10 comuni su 59 stanno sopra la media provinciale di 27.848 €. La mediana dei comuni vale 102,0 contro la media italiana (Italia = 100) nel 2024, quasi come nel 2000 (102,3): la metà dei comuni lodigiani è sostanzialmente in linea con il Paese, mentre il dato aggregato provinciale è più alto (107,9%) perché pesano il capoluogo e i comuni maggiori. Lodi sta a 123,2, ma il suo indice è sceso di 3,5 punti in ventiquattro anni.",
+    "La crescita reale 2000-2024, deflazionata con l'indice HICP italiano (+64,8% cumulato), va da +26,6% di Meleti a −5,3% di Caselle Lurani: 9 comuni su 58 hanno perso potere d'acquisto. Nella composizione del reddito pesano pensioni e impresa più che nel Sudmilano e meno il lavoro dipendente qualificato: a Cornovecchio le pensioni sono il 41,8% del totale dichiarato, a Lodi il 30,6%."
+   ],
+   "numeri": [
+    {
+     "v": "27.848 €",
+     "l": "reddito medio provinciale",
+     "n": "172.929 contribuenti nei 60 comuni"
+    },
+    {
+     "v": "31.895 €",
+     "l": "Montanaso Lombardo",
+     "n": "primo in classifica su 59 comuni; Lodi seconda a 31.815 €"
+    },
+    {
+     "v": "23.389 €",
+     "l": "Cornovecchio",
+     "n": "ultimo in classifica su 59 comuni"
+    },
+    {
+     "v": "8.506 €",
+     "l": "divario primo-ultimo",
+     "n": "il 36,4%; 10 comuni su 59 sopra la media provinciale"
+    }
+   ],
+   "metodo": [
+    "MEF — Dipartimento delle Finanze, Redditi e principali variabili IRPEF su base comunale, anno d'imposta 2024 (dichiarazioni presentate nel 2025, dataset pubblicato il 23 aprile 2026); serie storica 2000-2024, 25 annualità scaricate e normalizzate, con il reddito complessivo ricostruito sommando le classi di reddito per gli anni in cui non è una colonna esplicita.",
+    "Perimetro: 60 comuni con sigla provinciale LO nel 2024. La classifica è su 59 comuni: Maccastorna (76 contribuenti, 72.157 €) è esclusa e trattata a parte come artefatto statistico. La tabella di crescita reale è su 58 comuni (assenti Maccastorna e Castelgerundo). «Pressione fiscale» è l'imposta netta sul reddito complessivo.",
+    "Crescita reale deflazionata con l'indice armonizzato dei prezzi al consumo (HICP) italiano Eurostat, base 2015=100, inflazione cumulata 2000-2024 +64,8%. Metodo identico a quello usato per l'inchiesta sui 14 comuni del Sudmilano, come dichiara il report del 10 dicembre 2026."
+   ],
+   "fonti": [
+    "MEF — Dipartimento delle Finanze, Redditi e principali variabili IRPEF su base comunale, anno d'imposta 2024, pubblicato il 23 aprile 2026",
+    "Eurostat — indice armonizzato dei prezzi al consumo (HICP), serie prc_hicp_aind"
+   ],
+   "limiti": [
+    "Reddito dichiarato non è reddito reale: la fonte misura il reddito imponibile ai fini IRPEF, lavoro irregolare, evasione e redditi esenti non compaiono; in una provincia con forte presenza agricola e di piccole imprese questa cautela pesa più che altrove.",
+    "Contribuenti non sono famiglie: il MEF conta chi presenta la dichiarazione, e un comune con molti giovani a carico ha meno contribuenti e un reddito medio più alto a parità di benessere.",
+    "Sotto i 500 contribuenti la media non è un indicatore: Maccastorna (76), Cornovecchio (150) e Abbadia Cerreto (210) vanno letti con questa avvertenza. Le variazioni sono nominali salvo dove è indicato «reale».",
+    "Le posizioni nella tabella di crescita includono Maccastorna (Lodi vi risulta 3°, contro la seconda posizione nella classifica su 59 comuni): le due graduatorie non vanno confuse.",
+    "Le cinque figure PNG richiamate dal report non erano allegate: sono state ricreate in SVG dai dati delle tabelle e del testo. Per la serie Italia = 100 sono disponibili solo i valori 2000 e 2024 citati nel testo e per i sotto-periodi solo il comune di Lodi e, nel 2008-13, provincia e Italia: l'andamento completo non è ricostruibile dai materiali forniti."
+   ],
+   "dati": {
+    "file": "redditi-60-comuni-lodigiano-2024.csv",
+    "label": "Redditi 60 comuni Lodigiano 2024 (CSV)",
+    "nota": "estratto dalla tabella di classifica del report: 59 comuni più Maccastorna"
+   },
+   "materiali": [
+    "Report completo «Quanto guadagna il Lodigiano» del 10 dicembre 2026, con classifica dei 60 comuni, caso Maccastorna, confronto con l'Italia, crescita reale 2000-2024, cinque fasi e composizione del reddito",
+    "CSV scaricabile estratto dalla tabella di classifica del report (nessun CSV era allegato all'originale): 59 comuni in classifica più Maccastorna con i soli dati dichiarati nel testo",
+    "Cinque figure ricreate in SVG dalle tabelle e dal testo del report, con i limiti dichiarati per serie annuale e sotto-periodi"
+   ],
+   "correlati": [
+    "redditi-14-comuni-sudmilano-2024",
+    "case-vuote-lodigiano",
+    "aziende-rischio-incidente-rilevante-provincia-lodi",
+    "fiscalita-sudmilano"
+   ]
   }
  ],
  "articoli": [
@@ -2701,6 +2768,17 @@
    "sezione": "finanza",
    "data": "2026-12-18",
    "fonte": "articoli/2027-morgan-stanley-invita-ad-abbracciare-il-rischio-s-p-500-a-8-700.md"
+  },
+  {
+   "slug": "redditi-60-comuni-lodigiano-2024-report",
+   "titolo": "Quanto guadagna il Lodigiano",
+   "sommario": "I redditi dichiarati nei sessanta comuni della provincia di Lodi, comune per comune: 172.929 contribuenti, reddito medio provinciale 27.848 €, Montanaso Lombardo a 31.895 €, Lodi a 31.815 € e Cornovecchio a 23.389 € in classifica su 59 comuni, con Maccastorna esclusa come artefatto statistico. Crescita reale 2000-2024, cinque fasi e composizione del reddito. Anno d'imposta 2024, report del 10 dicembre 2026.",
+   "inchiesta": "redditi-60-comuni-lodigiano-2024",
+   "tema": "Denaro pubblico",
+   "sezione": "inchieste",
+   "data": "2026-12-23",
+   "fonte": "articoli/redditi-60-comuni-lodigiano-2024-report.md",
+   "formato": "Report d'inchiesta"
   }
  ]
 }

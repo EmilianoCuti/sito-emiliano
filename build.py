@@ -50,6 +50,7 @@ DATI = {
     "redditi-14-comuni-2024.csv": "Redditi 14 comuni Sudmilano/redditi_14_comuni_2024.csv",
     "redditi-serie-storica-2000-2024.csv": "Redditi 14 comuni Sudmilano/serie_storica_2000_2024.csv",
     "redditi-crescita-per-periodi.csv": "Redditi 14 comuni Sudmilano/crescita_per_periodi.csv",
+    "redditi-60-comuni-lodigiano-2024.csv": "Redditi Lodigiano/redditi_60_comuni_lodigiano_2024.csv",
 }
 
 
