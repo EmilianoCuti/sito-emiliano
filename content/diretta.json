@@ -1,6 +1,78 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-23-1800",
+      "data": "2026-12-23",
+      "ora": "18:00",
+      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
+      "voci": [
+        {
+          "testo": "Stati Uniti: l'inflazione di fondo PCE sale a novembre al 3,4% annuo, massimo da tre anni e sopra il 3,3% atteso; l'indice generale è al 3,8%, contro il 3,7% previsto",
+          "ora": "15:16",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Il Pil statunitense del terzo trimestre è confermato al +4,3% annualizzato nella terza stima, dal +2,2% del secondo trimestre; la componente di fondo PCE trimestrale sale al 2,6%",
+          "ora": "13:31",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Le vendite di case nuove negli Stati Uniti crollano a novembre dell'11,1%, a 562.000 unità annualizzate, minimo dal settembre 2022 e sotto le 650.000 attese, con i mutui cari che frenano gli acquirenti",
+          "ora": "15:38",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Il rendimento del titolo di Stato statunitense a dieci anni sale sopra il 5,02%: gli investitori pesano un'inflazione più alta delle attese e le mosse della Federal Reserve",
+          "ora": "16:05",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Wall Street apre in ordine sparso dopo i dati, mentre il petrolio statunitense perde quasi il 4%: la spesa dei consumatori resta solida e rafforza la linea dura sui tassi",
+          "ora": "14:50",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Altria e Japan Tobacco alzano l'offerta per Imperial Brands a circa 30 miliardi di sterline, definendola migliore e definitiva, alla vigilia della scadenza della vigilia di Natale",
+          "ora": "13:31",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Emirates NBD prenderà il controllo di maggioranza di Dubai Islamic Bank con uno scambio azionario da 4,8 miliardi di dollari: si consolida ancora il settore finanziario dell'emirato",
+          "ora": "14:14",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "ASML prepara una campagna di pressione contro la legge statunitense sui chip per l'intelligenza artificiale, che potrebbe limitarne vendite e assistenza in Cina",
+          "ora": "16:24",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Uno sceicco degli Emirati Arabi Uniti esce dalla quota del 49% nella società di criptovalute della famiglia Trump, prima che i democratici prendano il controllo del Congresso",
+          "ora": "16:40",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "I consulenti della fusione da 115 miliardi di dollari tra Marvell e Lumentum possono guadagnare oltre 200 milioni di dollari di commissioni dall'operazione concordata",
+          "ora": "15:09",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "L'Etiopia chiede all'Egitto 22,5 miliardi di dollari di risarcimento, accusando Il Cairo di ostacolare quasi due dozzine di progetti idrici e idroelettrici",
+          "ora": "13:54",
+          "fonte": "Bloomberg Tech"
+        }
+      ],
+      "sintesi": "Dati statunitensi a due velocità: crescita forte e inflazione di fondo al massimo da tre anni, ma case nuove ai minimi dal 2022 e rendimenti sopra il 5%. Piazza Affari chiude l'ultima seduta prima di Natale, con Milano chiusa il 24 e il 25 dicembre.",
+      "prospettiva": "Domani 24 dicembre Milano è chiusa e Wall Street chiude in anticipo alle 19:00 italiane; il 25 dicembre entrambe sono chiuse. La Federal Reserve si riunisce il 26 e 27 gennaio 2027, con i verbali di dicembre attesi il 30 dicembre.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Bloomberg Tech",
+        "CNBC World",
+        "Wallstreetcn"
+      ],
+      "testo": "📌 FINANZA OGGI — mercoledì 23 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Stati Uniti: l'inflazione di fondo PCE sale a novembre al 3,4% annuo, massimo da tre anni e sopra il 3,3% atteso; l'indice generale è al 3,8%, contro il 3,7% previsto (15:16, CNBC World)\n\n• Il Pil statunitense del terzo trimestre è confermato al +4,3% annualizzato nella terza stima, dal +2,2% del secondo trimestre; la componente di fondo PCE trimestrale sale al 2,6% (13:31, Wallstreetcn)\n\n• Le vendite di case nuove negli Stati Uniti crollano a novembre dell'11,1%, a 562.000 unità annualizzate, minimo dal settembre 2022 e sotto le 650.000 attese, con i mutui cari che frenano gli acquirenti (15:38, Wallstreetcn)\n\n• Il rendimento del titolo di Stato statunitense a dieci anni sale sopra il 5,02%: gli investitori pesano un'inflazione più alta delle attese e le mosse della Federal Reserve (16:05, CNBC World)\n\n• Wall Street apre in ordine sparso dopo i dati, mentre il petrolio statunitense perde quasi il 4%: la spesa dei consumatori resta solida e rafforza la linea dura sui tassi (14:50, Wallstreetcn)\n\n• Altria e Japan Tobacco alzano l'offerta per Imperial Brands a circa 30 miliardi di sterline, definendola migliore e definitiva, alla vigilia della scadenza della vigilia di Natale (13:31, Bloomberg Markets)\n\n• Emirates NBD prenderà il controllo di maggioranza di Dubai Islamic Bank con uno scambio azionario da 4,8 miliardi di dollari: si consolida ancora il settore finanziario dell'emirato (14:14, Bloomberg Markets)\n\n• ASML prepara una campagna di pressione contro la legge statunitense sui chip per l'intelligenza artificiale, che potrebbe limitarne vendite e assistenza in Cina (16:24, CNBC World)\n\n• Uno sceicco degli Emirati Arabi Uniti esce dalla quota del 49% nella società di criptovalute della famiglia Trump, prima che i democratici prendano il controllo del Congresso (16:40, CNBC World)\n\n• I consulenti della fusione da 115 miliardi di dollari tra Marvell e Lumentum possono guadagnare oltre 200 milioni di dollari di commissioni dall'operazione concordata (15:09, Bloomberg Markets)\n\n• L'Etiopia chiede all'Egitto 22,5 miliardi di dollari di risarcimento, accusando Il Cairo di ostacolare quasi due dozzine di progetti idrici e idroelettrici (13:54, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nDati statunitensi a due velocità: crescita forte e inflazione di fondo al massimo da tre anni, ma case nuove ai minimi dal 2022 e rendimenti sopra il 5%. Piazza Affari chiude l'ultima seduta prima di Natale, con Milano chiusa il 24 e il 25 dicembre.\n\n🔮 PROSPETTIVA\nDomani 24 dicembre Milano è chiusa e Wall Street chiude in anticipo alle 19:00 italiane; il 25 dicembre entrambe sono chiuse. La Federal Reserve si riunisce il 26 e 27 gennaio 2027, con i verbali di dicembre attesi il 30 dicembre.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
+    },
+    {
       "slug": "2026-12-23-1400",
       "data": "2026-12-23",
       "ora": "14:00",
@@ -149,82 +221,6 @@
         "SCMP Business"
       ],
       "testo": "📌 FINANZA OGGI — mercoledì 23 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Le borse europee salgono per la quinta seduta consecutiva, con viaggi e tempo libero tra i migliori comparti dopo il calo del petrolio (08:22, Bloomberg Markets)\n\n• Il gas naturale europeo oscilla: Donald Trump esclude un attacco immediato all'Iran, mentre aumentano gli attacchi alle petroliere (07:51, Bloomberg Markets)\n\n• Giappone: la premier Sanae Takaichi presenta un bilancio record oltre 150 trilioni di yen, contenendo le nuove emissioni di titoli (07:48, Japan Times)\n\n• Bitcoin rimbalza dopo la ricerca di Anthropic: i risultati attenuano i timori che l'intelligenza artificiale esponga la rete ad attacchi quantistici (00:08, CNBC World)\n\n• Nvidia ha investito circa 70 miliardi di dollari nel 2026 in altre società di intelligenza artificiale, rafforzando la dipendenza del settore (08:46, CNBC World)\n\n• I metalli industriali scendono: le nuove preoccupazioni sulle restrizioni statunitensi ai chip riducono la propensione al rischio sui mercati (03:49, Bloomberg Markets)\n\n• Toyota fissa a 10 milioni di auto l'obiettivo di produzione globale 2027, dopo nove mesi consecutivi di calo delle vendite, soprattutto in Cina (06:55, Japan Times)\n\n• Honda chiude i progetti comuni con General Motors: finisce una collaborazione avviata nel 1999 e poi estesa a veicoli elettrici e celle a combustibile (04:23, Japan Times)\n\n• La Cina impone multe record a imprese giapponesi sulle esportazioni di minerali: Pechino stringe i controlli su materiali chiave per armi e semiconduttori (08:20, Japan Times)\n\n• Geely sbarca in Canada con una prima spedizione di 1.000 veicoli elettrici E5, dopo l'intesa commerciale tra Pechino e Ottawa (07:00, SCMP Business)\n\n• La Banca mondiale approva 400 milioni di dollari di sostegno al bilancio del Senegal, dopo la scoperta di debito non dichiarato (07:45, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nEuropa in rialzo per la quinta seduta, energia e chip sotto osservazione: da oggi i depositi BCE sono al 2,75%, ultima seduta di Piazza Affari prima di Natale.\n\n🔮 PROSPETTIVA\nOggi alle 14:30 italiane l'indice PCE di novembre negli Stati Uniti: atteso +3,7% annuo, componente di fondo +3,3%, con la terza stima del Pil trimestrale.\n\n— Fonti: Bloomberg Markets, CNBC World, Japan Times, SCMP Business"
-    },
-    {
-      "slug": "2026-12-22-1800",
-      "data": "2026-12-22",
-      "ora": "18:00",
-      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
-      "voci": [
-        {
-          "testo": "Aggiornamento: a Wall Street la stretta sui chip colpisce i semiconduttori, -5% all'apertura, Nvidia -4,4%, Nasdaq -1,12% e S&P 500 -0,48%; Pechino minaccia contromisure",
-          "ora": "14:38",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Il petrolio rimbalza sul Medio Oriente: Brent +3,2% dopo un picco del 4%, WTI +3%, ai massimi di quasi tre settimane, tra attacchi Houthi e quattro petroliere in fiamme a Hormuz",
-          "ora": "16:25",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "DoorDash: l'acquisto di Instacart per 17 miliardi di dollari entra nella revisione antitrust approfondita del Dipartimento di Giustizia statunitense, con tempi più lunghi di mesi",
-          "ora": "15:21",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Le giovani società di intelligenza artificiale bruciano margini: Rogo Technologies a -167% di margine lordo nel terzo trimestre, poi -47% in ottobre; Perplexity da -219% a +17%",
-          "ora": "14:57",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Riso a Chicago ai massimi da 18 anni, raddoppiato nel 2026: Hsbc avverte che il super El Niño, atteso fino a marzo 2027, può tenere alta l'inflazione alimentare",
-          "ora": "14:57",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Rete statunitense PJM: l'asta di capacità 2029-2030, per 67 milioni di persone, dovrebbe toccare per la quarta volta il tetto di 337,83 dollari per megawatt-giorno, vuoto di circa 8 gigawatt",
-          "ora": "16:25",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Lloyds Metals and Energy diventa partner esclusivo e irrevocabile per riavviare una grande miniera di rame e oro in Papua Nuova Guinea, chiusa da quasi 40 anni",
-          "ora": "15:09",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Mozambico: l'accordo per un nuovo programma del Fondo monetario internazionale slitta per il contrasto tra riforme proposte e leggi locali; obiettivo chiusura entro marzo",
-          "ora": "14:44",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Azioni canadesi verso il quarto anno consecutivo di guadagni, serie migliore dal 2007, con investitori spostati su settori tradizionali e infrastrutture",
-          "ora": "15:15",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Brasile: nuove installazioni solari in calo anche nel 2027, terzo anno consecutivo, per l'eccesso di pannelli che immettono energia nella rete",
-          "ora": "16:03",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Shell affida a SLB un contratto triennale di manutenzione dei pozzi nel nord-est del Venezuela, mentre il gruppo punta ad aumentare la produzione di gas naturale nel Paese",
-          "ora": "16:43",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Nvidia: l'amministratore delegato Jensen Huang ha definito con il consiglio un piano di successione d'emergenza",
-          "ora": "15:35",
-          "fonte": "Bloomberg Tech"
-        }
-      ],
-      "sintesi": "Stretta sui chip e balzo del petrolio pesano su Wall Street in una settimana corta per le festività; costi di finanziamento e margini dell'intelligenza artificiale sotto esame.",
-      "prospettiva": "Mercoledì 23 dicembre alle 14:30 italiane l'indice dei prezzi PCE di novembre negli Stati Uniti, misura chiave dell'inflazione per la Federal Reserve; in serata i risultati dell'asta PJM.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Bloomberg Tech",
-        "Wallstreetcn"
-      ],
-      "testo": "📌 FINANZA OGGI — martedì 22 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Aggiornamento: a Wall Street la stretta sui chip colpisce i semiconduttori, -5% all'apertura, Nvidia -4,4%, Nasdaq -1,12% e S&P 500 -0,48%; Pechino minaccia contromisure (14:38, Wallstreetcn)\n\n• Il petrolio rimbalza sul Medio Oriente: Brent +3,2% dopo un picco del 4%, WTI +3%, ai massimi di quasi tre settimane, tra attacchi Houthi e quattro petroliere in fiamme a Hormuz (16:25, Wallstreetcn)\n\n• DoorDash: l'acquisto di Instacart per 17 miliardi di dollari entra nella revisione antitrust approfondita del Dipartimento di Giustizia statunitense, con tempi più lunghi di mesi (15:21, Bloomberg Tech)\n\n• Le giovani società di intelligenza artificiale bruciano margini: Rogo Technologies a -167% di margine lordo nel terzo trimestre, poi -47% in ottobre; Perplexity da -219% a +17% (14:57, Wallstreetcn)\n\n• Riso a Chicago ai massimi da 18 anni, raddoppiato nel 2026: Hsbc avverte che il super El Niño, atteso fino a marzo 2027, può tenere alta l'inflazione alimentare (14:57, Wallstreetcn)\n\n• Rete statunitense PJM: l'asta di capacità 2029-2030, per 67 milioni di persone, dovrebbe toccare per la quarta volta il tetto di 337,83 dollari per megawatt-giorno, vuoto di circa 8 gigawatt (16:25, Wallstreetcn)\n\n• Lloyds Metals and Energy diventa partner esclusivo e irrevocabile per riavviare una grande miniera di rame e oro in Papua Nuova Guinea, chiusa da quasi 40 anni (15:09, Bloomberg Markets)\n\n• Mozambico: l'accordo per un nuovo programma del Fondo monetario internazionale slitta per il contrasto tra riforme proposte e leggi locali; obiettivo chiusura entro marzo (14:44, Bloomberg Markets)\n\n• Azioni canadesi verso il quarto anno consecutivo di guadagni, serie migliore dal 2007, con investitori spostati su settori tradizionali e infrastrutture (15:15, Bloomberg Markets)\n\n• Brasile: nuove installazioni solari in calo anche nel 2027, terzo anno consecutivo, per l'eccesso di pannelli che immettono energia nella rete (16:03, Bloomberg Markets)\n\n• Shell affida a SLB un contratto triennale di manutenzione dei pozzi nel nord-est del Venezuela, mentre il gruppo punta ad aumentare la produzione di gas naturale nel Paese (16:43, Bloomberg Markets)\n\n• Nvidia: l'amministratore delegato Jensen Huang ha definito con il consiglio un piano di successione d'emergenza (15:35, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nStretta sui chip e balzo del petrolio pesano su Wall Street in una settimana corta per le festività; costi di finanziamento e margini dell'intelligenza artificiale sotto esame.\n\n🔮 PROSPETTIVA\nMercoledì 23 dicembre alle 14:30 italiane l'indice dei prezzi PCE di novembre negli Stati Uniti, misura chiave dell'inflazione per la Federal Reserve; in serata i risultati dell'asta PJM.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, Wallstreetcn"
     }
   ]
 }
