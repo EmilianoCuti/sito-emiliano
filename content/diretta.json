@@ -1,6 +1,78 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-24-1800",
+      "data": "2026-12-24",
+      "ora": "18:00",
+      "finestra": "00:00-18:00 Italia (23:00-17:00 UTC)",
+      "voci": [
+        {
+          "testo": "Stati Uniti e Cina prorogano di sei mesi la tregua commerciale, dal 10 gennaio al 10 luglio 2027: le Borse cinesi chiudono in rialzo, STAR 50 sopra l'1%, Shanghai +0,14% e Shenzhen +0,39% con scambi ai minimi dell'anno",
+          "ora": "08:25",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Wall Street apre in rialzo alla vigilia di Natale: S&P 500 +0,24%, Dow Jones +0,26% e Nasdaq +0,33%, con Anthropic +4,1%; oro in salita, Brent sotto i 90 dollari e titoli di Stato stabili",
+          "ora": "14:48",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Aggiornamento: Imperial Brands si dice propensa ad accettare l'offerta da 30 miliardi di sterline di Altria e Japan Tobacco, maggiore operazione del settore in un decennio",
+          "ora": "13:03",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Nuovi limiti statunitensi ai chip per la Cina frenano il rally di fine anno: ASML avverte che restrizioni sulle attrezzature aggraverebbero la carenza mondiale di semiconduttori",
+          "ora": "13:23",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "SK hynix investirà 13.400 miliardi di won, circa 10 miliardi di dollari, in un fondo per intelligenza artificiale e semiconduttori, con versamenti trimestrali nel 2027",
+          "ora": "23:59",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Il governatore della Banca del Giappone Kazuo Ueda indica l'intelligenza artificiale come fattore chiave per tempi e ritmo dei prossimi rialzi: la scorsa settimana tasso all'1,5%, massimo da 37 anni",
+          "ora": "08:26",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Goldman Sachs alza Hong Kong a sovrappeso per il 2027: indice MSCI Cina a 85 punti, circa +30%, CSI 300 a 4.500, circa +10%; utili per azione +15% e +12%",
+          "ora": "08:54",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Riacquisti di azioni proprie a Hong Kong a 149,2 miliardi di dollari locali quest'anno, 19 miliardi statunitensi: Tencent guida con 32,4 miliardi, AIA seconda con 13,6",
+          "ora": "04:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Xiaomi sottoscriverà nuove azioni CALB per 778,2 milioni di dollari di Hong Kong, 99,3 milioni di dollari statunitensi, mentre i produttori cinesi cercano alternative a CATL",
+          "ora": "08:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Le vendite Toyota di novembre, inclusa Daihatsu, calano del 7,8% annuo a 890.849 veicoli: decimo mese consecutivo di flessione, con la Cina in aggravamento",
+          "ora": "11:49",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Un fondo Ares Infrastructure Equity comprerà XPLR Infrastructure, con impianti rinnovabili negli Stati Uniti, per circa 1 miliardo di dollari",
+          "ora": "13:04",
+          "fonte": "Bloomberg Markets"
+        }
+      ],
+      "sintesi": "La proroga della tregua tra Stati Uniti e Cina sostiene le Borse, ma i limiti ai chip restano il freno principale. Borsa Italiana chiusa oggi 24 dicembre; Wall Street è aperta con chiusura anticipata alle 19:00 italiane.",
+      "prospettiva": "Domani 25 dicembre Milano e Wall Street sono entrambe chiuse. Da seguire il 30 dicembre i verbali della riunione di dicembre della Federal Reserve; la tregua commerciale prorogata scade il 10 luglio 2027.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Japan Times",
+        "SCMP Business",
+        "Wallstreetcn"
+      ],
+      "testo": "📌 FINANZA OGGI — giovedì 24 dicembre 2026, 18:00 (CET) — finestra 00:00-18:00 in Italia (23:00-17:00 UTC); orari delle voci in UTC\n\n• Stati Uniti e Cina prorogano di sei mesi la tregua commerciale, dal 10 gennaio al 10 luglio 2027: le Borse cinesi chiudono in rialzo, STAR 50 sopra l'1%, Shanghai +0,14% e Shenzhen +0,39% con scambi ai minimi dell'anno (08:25, Wallstreetcn)\n\n• Wall Street apre in rialzo alla vigilia di Natale: S&P 500 +0,24%, Dow Jones +0,26% e Nasdaq +0,33%, con Anthropic +4,1%; oro in salita, Brent sotto i 90 dollari e titoli di Stato stabili (14:48, Wallstreetcn)\n\n• Aggiornamento: Imperial Brands si dice propensa ad accettare l'offerta da 30 miliardi di sterline di Altria e Japan Tobacco, maggiore operazione del settore in un decennio (13:03, Bloomberg Markets)\n\n• Nuovi limiti statunitensi ai chip per la Cina frenano il rally di fine anno: ASML avverte che restrizioni sulle attrezzature aggraverebbero la carenza mondiale di semiconduttori (13:23, Bloomberg Markets)\n\n• SK hynix investirà 13.400 miliardi di won, circa 10 miliardi di dollari, in un fondo per intelligenza artificiale e semiconduttori, con versamenti trimestrali nel 2027 (23:59, Wallstreetcn)\n\n• Il governatore della Banca del Giappone Kazuo Ueda indica l'intelligenza artificiale come fattore chiave per tempi e ritmo dei prossimi rialzi: la scorsa settimana tasso all'1,5%, massimo da 37 anni (08:26, Wallstreetcn)\n\n• Goldman Sachs alza Hong Kong a sovrappeso per il 2027: indice MSCI Cina a 85 punti, circa +30%, CSI 300 a 4.500, circa +10%; utili per azione +15% e +12% (08:54, Wallstreetcn)\n\n• Riacquisti di azioni proprie a Hong Kong a 149,2 miliardi di dollari locali quest'anno, 19 miliardi statunitensi: Tencent guida con 32,4 miliardi, AIA seconda con 13,6 (04:00, SCMP Business)\n\n• Xiaomi sottoscriverà nuove azioni CALB per 778,2 milioni di dollari di Hong Kong, 99,3 milioni di dollari statunitensi, mentre i produttori cinesi cercano alternative a CATL (08:00, SCMP Business)\n\n• Le vendite Toyota di novembre, inclusa Daihatsu, calano del 7,8% annuo a 890.849 veicoli: decimo mese consecutivo di flessione, con la Cina in aggravamento (11:49, Japan Times)\n\n• Un fondo Ares Infrastructure Equity comprerà XPLR Infrastructure, con impianti rinnovabili negli Stati Uniti, per circa 1 miliardo di dollari (13:04, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nLa proroga della tregua tra Stati Uniti e Cina sostiene le Borse, ma i limiti ai chip restano il freno principale. Borsa Italiana chiusa oggi 24 dicembre; Wall Street è aperta con chiusura anticipata alle 19:00 italiane.\n\n🔮 PROSPETTIVA\nDomani 25 dicembre Milano e Wall Street sono entrambe chiuse. Da seguire il 30 dicembre i verbali della riunione di dicembre della Federal Reserve; la tregua commerciale prorogata scade il 10 luglio 2027.\n\n— Fonti: Bloomberg Markets, Japan Times, SCMP Business, Wallstreetcn"
+    },
+    {
       "slug": "2026-12-23-1800",
       "data": "2026-12-23",
       "ora": "18:00",
@@ -149,78 +221,6 @@
         "SCMP Business"
       ],
       "testo": "📌 FINANZA OGGI — mercoledì 23 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• Aggiornamento: Donald Trump non si impegna a firmare la legge statunitense sui controlli ai chip per la Cina, mentre Pechino valuta nuove restrizioni alle terre rare (11:12, CNBC World)\n\n• I titoli di Stato statunitensi restano stabili in attesa dell'indice PCE di novembre, misura d'inflazione preferita dalla Federal Reserve (11:33, Bloomberg Markets)\n\n• Le banche chiedono alla BCE quasi 53 miliardi di euro, il massimo dal giugno 2016: la liquidità in eccesso scende sotto 2.000 miliardi, prima volta dal 2020 (11:53, Bloomberg Markets)\n\n• Messico: l'inflazione di inizio dicembre sale al 4,68% annuo, sopra il 4,00% atteso e fuori dalla fascia obiettivo; la componente di fondo è al 3,77% (12:17, Bloomberg Markets)\n\n• SpaceX comprerebbe circa 250 miliardi di dollari di chip Nvidia il prossimo anno, secondo quanto riportato: circa un terzo dei ricavi attesi di Nvidia, e Wall Street resta prudente sul titolo (12:20, MarketWatch)\n\n• La rete elettrica statunitense PJM manca ancora l'obiettivo: l'asta per il 2029-2030 resta 16,3 gigawatt sotto il traguardo, con domanda da intelligenza artificiale in crescita (11:52, MarketWatch)\n\n• Il Fondo monetario internazionale approva 1,6 miliardi di dollari per l'Ucraina, ma avverte che il debito resta insostenibile senza una nuova ristrutturazione (09:44, CNBC World)\n\n• Gli Stati Uniti approvano la vendita di Sparkle, unità di cavi sottomarini di Telecom Italia, a un gruppo guidato dal governo italiano (09:02, Bloomberg Tech)\n\n• Humana sale del 65% da inizio anno grazie a Medicare Advantage: il 2027 dirà se il titolo sanitario può ripetere la corsa (12:36, MarketWatch)\n\n• Hong Kong: il regolatore convoca i broker dopo attacchi informatici che quest'anno hanno sottratto circa 100 milioni di dollari di Hong Kong a un centinaio di investitori (09:30, SCMP Business)\n\n• Moderna è il titolo migliore dell'S&P 500 nel 2026, in rialzo di oltre il 730% da inizio anno con 13 sedute chiuse sopra il +10% (11:40, CNBC World)\n\n• I debitori più deboli affrontano scadenze per 2.100 miliardi di dollari: una parete di rifinanziamenti difficile da aggirare per imprese e Stati più fragili (10:40, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nMercati in attesa dei dati statunitensi: rendimenti stabili, chip e terre rare al centro dello scontro tra Washington e Pechino, liquidità BCE in normalizzazione e Piazza Affari all'ultima seduta prima di Natale, con Milano chiusa il 24 e il 25 dicembre.\n\n🔮 PROSPETTIVA\nOggi alle 14:30 italiane l'indice PCE di novembre: atteso +3,7% annuo, componente di fondo +3,3%, con la terza stima del Pil trimestrale, attesa in conferma al +4,3% annualizzato, e gli ordini di beni durevoli di novembre.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, MarketWatch, SCMP Business"
-    },
-    {
-      "slug": "2026-12-23-1000",
-      "data": "2026-12-23",
-      "ora": "10:00",
-      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
-      "voci": [
-        {
-          "testo": "Le borse europee salgono per la quinta seduta consecutiva, con viaggi e tempo libero tra i migliori comparti dopo il calo del petrolio",
-          "ora": "08:22",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Il gas naturale europeo oscilla: Donald Trump esclude un attacco immediato all'Iran, mentre aumentano gli attacchi alle petroliere",
-          "ora": "07:51",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Giappone: la premier Sanae Takaichi presenta un bilancio record oltre 150 trilioni di yen, contenendo le nuove emissioni di titoli",
-          "ora": "07:48",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Bitcoin rimbalza dopo la ricerca di Anthropic: i risultati attenuano i timori che l'intelligenza artificiale esponga la rete ad attacchi quantistici",
-          "ora": "00:08",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Nvidia ha investito circa 70 miliardi di dollari nel 2026 in altre società di intelligenza artificiale, rafforzando la dipendenza del settore",
-          "ora": "08:46",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "I metalli industriali scendono: le nuove preoccupazioni sulle restrizioni statunitensi ai chip riducono la propensione al rischio sui mercati",
-          "ora": "03:49",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Toyota fissa a 10 milioni di auto l'obiettivo di produzione globale 2027, dopo nove mesi consecutivi di calo delle vendite, soprattutto in Cina",
-          "ora": "06:55",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Honda chiude i progetti comuni con General Motors: finisce una collaborazione avviata nel 1999 e poi estesa a veicoli elettrici e celle a combustibile",
-          "ora": "04:23",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "La Cina impone multe record a imprese giapponesi sulle esportazioni di minerali: Pechino stringe i controlli su materiali chiave per armi e semiconduttori",
-          "ora": "08:20",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Geely sbarca in Canada con una prima spedizione di 1.000 veicoli elettrici E5, dopo l'intesa commerciale tra Pechino e Ottawa",
-          "ora": "07:00",
-          "fonte": "SCMP Business"
-        },
-        {
-          "testo": "La Banca mondiale approva 400 milioni di dollari di sostegno al bilancio del Senegal, dopo la scoperta di debito non dichiarato",
-          "ora": "07:45",
-          "fonte": "Bloomberg Markets"
-        }
-      ],
-      "sintesi": "Europa in rialzo per la quinta seduta, energia e chip sotto osservazione: da oggi i depositi BCE sono al 2,75%, ultima seduta di Piazza Affari prima di Natale.",
-      "prospettiva": "Oggi alle 14:30 italiane l'indice PCE di novembre negli Stati Uniti: atteso +3,7% annuo, componente di fondo +3,3%, con la terza stima del Pil trimestrale.",
-      "fonti": [
-        "Bloomberg Markets",
-        "CNBC World",
-        "Japan Times",
-        "SCMP Business"
-      ],
-      "testo": "📌 FINANZA OGGI — mercoledì 23 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Le borse europee salgono per la quinta seduta consecutiva, con viaggi e tempo libero tra i migliori comparti dopo il calo del petrolio (08:22, Bloomberg Markets)\n\n• Il gas naturale europeo oscilla: Donald Trump esclude un attacco immediato all'Iran, mentre aumentano gli attacchi alle petroliere (07:51, Bloomberg Markets)\n\n• Giappone: la premier Sanae Takaichi presenta un bilancio record oltre 150 trilioni di yen, contenendo le nuove emissioni di titoli (07:48, Japan Times)\n\n• Bitcoin rimbalza dopo la ricerca di Anthropic: i risultati attenuano i timori che l'intelligenza artificiale esponga la rete ad attacchi quantistici (00:08, CNBC World)\n\n• Nvidia ha investito circa 70 miliardi di dollari nel 2026 in altre società di intelligenza artificiale, rafforzando la dipendenza del settore (08:46, CNBC World)\n\n• I metalli industriali scendono: le nuove preoccupazioni sulle restrizioni statunitensi ai chip riducono la propensione al rischio sui mercati (03:49, Bloomberg Markets)\n\n• Toyota fissa a 10 milioni di auto l'obiettivo di produzione globale 2027, dopo nove mesi consecutivi di calo delle vendite, soprattutto in Cina (06:55, Japan Times)\n\n• Honda chiude i progetti comuni con General Motors: finisce una collaborazione avviata nel 1999 e poi estesa a veicoli elettrici e celle a combustibile (04:23, Japan Times)\n\n• La Cina impone multe record a imprese giapponesi sulle esportazioni di minerali: Pechino stringe i controlli su materiali chiave per armi e semiconduttori (08:20, Japan Times)\n\n• Geely sbarca in Canada con una prima spedizione di 1.000 veicoli elettrici E5, dopo l'intesa commerciale tra Pechino e Ottawa (07:00, SCMP Business)\n\n• La Banca mondiale approva 400 milioni di dollari di sostegno al bilancio del Senegal, dopo la scoperta di debito non dichiarato (07:45, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nEuropa in rialzo per la quinta seduta, energia e chip sotto osservazione: da oggi i depositi BCE sono al 2,75%, ultima seduta di Piazza Affari prima di Natale.\n\n🔮 PROSPETTIVA\nOggi alle 14:30 italiane l'indice PCE di novembre negli Stati Uniti: atteso +3,7% annuo, componente di fondo +3,3%, con la terza stima del Pil trimestrale.\n\n— Fonti: Bloomberg Markets, CNBC World, Japan Times, SCMP Business"
     }
   ]
 }
