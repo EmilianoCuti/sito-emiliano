@@ -1,6 +1,72 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-27-1000",
+      "data": "2026-12-27",
+      "ora": "10:00",
+      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
+      "voci": [
+        {
+          "testo": "Utili industriali cinesi +14,8% a gennaio-novembre, a 7.454,85 miliardi di yuan; elettronica raddoppiata (+1,0 volte), contributo 10,0 punti; novembre +4,9%",
+          "ora": "02:02",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Attacchi con intelligenza artificiale ai conti di oltre 50 istituti di pagamento cinesi il 24 dicembre: una società perde diversi milioni di yuan; sicurezza bancaria fino a 25 miliardi di dollari",
+          "ora": "01:11",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "SK hynix avvia in anticipo la produzione in serie HBM4E a 8 strati da 32 gigabit, oltre 16 gigabit al secondo, efficienza +20%; fornitura non ancora datata",
+          "ora": "03:38",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "JPMorgan: sei colossi dell'intelligenza artificiale, disavanzo di cassa libera di 930 miliardi di dollari nel 2026-2028, picco 475 miliardi nel 2027; investimenti 2026 quasi doppi, 914 miliardi",
+          "ora": "06:09",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Il gruppo cinese dei titoli propone più coordinamento tra fondi statali di stabilizzazione e liquidità della banca centrale contro volatilità anomala",
+          "ora": "04:15",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Giappone: a gennaio elettricità standard -713/910 yen e gas -179/236 yen su dicembre, annunciano le società di energia",
+          "ora": "01:41",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Takaichi difende la politica fiscale «proattiva» nonostante le critiche alla bozza di bilancio record da 151.700 miliardi di yen",
+          "ora": "01:33",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Case nel mondo, prezzi reali -1,5% annuo nel secondo trimestre, sedicesimo calo di fila: serie più lunga nei dati Bri dal 2008",
+          "ora": "05:04",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Morgan Stanley: 11 temi per il 2027, 7 sull'intelligenza artificiale; centri dati Usa, domanda 116 gigawatt nel 2026-2028, carenza 38-56",
+          "ora": "02:54",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "PIMCO: finanziamenti intelligenza artificiale oltre 1.000 miliardi di dollari nel 2026, quattro volte il 2025; servizi in rete a circa 70 punti base in più",
+          "ora": "07:09",
+          "fonte": "Wallstreetcn"
+        }
+      ],
+      "sintesi": "Domenica Milano e Wall Street chiuse. Dominano costi e rischi dell'intelligenza artificiale, tra memorie, cassa e sicurezza dei pagamenti; utili cinesi sostenuti dall'elettronica.",
+      "prospettiva": "Lunedì 28 riaprono Piazza Affari e Wall Street; Londra chiusa fino a martedì 29. Il 30 verbali Federal Reserve, il 31 indici cinesi dei responsabili degli acquisti; entro il 1° gennaio firma Usa sui chip.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Japan Times",
+        "Wallstreetcn"
+      ],
+      "testo": "📌 FINANZA OGGI — domenica 27 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Utili industriali cinesi +14,8% a gennaio-novembre, a 7.454,85 miliardi di yuan; elettronica raddoppiata (+1,0 volte), contributo 10,0 punti; novembre +4,9% (02:02, Wallstreetcn)\n\n• Attacchi con intelligenza artificiale ai conti di oltre 50 istituti di pagamento cinesi il 24 dicembre: una società perde diversi milioni di yuan; sicurezza bancaria fino a 25 miliardi di dollari (01:11, Wallstreetcn)\n\n• SK hynix avvia in anticipo la produzione in serie HBM4E a 8 strati da 32 gigabit, oltre 16 gigabit al secondo, efficienza +20%; fornitura non ancora datata (03:38, Wallstreetcn)\n\n• JPMorgan: sei colossi dell'intelligenza artificiale, disavanzo di cassa libera di 930 miliardi di dollari nel 2026-2028, picco 475 miliardi nel 2027; investimenti 2026 quasi doppi, 914 miliardi (06:09, Wallstreetcn)\n\n• Il gruppo cinese dei titoli propone più coordinamento tra fondi statali di stabilizzazione e liquidità della banca centrale contro volatilità anomala (04:15, Bloomberg Markets)\n\n• Giappone: a gennaio elettricità standard -713/910 yen e gas -179/236 yen su dicembre, annunciano le società di energia (01:41, Japan Times)\n\n• Takaichi difende la politica fiscale «proattiva» nonostante le critiche alla bozza di bilancio record da 151.700 miliardi di yen (01:33, Japan Times)\n\n• Case nel mondo, prezzi reali -1,5% annuo nel secondo trimestre, sedicesimo calo di fila: serie più lunga nei dati Bri dal 2008 (05:04, Wallstreetcn)\n\n• Morgan Stanley: 11 temi per il 2027, 7 sull'intelligenza artificiale; centri dati Usa, domanda 116 gigawatt nel 2026-2028, carenza 38-56 (02:54, Wallstreetcn)\n\n• PIMCO: finanziamenti intelligenza artificiale oltre 1.000 miliardi di dollari nel 2026, quattro volte il 2025; servizi in rete a circa 70 punti base in più (07:09, Wallstreetcn)\n\n📊 SINTESI MERCATO\nDomenica Milano e Wall Street chiuse. Dominano costi e rischi dell'intelligenza artificiale, tra memorie, cassa e sicurezza dei pagamenti; utili cinesi sostenuti dall'elettronica.\n\n🔮 PROSPETTIVA\nLunedì 28 riaprono Piazza Affari e Wall Street; Londra chiusa fino a martedì 29. Il 30 verbali Federal Reserve, il 31 indici cinesi dei responsabili degli acquisti; entro il 1° gennaio firma Usa sui chip.\n\n— Fonti: Bloomberg Markets, Japan Times, Wallstreetcn"
+    },
+    {
       "slug": "2026-12-26-1800",
       "data": "2026-12-26",
       "ora": "18:00",
@@ -91,73 +157,6 @@
         "Wallstreetcn"
       ],
       "testo": "📌 FINANZA OGGI — sabato 26 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• Nexi: l'incidente informatico rilevato il 10 dicembre ha esposto dati di carte relativi a circa 42.000 transazioni, lo 0,0001% dei circa 42 miliardi gestiti in un anno; codici di sicurezza coinvolti in casi limitati e dati di contatto in misura ancora minore. Clienti interessati, circuiti e autorità informati; con l'autenticazione forte i soli dati sottratti non bastano a pagare (09:10, Bloomberg Tech)\n\n• Deutsche Bank (rapporto del 21 dicembre): se la spesa per l'intelligenza artificiale rallenta, nel 2027 la crescita statunitense scende verso l'1% dal 2,0% dello scenario di base, la disoccupazione sale di circa 0,5 punti verso il 4,5% e i tassi potrebbero stare 100-150 punti base sotto la base, che prevede due rialzi a inizio 2027 (09:18, Wallstreetcn)\n\n• BNP Paribas avverte sulle memorie NAND: nelle ipotesi più pessimistiche raccolte tra i clienti, i prezzi medi possono cadere del 60-70% in quattro-sei trimestri dal primo trimestre 2027. Samsung sconta le DRAM per vendere NAND; Micron e SanDisk restano a rischio nonostante il calo dai massimi, preferiti Seagate e Western Digital (10:09, Wallstreetcn)\n\n• Kweichow Moutai cambia le commissioni 2027 sui prodotti non standard in conto vendita: base al 5% delle vendite, fasce incentivo al 6,5% e all'8%, cioè +30% e +60% rispetto alla base. La proprietà resta a Moutai e i canali non anticipano il pagamento; entrano anche le annate da 30 e 50 anni (10:50, Wallstreetcn)\n\n• Cina, gestione patrimoniale in lieve ripresa secondo Tianfeng Securities: rendimenti mensili annualizzati tornati vicino allo 0%, calo massimo da circa 24 a 13 punti base per i prodotti obbligazionari puri. Ma a gennaio e marzo 2027 scadono prodotti chiusi per oltre 900 miliardi di yuan al mese (11:52, Wallstreetcn)\n\n• Govindarajan e Winter, docenti a Dartmouth e al MIT, nel libro «Global by Design»: le risposte alla crisi del costo della vita statunitense possono venire dai Paesi poveri, in istruzione, energia e sanità. Esempi: l'elettrocardiografo tascabile da 400 dollari nato in India e i pagamenti mobili M-PESA dell'Africa orientale (12:35, MarketWatch)\n\n📊 SINTESI MERCATO\nSabato 26 dicembre Milano e Wall Street sono chiuse per il fine settimana e la finestra è magra: dominano i rischi dell'intelligenza artificiale, tra spesa, memorie e tassi, con Nexi a ricordare il fronte della sicurezza dei pagamenti e la Cina alle prese con scadenze e canali di vendita.\n\n🔮 PROSPETTIVA\nLunedì 28 dicembre riaprono Piazza Affari e Wall Street, Londra resta chiusa e riapre martedì 29. Mercoledì 30 dicembre i verbali della Federal Reserve, dopo il rialzo unanime di dicembre e con un altro rialzo atteso a gennaio; prossima decisione il 26 e 27 gennaio 2027.\n\n— Fonti: Bloomberg Tech, MarketWatch, Wallstreetcn"
-    },
-    {
-      "slug": "2026-12-26-1000",
-      "data": "2026-12-26",
-      "ora": "10:00",
-      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
-      "voci": [
-        {
-          "testo": "SoftBank sospende a tempo indeterminato la quotazione di SB Energy: a rischio il centro dati da 8 gigawatt in Ohio per OpenAI, 500 miliardi di dollari, prima fase nel 2028",
-          "ora": "02:35",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Il 56% dei gestori prevede un taglio alle spese di un grande investitore in intelligenza artificiale entro sei mesi (Bank of America): cinque colossi a 239,6 miliardi di dollari nel trimestre, +91%",
-          "ora": "07:49",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "SpaceX aggiungerà circa 10 gigawatt per centri dati nel 2027, il 37% dei 27 gigawatt di nuova domanda Usa (Jefferies); in Texas progetto a gas da 3,5 gigawatt",
-          "ora": "03:33",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Esteri netti compratori di azioni giapponesi per 8.015 miliardi di yen (49,5 miliardi di dollari) al 18 dicembre: +48%, massimo dal 2013",
-          "ora": "01:41",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Bonus invernali medi record nelle grandi imprese giapponesi: 1,04 milioni di yen, quinto rialzo di fila, massimo dal 1981",
-          "ora": "06:18",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Tokyo pagherà il 57% in più per ospitare le truppe Usa: spesa record di 1.660 miliardi di yen in cinque anni dall'esercizio 2027",
-          "ora": "23:39",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "La Cina regolerà nel 2027 la capacità produttiva di solare e batterie al litio, contro la concorrenza «disordinata e irrazionale»",
-          "ora": "04:13",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Pechino accelera le regole sui dati ottenuti legalmente per addestrare l'intelligenza artificiale, riferisce la tv di Stato",
-          "ora": "03:58",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "La famiglia reale degli Emirati dona il 49% di World Liberty Financial (criptovalute Trump): quota stimata 130 milioni di dollari, contro 500 iniziali",
-          "ora": "00:41",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Diamanti da laboratorio da tre carati a -30% in un anno, mediano 2.400 dollari: un naturale equivalente ne costa 52.500, circa 22 volte tanto",
-          "ora": "23:05",
-          "fonte": "Wallstreetcn"
-        }
-      ],
-      "sintesi": "Sabato 26 dicembre Milano e Wall Street sono chiuse per il fine settimana. Dominano i costi dell'intelligenza artificiale, tra quotazione rinviata, spese record e domanda di energia; il Giappone attira capitali esteri.",
-      "prospettiva": "Lunedì 28 dicembre riaprono Piazza Affari e Wall Street; Londra chiusa, riapre martedì 29. Il 30 dicembre i verbali della Federal Reserve; il 31 Milano chiusa, Wall Street aperta.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Bloomberg Tech",
-        "Japan Times",
-        "Wallstreetcn"
-      ],
-      "testo": "📌 FINANZA OGGI — sabato 26 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• SoftBank sospende a tempo indeterminato la quotazione di SB Energy: a rischio il centro dati da 8 gigawatt in Ohio per OpenAI, 500 miliardi di dollari, prima fase nel 2028 (02:35, Wallstreetcn)\n\n• Il 56% dei gestori prevede un taglio alle spese di un grande investitore in intelligenza artificiale entro sei mesi (Bank of America): cinque colossi a 239,6 miliardi di dollari nel trimestre, +91% (07:49, Wallstreetcn)\n\n• SpaceX aggiungerà circa 10 gigawatt per centri dati nel 2027, il 37% dei 27 gigawatt di nuova domanda Usa (Jefferies); in Texas progetto a gas da 3,5 gigawatt (03:33, Wallstreetcn)\n\n• Esteri netti compratori di azioni giapponesi per 8.015 miliardi di yen (49,5 miliardi di dollari) al 18 dicembre: +48%, massimo dal 2013 (01:41, Wallstreetcn)\n\n• Bonus invernali medi record nelle grandi imprese giapponesi: 1,04 milioni di yen, quinto rialzo di fila, massimo dal 1981 (06:18, Japan Times)\n\n• Tokyo pagherà il 57% in più per ospitare le truppe Usa: spesa record di 1.660 miliardi di yen in cinque anni dall'esercizio 2027 (23:39, Japan Times)\n\n• La Cina regolerà nel 2027 la capacità produttiva di solare e batterie al litio, contro la concorrenza «disordinata e irrazionale» (04:13, Bloomberg Markets)\n\n• Pechino accelera le regole sui dati ottenuti legalmente per addestrare l'intelligenza artificiale, riferisce la tv di Stato (03:58, Bloomberg Tech)\n\n• La famiglia reale degli Emirati dona il 49% di World Liberty Financial (criptovalute Trump): quota stimata 130 milioni di dollari, contro 500 iniziali (00:41, Wallstreetcn)\n\n• Diamanti da laboratorio da tre carati a -30% in un anno, mediano 2.400 dollari: un naturale equivalente ne costa 52.500, circa 22 volte tanto (23:05, Wallstreetcn)\n\n📊 SINTESI MERCATO\nSabato 26 dicembre Milano e Wall Street sono chiuse per il fine settimana. Dominano i costi dell'intelligenza artificiale, tra quotazione rinviata, spese record e domanda di energia; il Giappone attira capitali esteri.\n\n🔮 PROSPETTIVA\nLunedì 28 dicembre riaprono Piazza Affari e Wall Street; Londra chiusa, riapre martedì 29. Il 30 dicembre i verbali della Federal Reserve; il 31 Milano chiusa, Wall Street aperta.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, Japan Times, Wallstreetcn"
     }
   ]
 }
