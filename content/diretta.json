@@ -1,226 +1,163 @@
 {
   "diretta": [
     {
-      "slug": "2026-12-24-1800",
-      "data": "2026-12-24",
-      "ora": "18:00",
-      "finestra": "00:00-18:00 Italia (23:00-17:00 UTC)",
-      "voci": [
-        {
-          "testo": "Stati Uniti e Cina prorogano di sei mesi la tregua commerciale, dal 10 gennaio al 10 luglio 2027: le Borse cinesi chiudono in rialzo, STAR 50 sopra l'1%, Shanghai +0,14% e Shenzhen +0,39% con scambi ai minimi dell'anno",
-          "ora": "08:25",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Wall Street apre in rialzo alla vigilia di Natale: S&P 500 +0,24%, Dow Jones +0,26% e Nasdaq +0,33%, con Anthropic +4,1%; oro in salita, Brent sotto i 90 dollari e titoli di Stato stabili",
-          "ora": "14:48",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Aggiornamento: Imperial Brands si dice propensa ad accettare l'offerta da 30 miliardi di sterline di Altria e Japan Tobacco, maggiore operazione del settore in un decennio",
-          "ora": "13:03",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Nuovi limiti statunitensi ai chip per la Cina frenano il rally di fine anno: ASML avverte che restrizioni sulle attrezzature aggraverebbero la carenza mondiale di semiconduttori",
-          "ora": "13:23",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "SK hynix investirà 13.400 miliardi di won, circa 10 miliardi di dollari, in un fondo per intelligenza artificiale e semiconduttori, con versamenti trimestrali nel 2027",
-          "ora": "23:59",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Il governatore della Banca del Giappone Kazuo Ueda indica l'intelligenza artificiale come fattore chiave per tempi e ritmo dei prossimi rialzi: la scorsa settimana tasso all'1,5%, massimo da 37 anni",
-          "ora": "08:26",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Goldman Sachs alza Hong Kong a sovrappeso per il 2027: indice MSCI Cina a 85 punti, circa +30%, CSI 300 a 4.500, circa +10%; utili per azione +15% e +12%",
-          "ora": "08:54",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Riacquisti di azioni proprie a Hong Kong a 149,2 miliardi di dollari locali quest'anno, 19 miliardi statunitensi: Tencent guida con 32,4 miliardi, AIA seconda con 13,6",
-          "ora": "04:00",
-          "fonte": "SCMP Business"
-        },
-        {
-          "testo": "Xiaomi sottoscriverà nuove azioni CALB per 778,2 milioni di dollari di Hong Kong, 99,3 milioni di dollari statunitensi, mentre i produttori cinesi cercano alternative a CATL",
-          "ora": "08:00",
-          "fonte": "SCMP Business"
-        },
-        {
-          "testo": "Le vendite Toyota di novembre, inclusa Daihatsu, calano del 7,8% annuo a 890.849 veicoli: decimo mese consecutivo di flessione, con la Cina in aggravamento",
-          "ora": "11:49",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Un fondo Ares Infrastructure Equity comprerà XPLR Infrastructure, con impianti rinnovabili negli Stati Uniti, per circa 1 miliardo di dollari",
-          "ora": "13:04",
-          "fonte": "Bloomberg Markets"
-        }
-      ],
-      "sintesi": "La proroga della tregua tra Stati Uniti e Cina sostiene le Borse, ma i limiti ai chip restano il freno principale. Borsa Italiana chiusa oggi 24 dicembre; Wall Street è aperta con chiusura anticipata alle 19:00 italiane.",
-      "prospettiva": "Domani 25 dicembre Milano e Wall Street sono entrambe chiuse. Da seguire il 30 dicembre i verbali della riunione di dicembre della Federal Reserve; la tregua commerciale prorogata scade il 10 luglio 2027.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Japan Times",
-        "SCMP Business",
-        "Wallstreetcn"
-      ],
-      "testo": "📌 FINANZA OGGI — giovedì 24 dicembre 2026, 18:00 (CET) — finestra 00:00-18:00 in Italia (23:00-17:00 UTC); orari delle voci in UTC\n\n• Stati Uniti e Cina prorogano di sei mesi la tregua commerciale, dal 10 gennaio al 10 luglio 2027: le Borse cinesi chiudono in rialzo, STAR 50 sopra l'1%, Shanghai +0,14% e Shenzhen +0,39% con scambi ai minimi dell'anno (08:25, Wallstreetcn)\n\n• Wall Street apre in rialzo alla vigilia di Natale: S&P 500 +0,24%, Dow Jones +0,26% e Nasdaq +0,33%, con Anthropic +4,1%; oro in salita, Brent sotto i 90 dollari e titoli di Stato stabili (14:48, Wallstreetcn)\n\n• Aggiornamento: Imperial Brands si dice propensa ad accettare l'offerta da 30 miliardi di sterline di Altria e Japan Tobacco, maggiore operazione del settore in un decennio (13:03, Bloomberg Markets)\n\n• Nuovi limiti statunitensi ai chip per la Cina frenano il rally di fine anno: ASML avverte che restrizioni sulle attrezzature aggraverebbero la carenza mondiale di semiconduttori (13:23, Bloomberg Markets)\n\n• SK hynix investirà 13.400 miliardi di won, circa 10 miliardi di dollari, in un fondo per intelligenza artificiale e semiconduttori, con versamenti trimestrali nel 2027 (23:59, Wallstreetcn)\n\n• Il governatore della Banca del Giappone Kazuo Ueda indica l'intelligenza artificiale come fattore chiave per tempi e ritmo dei prossimi rialzi: la scorsa settimana tasso all'1,5%, massimo da 37 anni (08:26, Wallstreetcn)\n\n• Goldman Sachs alza Hong Kong a sovrappeso per il 2027: indice MSCI Cina a 85 punti, circa +30%, CSI 300 a 4.500, circa +10%; utili per azione +15% e +12% (08:54, Wallstreetcn)\n\n• Riacquisti di azioni proprie a Hong Kong a 149,2 miliardi di dollari locali quest'anno, 19 miliardi statunitensi: Tencent guida con 32,4 miliardi, AIA seconda con 13,6 (04:00, SCMP Business)\n\n• Xiaomi sottoscriverà nuove azioni CALB per 778,2 milioni di dollari di Hong Kong, 99,3 milioni di dollari statunitensi, mentre i produttori cinesi cercano alternative a CATL (08:00, SCMP Business)\n\n• Le vendite Toyota di novembre, inclusa Daihatsu, calano del 7,8% annuo a 890.849 veicoli: decimo mese consecutivo di flessione, con la Cina in aggravamento (11:49, Japan Times)\n\n• Un fondo Ares Infrastructure Equity comprerà XPLR Infrastructure, con impianti rinnovabili negli Stati Uniti, per circa 1 miliardo di dollari (13:04, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nLa proroga della tregua tra Stati Uniti e Cina sostiene le Borse, ma i limiti ai chip restano il freno principale. Borsa Italiana chiusa oggi 24 dicembre; Wall Street è aperta con chiusura anticipata alle 19:00 italiane.\n\n🔮 PROSPETTIVA\nDomani 25 dicembre Milano e Wall Street sono entrambe chiuse. Da seguire il 30 dicembre i verbali della riunione di dicembre della Federal Reserve; la tregua commerciale prorogata scade il 10 luglio 2027.\n\n— Fonti: Bloomberg Markets, Japan Times, SCMP Business, Wallstreetcn"
-    },
-    {
-      "slug": "2026-12-23-1800",
-      "data": "2026-12-23",
+      "slug": "2026-12-26-1800",
+      "data": "2026-12-26",
       "ora": "18:00",
       "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
       "voci": [
         {
-          "testo": "Stati Uniti: l'inflazione di fondo PCE sale a novembre al 3,4% annuo, massimo da tre anni e sopra il 3,3% atteso; l'indice generale è al 3,8%, contro il 3,7% previsto",
-          "ora": "15:16",
+          "testo": "Nvidia e Micron restano il motore degli utili dello S&P 500 anche nel 2027 (FactSet): crescita attesa degli utili per azione del 16,4%, che scende al 9,5% senza le due società dei chip. Nvidia verso quasi 400 miliardi di dollari di utile netto, Micron oltre 200 miliardi; poi il ritmo cala, Micron a -6% nel 2029",
+          "ora": "13:01",
+          "fonte": "MarketWatch"
+        },
+        {
+          "testo": "L'eredità di Warren Buffett controlla Berkshire Hathaway con il 29,6% dei voti e il 12,9% dell'interesse economico: 182.140 azioni A, il 38,4% della classe, per circa 160,6 miliardi di dollari alla chiusura di giovedì. I tre figli, nominati il 14 dicembre, devono votare e vendere insieme; donazioni entro fine 2034",
+          "ora": "13:52",
           "fonte": "CNBC World"
         },
         {
-          "testo": "Il Pil statunitense del terzo trimestre è confermato al +4,3% annualizzato nella terza stima, dal +2,2% del secondo trimestre; la componente di fondo PCE trimestrale sale al 2,6%",
-          "ora": "13:31",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Le vendite di case nuove negli Stati Uniti crollano a novembre dell'11,1%, a 562.000 unità annualizzate, minimo dal settembre 2022 e sotto le 650.000 attese, con i mutui cari che frenano gli acquirenti",
-          "ora": "15:38",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Il rendimento del titolo di Stato statunitense a dieci anni sale sopra il 5,02%: gli investitori pesano un'inflazione più alta delle attese e le mosse della Federal Reserve",
-          "ora": "16:05",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Wall Street apre in ordine sparso dopo i dati, mentre il petrolio statunitense perde quasi il 4%: la spesa dei consumatori resta solida e rafforza la linea dura sui tassi",
-          "ora": "14:50",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Altria e Japan Tobacco alzano l'offerta per Imperial Brands a circa 30 miliardi di sterline, definendola migliore e definitiva, alla vigilia della scadenza della vigilia di Natale",
-          "ora": "13:31",
+          "testo": "Le metaniere russe corrono verso l'Unione europea prima del divieto del 1° gennaio 2027 sul gas naturale liquefatto via mare: due navi da Yamal possono arrivare in tempo, una attesa domenica e una il 31 dicembre, su 18 carichi partiti a dicembre. Una terza segnala il 3 gennaio, probabile scalo fuori dall'Unione",
+          "ora": "13:49",
           "fonte": "Bloomberg Markets"
         },
         {
-          "testo": "Emirates NBD prenderà il controllo di maggioranza di Dubai Islamic Bank con uno scambio azionario da 4,8 miliardi di dollari: si consolida ancora il settore finanziario dell'emirato",
-          "ora": "14:14",
+          "testo": "Il baseball statunitense resta fermo: serrata dal 2 dicembre, proprietari per un tetto salariale di 258,2 milioni di dollari e un minimo di 180,2 milioni dal 2028, giocatori contrari a ogni tetto. La lega dichiara sette stagioni in perdita; trattative a gennaio, allenamenti primaverili il 9 febbraio 2027 e apertura il 24 marzo a rischio",
+          "ora": "14:43",
           "fonte": "Bloomberg Markets"
         },
         {
-          "testo": "ASML prepara una campagna di pressione contro la legge statunitense sui chip per l'intelligenza artificiale, che potrebbe limitarne vendite e assistenza in Cina",
-          "ora": "16:24",
+          "testo": "Negli Stati Uniti la nuova deduzione sulle donazioni in contanti vale fino a 1.000 dollari per i singoli e 2.000 per le coppie sposate, anche con la deduzione standard: una coppia con 200.000 dollari di reddito che dona 2.000 ne risparmia 440 di imposte. Attesi tagli per circa 53 milioni di famiglie; servono ricevute sopra i 250 dollari",
+          "ora": "15:42",
+          "fonte": "MarketWatch"
+        },
+        {
+          "testo": "Tensione su Cuba: la nave militare statunitense Hershel «Woody» Williams è stata filmata il 24 dicembre a 12 chilometri da Playa Covarrubias, con elicotteri a bordo, mentre Washington valuta opzioni militari e L'Avana aggiorna i piani di difesa. Il comando meridionale statunitense non ha commentato lo scopo della presenza",
+          "ora": "16:55",
           "fonte": "CNBC World"
-        },
-        {
-          "testo": "Uno sceicco degli Emirati Arabi Uniti esce dalla quota del 49% nella società di criptovalute della famiglia Trump, prima che i democratici prendano il controllo del Congresso",
-          "ora": "16:40",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "I consulenti della fusione da 115 miliardi di dollari tra Marvell e Lumentum possono guadagnare oltre 200 milioni di dollari di commissioni dall'operazione concordata",
-          "ora": "15:09",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "L'Etiopia chiede all'Egitto 22,5 miliardi di dollari di risarcimento, accusando Il Cairo di ostacolare quasi due dozzine di progetti idrici e idroelettrici",
-          "ora": "13:54",
-          "fonte": "Bloomberg Tech"
         }
       ],
-      "sintesi": "Dati statunitensi a due velocità: crescita forte e inflazione di fondo al massimo da tre anni, ma case nuove ai minimi dal 2022 e rendimenti sopra il 5%. Piazza Affari chiude l'ultima seduta prima di Natale, con Milano chiusa il 24 e il 25 dicembre.",
-      "prospettiva": "Domani 24 dicembre Milano è chiusa e Wall Street chiude in anticipo alle 19:00 italiane; il 25 dicembre entrambe sono chiuse. La Federal Reserve si riunisce il 26 e 27 gennaio 2027, con i verbali di dicembre attesi il 30 dicembre.",
+      "sintesi": "Sabato 26 dicembre Milano e Wall Street sono chiuse per il fine settimana e la finestra pomeridiana è magra: niente movimenti di oggi, dominano la concentrazione degli utili sui chip, il controllo di Berkshire, l'ultima corsa del gas russo e la tensione su Cuba e le scadenze fiscali statunitensi.",
+      "prospettiva": "Lunedì 28 dicembre riaprono Piazza Affari e Wall Street, Londra resta chiusa e riapre martedì 29. Il 31 dicembre Milano chiusa e Wall Street aperta a orario regolare, ultimo giorno per le metaniere russe; il 1° gennaio 2027 scatta il divieto europeo.",
       "fonti": [
         "Bloomberg Markets",
-        "Bloomberg Tech",
         "CNBC World",
-        "Wallstreetcn"
+        "MarketWatch"
       ],
-      "testo": "📌 FINANZA OGGI — mercoledì 23 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Stati Uniti: l'inflazione di fondo PCE sale a novembre al 3,4% annuo, massimo da tre anni e sopra il 3,3% atteso; l'indice generale è al 3,8%, contro il 3,7% previsto (15:16, CNBC World)\n\n• Il Pil statunitense del terzo trimestre è confermato al +4,3% annualizzato nella terza stima, dal +2,2% del secondo trimestre; la componente di fondo PCE trimestrale sale al 2,6% (13:31, Wallstreetcn)\n\n• Le vendite di case nuove negli Stati Uniti crollano a novembre dell'11,1%, a 562.000 unità annualizzate, minimo dal settembre 2022 e sotto le 650.000 attese, con i mutui cari che frenano gli acquirenti (15:38, Wallstreetcn)\n\n• Il rendimento del titolo di Stato statunitense a dieci anni sale sopra il 5,02%: gli investitori pesano un'inflazione più alta delle attese e le mosse della Federal Reserve (16:05, CNBC World)\n\n• Wall Street apre in ordine sparso dopo i dati, mentre il petrolio statunitense perde quasi il 4%: la spesa dei consumatori resta solida e rafforza la linea dura sui tassi (14:50, Wallstreetcn)\n\n• Altria e Japan Tobacco alzano l'offerta per Imperial Brands a circa 30 miliardi di sterline, definendola migliore e definitiva, alla vigilia della scadenza della vigilia di Natale (13:31, Bloomberg Markets)\n\n• Emirates NBD prenderà il controllo di maggioranza di Dubai Islamic Bank con uno scambio azionario da 4,8 miliardi di dollari: si consolida ancora il settore finanziario dell'emirato (14:14, Bloomberg Markets)\n\n• ASML prepara una campagna di pressione contro la legge statunitense sui chip per l'intelligenza artificiale, che potrebbe limitarne vendite e assistenza in Cina (16:24, CNBC World)\n\n• Uno sceicco degli Emirati Arabi Uniti esce dalla quota del 49% nella società di criptovalute della famiglia Trump, prima che i democratici prendano il controllo del Congresso (16:40, CNBC World)\n\n• I consulenti della fusione da 115 miliardi di dollari tra Marvell e Lumentum possono guadagnare oltre 200 milioni di dollari di commissioni dall'operazione concordata (15:09, Bloomberg Markets)\n\n• L'Etiopia chiede all'Egitto 22,5 miliardi di dollari di risarcimento, accusando Il Cairo di ostacolare quasi due dozzine di progetti idrici e idroelettrici (13:54, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nDati statunitensi a due velocità: crescita forte e inflazione di fondo al massimo da tre anni, ma case nuove ai minimi dal 2022 e rendimenti sopra il 5%. Piazza Affari chiude l'ultima seduta prima di Natale, con Milano chiusa il 24 e il 25 dicembre.\n\n🔮 PROSPETTIVA\nDomani 24 dicembre Milano è chiusa e Wall Street chiude in anticipo alle 19:00 italiane; il 25 dicembre entrambe sono chiuse. La Federal Reserve si riunisce il 26 e 27 gennaio 2027, con i verbali di dicembre attesi il 30 dicembre.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
+      "testo": "📌 FINANZA OGGI — sabato 26 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Nvidia e Micron restano il motore degli utili dello S&P 500 anche nel 2027 (FactSet): crescita attesa degli utili per azione del 16,4%, che scende al 9,5% senza le due società dei chip. Nvidia verso quasi 400 miliardi di dollari di utile netto, Micron oltre 200 miliardi; poi il ritmo cala, Micron a -6% nel 2029 (13:01, MarketWatch)\n\n• L'eredità di Warren Buffett controlla Berkshire Hathaway con il 29,6% dei voti e il 12,9% dell'interesse economico: 182.140 azioni A, il 38,4% della classe, per circa 160,6 miliardi di dollari alla chiusura di giovedì. I tre figli, nominati il 14 dicembre, devono votare e vendere insieme; donazioni entro fine 2034 (13:52, CNBC World)\n\n• Le metaniere russe corrono verso l'Unione europea prima del divieto del 1° gennaio 2027 sul gas naturale liquefatto via mare: due navi da Yamal possono arrivare in tempo, una attesa domenica e una il 31 dicembre, su 18 carichi partiti a dicembre. Una terza segnala il 3 gennaio, probabile scalo fuori dall'Unione (13:49, Bloomberg Markets)\n\n• Il baseball statunitense resta fermo: serrata dal 2 dicembre, proprietari per un tetto salariale di 258,2 milioni di dollari e un minimo di 180,2 milioni dal 2028, giocatori contrari a ogni tetto. La lega dichiara sette stagioni in perdita; trattative a gennaio, allenamenti primaverili il 9 febbraio 2027 e apertura il 24 marzo a rischio (14:43, Bloomberg Markets)\n\n• Negli Stati Uniti la nuova deduzione sulle donazioni in contanti vale fino a 1.000 dollari per i singoli e 2.000 per le coppie sposate, anche con la deduzione standard: una coppia con 200.000 dollari di reddito che dona 2.000 ne risparmia 440 di imposte. Attesi tagli per circa 53 milioni di famiglie; servono ricevute sopra i 250 dollari (15:42, MarketWatch)\n\n• Tensione su Cuba: la nave militare statunitense Hershel «Woody» Williams è stata filmata il 24 dicembre a 12 chilometri da Playa Covarrubias, con elicotteri a bordo, mentre Washington valuta opzioni militari e L'Avana aggiorna i piani di difesa. Il comando meridionale statunitense non ha commentato lo scopo della presenza (16:55, CNBC World)\n\n📊 SINTESI MERCATO\nSabato 26 dicembre Milano e Wall Street sono chiuse per il fine settimana e la finestra pomeridiana è magra: niente movimenti di oggi, dominano la concentrazione degli utili sui chip, il controllo di Berkshire, l'ultima corsa del gas russo e la tensione su Cuba e le scadenze fiscali statunitensi.\n\n🔮 PROSPETTIVA\nLunedì 28 dicembre riaprono Piazza Affari e Wall Street, Londra resta chiusa e riapre martedì 29. Il 31 dicembre Milano chiusa e Wall Street aperta a orario regolare, ultimo giorno per le metaniere russe; il 1° gennaio 2027 scatta il divieto europeo.\n\n— Fonti: Bloomberg Markets, CNBC World, MarketWatch"
     },
     {
-      "slug": "2026-12-23-1400",
-      "data": "2026-12-23",
+      "slug": "2026-12-26-1400",
+      "data": "2026-12-26",
       "ora": "14:00",
       "finestra": "10:00-14:00 Italia (09:00-13:00 UTC)",
       "voci": [
         {
-          "testo": "Aggiornamento: Donald Trump non si impegna a firmare la legge statunitense sui controlli ai chip per la Cina, mentre Pechino valuta nuove restrizioni alle terre rare",
-          "ora": "11:12",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "I titoli di Stato statunitensi restano stabili in attesa dell'indice PCE di novembre, misura d'inflazione preferita dalla Federal Reserve",
-          "ora": "11:33",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Le banche chiedono alla BCE quasi 53 miliardi di euro, il massimo dal giugno 2016: la liquidità in eccesso scende sotto 2.000 miliardi, prima volta dal 2020",
-          "ora": "11:53",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Messico: l'inflazione di inizio dicembre sale al 4,68% annuo, sopra il 4,00% atteso e fuori dalla fascia obiettivo; la componente di fondo è al 3,77%",
-          "ora": "12:17",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "SpaceX comprerebbe circa 250 miliardi di dollari di chip Nvidia il prossimo anno, secondo quanto riportato: circa un terzo dei ricavi attesi di Nvidia, e Wall Street resta prudente sul titolo",
-          "ora": "12:20",
-          "fonte": "MarketWatch"
-        },
-        {
-          "testo": "La rete elettrica statunitense PJM manca ancora l'obiettivo: l'asta per il 2029-2030 resta 16,3 gigawatt sotto il traguardo, con domanda da intelligenza artificiale in crescita",
-          "ora": "11:52",
-          "fonte": "MarketWatch"
-        },
-        {
-          "testo": "Il Fondo monetario internazionale approva 1,6 miliardi di dollari per l'Ucraina, ma avverte che il debito resta insostenibile senza una nuova ristrutturazione",
-          "ora": "09:44",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Gli Stati Uniti approvano la vendita di Sparkle, unità di cavi sottomarini di Telecom Italia, a un gruppo guidato dal governo italiano",
-          "ora": "09:02",
+          "testo": "Nexi: l'incidente informatico rilevato il 10 dicembre ha esposto dati di carte relativi a circa 42.000 transazioni, lo 0,0001% dei circa 42 miliardi gestiti in un anno; codici di sicurezza coinvolti in casi limitati e dati di contatto in misura ancora minore. Clienti interessati, circuiti e autorità informati; con l'autenticazione forte i soli dati sottratti non bastano a pagare",
+          "ora": "09:10",
           "fonte": "Bloomberg Tech"
         },
         {
-          "testo": "Humana sale del 65% da inizio anno grazie a Medicare Advantage: il 2027 dirà se il titolo sanitario può ripetere la corsa",
-          "ora": "12:36",
+          "testo": "Deutsche Bank (rapporto del 21 dicembre): se la spesa per l'intelligenza artificiale rallenta, nel 2027 la crescita statunitense scende verso l'1% dal 2,0% dello scenario di base, la disoccupazione sale di circa 0,5 punti verso il 4,5% e i tassi potrebbero stare 100-150 punti base sotto la base, che prevede due rialzi a inizio 2027",
+          "ora": "09:18",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "BNP Paribas avverte sulle memorie NAND: nelle ipotesi più pessimistiche raccolte tra i clienti, i prezzi medi possono cadere del 60-70% in quattro-sei trimestri dal primo trimestre 2027. Samsung sconta le DRAM per vendere NAND; Micron e SanDisk restano a rischio nonostante il calo dai massimi, preferiti Seagate e Western Digital",
+          "ora": "10:09",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Kweichow Moutai cambia le commissioni 2027 sui prodotti non standard in conto vendita: base al 5% delle vendite, fasce incentivo al 6,5% e all'8%, cioè +30% e +60% rispetto alla base. La proprietà resta a Moutai e i canali non anticipano il pagamento; entrano anche le annate da 30 e 50 anni",
+          "ora": "10:50",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Cina, gestione patrimoniale in lieve ripresa secondo Tianfeng Securities: rendimenti mensili annualizzati tornati vicino allo 0%, calo massimo da circa 24 a 13 punti base per i prodotti obbligazionari puri. Ma a gennaio e marzo 2027 scadono prodotti chiusi per oltre 900 miliardi di yuan al mese",
+          "ora": "11:52",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Govindarajan e Winter, docenti a Dartmouth e al MIT, nel libro «Global by Design»: le risposte alla crisi del costo della vita statunitense possono venire dai Paesi poveri, in istruzione, energia e sanità. Esempi: l'elettrocardiografo tascabile da 400 dollari nato in India e i pagamenti mobili M-PESA dell'Africa orientale",
+          "ora": "12:35",
           "fonte": "MarketWatch"
-        },
-        {
-          "testo": "Hong Kong: il regolatore convoca i broker dopo attacchi informatici che quest'anno hanno sottratto circa 100 milioni di dollari di Hong Kong a un centinaio di investitori",
-          "ora": "09:30",
-          "fonte": "SCMP Business"
-        },
-        {
-          "testo": "Moderna è il titolo migliore dell'S&P 500 nel 2026, in rialzo di oltre il 730% da inizio anno con 13 sedute chiuse sopra il +10%",
-          "ora": "11:40",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "I debitori più deboli affrontano scadenze per 2.100 miliardi di dollari: una parete di rifinanziamenti difficile da aggirare per imprese e Stati più fragili",
-          "ora": "10:40",
-          "fonte": "Bloomberg Markets"
         }
       ],
-      "sintesi": "Mercati in attesa dei dati statunitensi: rendimenti stabili, chip e terre rare al centro dello scontro tra Washington e Pechino, liquidità BCE in normalizzazione e Piazza Affari all'ultima seduta prima di Natale, con Milano chiusa il 24 e il 25 dicembre.",
-      "prospettiva": "Oggi alle 14:30 italiane l'indice PCE di novembre: atteso +3,7% annuo, componente di fondo +3,3%, con la terza stima del Pil trimestrale, attesa in conferma al +4,3% annualizzato, e gli ordini di beni durevoli di novembre.",
+      "sintesi": "Sabato 26 dicembre Milano e Wall Street sono chiuse per il fine settimana e la finestra è magra: dominano i rischi dell'intelligenza artificiale, tra spesa, memorie e tassi, con Nexi a ricordare il fronte della sicurezza dei pagamenti e la Cina alle prese con scadenze e canali di vendita.",
+      "prospettiva": "Lunedì 28 dicembre riaprono Piazza Affari e Wall Street, Londra resta chiusa e riapre martedì 29. Mercoledì 30 dicembre i verbali della Federal Reserve, dopo il rialzo unanime di dicembre e con un altro rialzo atteso a gennaio; prossima decisione il 26 e 27 gennaio 2027.",
+      "fonti": [
+        "Bloomberg Tech",
+        "MarketWatch",
+        "Wallstreetcn"
+      ],
+      "testo": "📌 FINANZA OGGI — sabato 26 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• Nexi: l'incidente informatico rilevato il 10 dicembre ha esposto dati di carte relativi a circa 42.000 transazioni, lo 0,0001% dei circa 42 miliardi gestiti in un anno; codici di sicurezza coinvolti in casi limitati e dati di contatto in misura ancora minore. Clienti interessati, circuiti e autorità informati; con l'autenticazione forte i soli dati sottratti non bastano a pagare (09:10, Bloomberg Tech)\n\n• Deutsche Bank (rapporto del 21 dicembre): se la spesa per l'intelligenza artificiale rallenta, nel 2027 la crescita statunitense scende verso l'1% dal 2,0% dello scenario di base, la disoccupazione sale di circa 0,5 punti verso il 4,5% e i tassi potrebbero stare 100-150 punti base sotto la base, che prevede due rialzi a inizio 2027 (09:18, Wallstreetcn)\n\n• BNP Paribas avverte sulle memorie NAND: nelle ipotesi più pessimistiche raccolte tra i clienti, i prezzi medi possono cadere del 60-70% in quattro-sei trimestri dal primo trimestre 2027. Samsung sconta le DRAM per vendere NAND; Micron e SanDisk restano a rischio nonostante il calo dai massimi, preferiti Seagate e Western Digital (10:09, Wallstreetcn)\n\n• Kweichow Moutai cambia le commissioni 2027 sui prodotti non standard in conto vendita: base al 5% delle vendite, fasce incentivo al 6,5% e all'8%, cioè +30% e +60% rispetto alla base. La proprietà resta a Moutai e i canali non anticipano il pagamento; entrano anche le annate da 30 e 50 anni (10:50, Wallstreetcn)\n\n• Cina, gestione patrimoniale in lieve ripresa secondo Tianfeng Securities: rendimenti mensili annualizzati tornati vicino allo 0%, calo massimo da circa 24 a 13 punti base per i prodotti obbligazionari puri. Ma a gennaio e marzo 2027 scadono prodotti chiusi per oltre 900 miliardi di yuan al mese (11:52, Wallstreetcn)\n\n• Govindarajan e Winter, docenti a Dartmouth e al MIT, nel libro «Global by Design»: le risposte alla crisi del costo della vita statunitense possono venire dai Paesi poveri, in istruzione, energia e sanità. Esempi: l'elettrocardiografo tascabile da 400 dollari nato in India e i pagamenti mobili M-PESA dell'Africa orientale (12:35, MarketWatch)\n\n📊 SINTESI MERCATO\nSabato 26 dicembre Milano e Wall Street sono chiuse per il fine settimana e la finestra è magra: dominano i rischi dell'intelligenza artificiale, tra spesa, memorie e tassi, con Nexi a ricordare il fronte della sicurezza dei pagamenti e la Cina alle prese con scadenze e canali di vendita.\n\n🔮 PROSPETTIVA\nLunedì 28 dicembre riaprono Piazza Affari e Wall Street, Londra resta chiusa e riapre martedì 29. Mercoledì 30 dicembre i verbali della Federal Reserve, dopo il rialzo unanime di dicembre e con un altro rialzo atteso a gennaio; prossima decisione il 26 e 27 gennaio 2027.\n\n— Fonti: Bloomberg Tech, MarketWatch, Wallstreetcn"
+    },
+    {
+      "slug": "2026-12-26-1000",
+      "data": "2026-12-26",
+      "ora": "10:00",
+      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
+      "voci": [
+        {
+          "testo": "SoftBank sospende a tempo indeterminato la quotazione di SB Energy: a rischio il centro dati da 8 gigawatt in Ohio per OpenAI, 500 miliardi di dollari, prima fase nel 2028",
+          "ora": "02:35",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Il 56% dei gestori prevede un taglio alle spese di un grande investitore in intelligenza artificiale entro sei mesi (Bank of America): cinque colossi a 239,6 miliardi di dollari nel trimestre, +91%",
+          "ora": "07:49",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "SpaceX aggiungerà circa 10 gigawatt per centri dati nel 2027, il 37% dei 27 gigawatt di nuova domanda Usa (Jefferies); in Texas progetto a gas da 3,5 gigawatt",
+          "ora": "03:33",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Esteri netti compratori di azioni giapponesi per 8.015 miliardi di yen (49,5 miliardi di dollari) al 18 dicembre: +48%, massimo dal 2013",
+          "ora": "01:41",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Bonus invernali medi record nelle grandi imprese giapponesi: 1,04 milioni di yen, quinto rialzo di fila, massimo dal 1981",
+          "ora": "06:18",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Tokyo pagherà il 57% in più per ospitare le truppe Usa: spesa record di 1.660 miliardi di yen in cinque anni dall'esercizio 2027",
+          "ora": "23:39",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "La Cina regolerà nel 2027 la capacità produttiva di solare e batterie al litio, contro la concorrenza «disordinata e irrazionale»",
+          "ora": "04:13",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Pechino accelera le regole sui dati ottenuti legalmente per addestrare l'intelligenza artificiale, riferisce la tv di Stato",
+          "ora": "03:58",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "La famiglia reale degli Emirati dona il 49% di World Liberty Financial (criptovalute Trump): quota stimata 130 milioni di dollari, contro 500 iniziali",
+          "ora": "00:41",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Diamanti da laboratorio da tre carati a -30% in un anno, mediano 2.400 dollari: un naturale equivalente ne costa 52.500, circa 22 volte tanto",
+          "ora": "23:05",
+          "fonte": "Wallstreetcn"
+        }
+      ],
+      "sintesi": "Sabato 26 dicembre Milano e Wall Street sono chiuse per il fine settimana. Dominano i costi dell'intelligenza artificiale, tra quotazione rinviata, spese record e domanda di energia; il Giappone attira capitali esteri.",
+      "prospettiva": "Lunedì 28 dicembre riaprono Piazza Affari e Wall Street; Londra chiusa, riapre martedì 29. Il 30 dicembre i verbali della Federal Reserve; il 31 Milano chiusa, Wall Street aperta.",
       "fonti": [
         "Bloomberg Markets",
         "Bloomberg Tech",
-        "CNBC World",
-        "MarketWatch",
-        "SCMP Business"
+        "Japan Times",
+        "Wallstreetcn"
       ],
-      "testo": "📌 FINANZA OGGI — mercoledì 23 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• Aggiornamento: Donald Trump non si impegna a firmare la legge statunitense sui controlli ai chip per la Cina, mentre Pechino valuta nuove restrizioni alle terre rare (11:12, CNBC World)\n\n• I titoli di Stato statunitensi restano stabili in attesa dell'indice PCE di novembre, misura d'inflazione preferita dalla Federal Reserve (11:33, Bloomberg Markets)\n\n• Le banche chiedono alla BCE quasi 53 miliardi di euro, il massimo dal giugno 2016: la liquidità in eccesso scende sotto 2.000 miliardi, prima volta dal 2020 (11:53, Bloomberg Markets)\n\n• Messico: l'inflazione di inizio dicembre sale al 4,68% annuo, sopra il 4,00% atteso e fuori dalla fascia obiettivo; la componente di fondo è al 3,77% (12:17, Bloomberg Markets)\n\n• SpaceX comprerebbe circa 250 miliardi di dollari di chip Nvidia il prossimo anno, secondo quanto riportato: circa un terzo dei ricavi attesi di Nvidia, e Wall Street resta prudente sul titolo (12:20, MarketWatch)\n\n• La rete elettrica statunitense PJM manca ancora l'obiettivo: l'asta per il 2029-2030 resta 16,3 gigawatt sotto il traguardo, con domanda da intelligenza artificiale in crescita (11:52, MarketWatch)\n\n• Il Fondo monetario internazionale approva 1,6 miliardi di dollari per l'Ucraina, ma avverte che il debito resta insostenibile senza una nuova ristrutturazione (09:44, CNBC World)\n\n• Gli Stati Uniti approvano la vendita di Sparkle, unità di cavi sottomarini di Telecom Italia, a un gruppo guidato dal governo italiano (09:02, Bloomberg Tech)\n\n• Humana sale del 65% da inizio anno grazie a Medicare Advantage: il 2027 dirà se il titolo sanitario può ripetere la corsa (12:36, MarketWatch)\n\n• Hong Kong: il regolatore convoca i broker dopo attacchi informatici che quest'anno hanno sottratto circa 100 milioni di dollari di Hong Kong a un centinaio di investitori (09:30, SCMP Business)\n\n• Moderna è il titolo migliore dell'S&P 500 nel 2026, in rialzo di oltre il 730% da inizio anno con 13 sedute chiuse sopra il +10% (11:40, CNBC World)\n\n• I debitori più deboli affrontano scadenze per 2.100 miliardi di dollari: una parete di rifinanziamenti difficile da aggirare per imprese e Stati più fragili (10:40, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nMercati in attesa dei dati statunitensi: rendimenti stabili, chip e terre rare al centro dello scontro tra Washington e Pechino, liquidità BCE in normalizzazione e Piazza Affari all'ultima seduta prima di Natale, con Milano chiusa il 24 e il 25 dicembre.\n\n🔮 PROSPETTIVA\nOggi alle 14:30 italiane l'indice PCE di novembre: atteso +3,7% annuo, componente di fondo +3,3%, con la terza stima del Pil trimestrale, attesa in conferma al +4,3% annualizzato, e gli ordini di beni durevoli di novembre.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, MarketWatch, SCMP Business"
+      "testo": "📌 FINANZA OGGI — sabato 26 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• SoftBank sospende a tempo indeterminato la quotazione di SB Energy: a rischio il centro dati da 8 gigawatt in Ohio per OpenAI, 500 miliardi di dollari, prima fase nel 2028 (02:35, Wallstreetcn)\n\n• Il 56% dei gestori prevede un taglio alle spese di un grande investitore in intelligenza artificiale entro sei mesi (Bank of America): cinque colossi a 239,6 miliardi di dollari nel trimestre, +91% (07:49, Wallstreetcn)\n\n• SpaceX aggiungerà circa 10 gigawatt per centri dati nel 2027, il 37% dei 27 gigawatt di nuova domanda Usa (Jefferies); in Texas progetto a gas da 3,5 gigawatt (03:33, Wallstreetcn)\n\n• Esteri netti compratori di azioni giapponesi per 8.015 miliardi di yen (49,5 miliardi di dollari) al 18 dicembre: +48%, massimo dal 2013 (01:41, Wallstreetcn)\n\n• Bonus invernali medi record nelle grandi imprese giapponesi: 1,04 milioni di yen, quinto rialzo di fila, massimo dal 1981 (06:18, Japan Times)\n\n• Tokyo pagherà il 57% in più per ospitare le truppe Usa: spesa record di 1.660 miliardi di yen in cinque anni dall'esercizio 2027 (23:39, Japan Times)\n\n• La Cina regolerà nel 2027 la capacità produttiva di solare e batterie al litio, contro la concorrenza «disordinata e irrazionale» (04:13, Bloomberg Markets)\n\n• Pechino accelera le regole sui dati ottenuti legalmente per addestrare l'intelligenza artificiale, riferisce la tv di Stato (03:58, Bloomberg Tech)\n\n• La famiglia reale degli Emirati dona il 49% di World Liberty Financial (criptovalute Trump): quota stimata 130 milioni di dollari, contro 500 iniziali (00:41, Wallstreetcn)\n\n• Diamanti da laboratorio da tre carati a -30% in un anno, mediano 2.400 dollari: un naturale equivalente ne costa 52.500, circa 22 volte tanto (23:05, Wallstreetcn)\n\n📊 SINTESI MERCATO\nSabato 26 dicembre Milano e Wall Street sono chiuse per il fine settimana. Dominano i costi dell'intelligenza artificiale, tra quotazione rinviata, spese record e domanda di energia; il Giappone attira capitali esteri.\n\n🔮 PROSPETTIVA\nLunedì 28 dicembre riaprono Piazza Affari e Wall Street; Londra chiusa, riapre martedì 29. Il 30 dicembre i verbali della Federal Reserve; il 31 Milano chiusa, Wall Street aperta.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, Japan Times, Wallstreetcn"
     }
   ]
 }
