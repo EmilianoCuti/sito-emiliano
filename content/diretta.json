@@ -1,6 +1,73 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-28-1000",
+      "data": "2026-12-28",
+      "ora": "10:00",
+      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
+      "voci": [
+        {
+          "testo": "Attacco statunitense a Cuba: Trump parla di colpo di precisione contro un impianto per droni d'attacco e minaccia una risposta più severa a mosse offensive cubane",
+          "ora": "08:06",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Hong Kong in calo dopo Natale: indice Hang Seng -1,5% a 22.354,07 punti alle 15:30 locali, tecnologici -3,7%, tra attacco a Cuba e stretta Usa sui chip cinesi",
+          "ora": "05:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Trump lascerà diventare legge, senza firmarla, la stretta sui chip per intelligenza artificiale alla Cina: tracciamento obbligatorio e limiti più severi alle attrezzature degli alleati",
+          "ora": "08:32",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Singapore incrimina Megaspeed: contestato il trasferimento di 576 server con chip Nvidia da 161,84 milioni di dollari, presunti proventi di reato",
+          "ora": "04:04",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Yen verso 163 per dollaro, minimo da luglio, in scambi sottili di fine anno; investitori in allerta per un possibile intervento ufficiale",
+          "ora": "07:02",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Petrolio stabile nonostante gli attacchi alle petroliere in Medio Oriente e l'attacco a Cuba: i flussi di greggio dal Golfo restano solidi",
+          "ora": "23:05",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Trump attacca la Federal Reserve, «nemico più grande e pericoloso» degli Stati Uniti, e torna a chiedere tassi più bassi",
+          "ora": "02:29",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "India, indice Nifty -3% a dicembre: a rischio l'undicesimo anno di fila di rialzi, dopo il forte recupero di novembre",
+          "ora": "02:43",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Imprese cinesi quotate negli Stati Uniti ai minimi da anni: 3 collocamenti per 157 milioni di dollari nei primi nove mesi, contro 57 per 1,05 miliardi un anno prima",
+          "ora": "23:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "MTN pagherà circa 754 miliardi di naira, 540 milioni di dollari, per altre frequenze in Nigeria, suo mercato più grande",
+          "ora": "08:27",
+          "fonte": "Bloomberg Markets"
+        }
+      ],
+      "sintesi": "Lunedì riaprono Piazza Affari e Wall Street, Londra resta chiusa. Geopolitica e stretta sui chip pesano su Hong Kong e spingono il dollaro, con yen debole e petrolio fermo.",
+      "prospettiva": "Oggi riapertura a Milano e New York; martedì 29 Londra torna alle contrattazioni. Il 30 verbali della Federal Reserve e ultima seduta dell'anno a Milano, il 31 indici cinesi dei responsabili degli acquisti.",
+      "fonti": [
+        "Bloomberg Markets",
+        "CNBC World",
+        "Japan Times",
+        "SCMP Business"
+      ],
+      "testo": "📌 FINANZA OGGI — lunedì 28 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Attacco statunitense a Cuba: Trump parla di colpo di precisione contro un impianto per droni d'attacco e minaccia una risposta più severa a mosse offensive cubane (08:06, CNBC World)\n\n• Hong Kong in calo dopo Natale: indice Hang Seng -1,5% a 22.354,07 punti alle 15:30 locali, tecnologici -3,7%, tra attacco a Cuba e stretta Usa sui chip cinesi (05:00, SCMP Business)\n\n• Trump lascerà diventare legge, senza firmarla, la stretta sui chip per intelligenza artificiale alla Cina: tracciamento obbligatorio e limiti più severi alle attrezzature degli alleati (08:32, Japan Times)\n\n• Singapore incrimina Megaspeed: contestato il trasferimento di 576 server con chip Nvidia da 161,84 milioni di dollari, presunti proventi di reato (04:04, CNBC World)\n\n• Yen verso 163 per dollaro, minimo da luglio, in scambi sottili di fine anno; investitori in allerta per un possibile intervento ufficiale (07:02, Bloomberg Markets)\n\n• Petrolio stabile nonostante gli attacchi alle petroliere in Medio Oriente e l'attacco a Cuba: i flussi di greggio dal Golfo restano solidi (23:05, Bloomberg Markets)\n\n• Trump attacca la Federal Reserve, «nemico più grande e pericoloso» degli Stati Uniti, e torna a chiedere tassi più bassi (02:29, CNBC World)\n\n• India, indice Nifty -3% a dicembre: a rischio l'undicesimo anno di fila di rialzi, dopo il forte recupero di novembre (02:43, Bloomberg Markets)\n\n• Imprese cinesi quotate negli Stati Uniti ai minimi da anni: 3 collocamenti per 157 milioni di dollari nei primi nove mesi, contro 57 per 1,05 miliardi un anno prima (23:00, SCMP Business)\n\n• MTN pagherà circa 754 miliardi di naira, 540 milioni di dollari, per altre frequenze in Nigeria, suo mercato più grande (08:27, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nLunedì riaprono Piazza Affari e Wall Street, Londra resta chiusa. Geopolitica e stretta sui chip pesano su Hong Kong e spingono il dollaro, con yen debole e petrolio fermo.\n\n🔮 PROSPETTIVA\nOggi riapertura a Milano e New York; martedì 29 Londra torna alle contrattazioni. Il 30 verbali della Federal Reserve e ultima seduta dell'anno a Milano, il 31 indici cinesi dei responsabili degli acquisti.\n\n— Fonti: Bloomberg Markets, CNBC World, Japan Times, SCMP Business"
+    },
+    {
       "slug": "2026-12-27-1800",
       "data": "2026-12-27",
       "ora": "18:00",
@@ -98,72 +165,6 @@
         "Wallstreetcn"
       ],
       "testo": "📌 FINANZA OGGI — domenica 27 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• Pechino chiude le due indagini sulle barriere commerciali statunitensi aperte il 27 marzo e prorogate il 27 settembre: conclusioni finali adottate, non ancora pubblicate, su catene industriali e prodotti verdi. Segue la proroga di sei mesi della tregua, fino al 10 luglio; risposta su tecnologia e dazi ancora aperta (09:31, Bloomberg Markets)\n\n• Oro, Amundi: le banche centrali possono restare vicino a 1.000 tonnellate annue di acquisti, con più compratori emergenti, acquisti singoli più piccoli e sensibili al prezzo. Nel terzo trimestre oltre 300 tonnellate, 675 nei primi nove mesi; sopra 5.000 dollari a fine 2027 resta possibile (11:40, Wallstreetcn)\n\n• Regno Unito, dal 6 aprile 2027 i profitti da affitto in Inghilterra, Galles e Irlanda del Nord saranno tassati dal 24% al 49%, contro il 20-45% attuale: le riforme 2027-2028 possono ridurre ancora i rendimenti degli investitori di Hong Kong e Cina continentale, soprattutto in Inghilterra (09:00, SCMP Business)\n\n• Israele colpisce la Bekaa orientale dopo l'uccisione del capo militare di Hezbollah Bilal Abu Issa a sud di Beirut: più di 17 attacchi con otto caccia, edificio distrutto a Nabi Chit dopo un avviso di evacuazione a 300 metri. Beirut parla di pericolosa escalation (11:26, Japan Times)\n\n• Riad, i detriti di un missile da crociera Houthi intercettato uccidono due donne e feriscono 24 persone: prime vittime nella capitale saudita dall'attacco di ottobre all'aeroporto, con più di una dozzina di morti. Gli Houthi rivendicano tre operazioni contro l'Arabia Saudita (12:38, Japan Times)\n\n• Giappone, il Partito liberal-democratico vuole ridurre la presenza della premier Takaichi in Parlamento e limitare le sedute della commissione bilancio, che possono richiederla fino a sette ore al giorno: riforma per la sessione ordinaria di gennaio, opposizione critica sul controllo del governo (11:08, Japan Times)\n\n• Aggiornamento: SK hynix avvia in anticipo le HBM4E a 8 strati, ma le prime unità servono alla qualificazione dei clienti, non alle consegne in volume legate alla Rubin Ultra di Nvidia dal secondo semestre 2027; Samsung punta a marzo 2027 con la versione a 12 strati (09:13, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nDomenica Milano e Wall Street chiuse, finestra magra e senza prezzi nuovi: tregua commerciale fragile tra Cina e Stati Uniti, domanda ufficiale di oro e rischio geopolitico tra Libano e Arabia Saudita, memorie per l'intelligenza artificiale al centro.\n\n🔮 PROSPETTIVA\nLunedì 28 riaprono Piazza Affari e Wall Street, Londra chiusa fino a martedì 29; il 30 i verbali della Federal Reserve, il 31 gli indici cinesi dei responsabili degli acquisti, Milano chiusa e Wall Street regolare, dal 1° gennaio divieto europeo sul gas russo.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, Japan Times, SCMP Business, Wallstreetcn"
-    },
-    {
-      "slug": "2026-12-27-1000",
-      "data": "2026-12-27",
-      "ora": "10:00",
-      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
-      "voci": [
-        {
-          "testo": "Utili industriali cinesi +14,8% a gennaio-novembre, a 7.454,85 miliardi di yuan; elettronica raddoppiata (+1,0 volte), contributo 10,0 punti; novembre +4,9%",
-          "ora": "02:02",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Attacchi con intelligenza artificiale ai conti di oltre 50 istituti di pagamento cinesi il 24 dicembre: una società perde diversi milioni di yuan; sicurezza bancaria fino a 25 miliardi di dollari",
-          "ora": "01:11",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "SK hynix avvia in anticipo la produzione in serie HBM4E a 8 strati da 32 gigabit, oltre 16 gigabit al secondo, efficienza +20%; fornitura non ancora datata",
-          "ora": "03:38",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "JPMorgan: sei colossi dell'intelligenza artificiale, disavanzo di cassa libera di 930 miliardi di dollari nel 2026-2028, picco 475 miliardi nel 2027; investimenti 2026 quasi doppi, 914 miliardi",
-          "ora": "06:09",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Il gruppo cinese dei titoli propone più coordinamento tra fondi statali di stabilizzazione e liquidità della banca centrale contro volatilità anomala",
-          "ora": "04:15",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Giappone: a gennaio elettricità standard -713/910 yen e gas -179/236 yen su dicembre, annunciano le società di energia",
-          "ora": "01:41",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Takaichi difende la politica fiscale «proattiva» nonostante le critiche alla bozza di bilancio record da 151.700 miliardi di yen",
-          "ora": "01:33",
-          "fonte": "Japan Times"
-        },
-        {
-          "testo": "Case nel mondo, prezzi reali -1,5% annuo nel secondo trimestre, sedicesimo calo di fila: serie più lunga nei dati Bri dal 2008",
-          "ora": "05:04",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Morgan Stanley: 11 temi per il 2027, 7 sull'intelligenza artificiale; centri dati Usa, domanda 116 gigawatt nel 2026-2028, carenza 38-56",
-          "ora": "02:54",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "PIMCO: finanziamenti intelligenza artificiale oltre 1.000 miliardi di dollari nel 2026, quattro volte il 2025; servizi in rete a circa 70 punti base in più",
-          "ora": "07:09",
-          "fonte": "Wallstreetcn"
-        }
-      ],
-      "sintesi": "Domenica Milano e Wall Street chiuse. Dominano costi e rischi dell'intelligenza artificiale, tra memorie, cassa e sicurezza dei pagamenti; utili cinesi sostenuti dall'elettronica.",
-      "prospettiva": "Lunedì 28 riaprono Piazza Affari e Wall Street; Londra chiusa fino a martedì 29. Il 30 verbali Federal Reserve, il 31 indici cinesi dei responsabili degli acquisti; entro il 1° gennaio firma Usa sui chip.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Japan Times",
-        "Wallstreetcn"
-      ],
-      "testo": "📌 FINANZA OGGI — domenica 27 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Utili industriali cinesi +14,8% a gennaio-novembre, a 7.454,85 miliardi di yuan; elettronica raddoppiata (+1,0 volte), contributo 10,0 punti; novembre +4,9% (02:02, Wallstreetcn)\n\n• Attacchi con intelligenza artificiale ai conti di oltre 50 istituti di pagamento cinesi il 24 dicembre: una società perde diversi milioni di yuan; sicurezza bancaria fino a 25 miliardi di dollari (01:11, Wallstreetcn)\n\n• SK hynix avvia in anticipo la produzione in serie HBM4E a 8 strati da 32 gigabit, oltre 16 gigabit al secondo, efficienza +20%; fornitura non ancora datata (03:38, Wallstreetcn)\n\n• JPMorgan: sei colossi dell'intelligenza artificiale, disavanzo di cassa libera di 930 miliardi di dollari nel 2026-2028, picco 475 miliardi nel 2027; investimenti 2026 quasi doppi, 914 miliardi (06:09, Wallstreetcn)\n\n• Il gruppo cinese dei titoli propone più coordinamento tra fondi statali di stabilizzazione e liquidità della banca centrale contro volatilità anomala (04:15, Bloomberg Markets)\n\n• Giappone: a gennaio elettricità standard -713/910 yen e gas -179/236 yen su dicembre, annunciano le società di energia (01:41, Japan Times)\n\n• Takaichi difende la politica fiscale «proattiva» nonostante le critiche alla bozza di bilancio record da 151.700 miliardi di yen (01:33, Japan Times)\n\n• Case nel mondo, prezzi reali -1,5% annuo nel secondo trimestre, sedicesimo calo di fila: serie più lunga nei dati Bri dal 2008 (05:04, Wallstreetcn)\n\n• Morgan Stanley: 11 temi per il 2027, 7 sull'intelligenza artificiale; centri dati Usa, domanda 116 gigawatt nel 2026-2028, carenza 38-56 (02:54, Wallstreetcn)\n\n• PIMCO: finanziamenti intelligenza artificiale oltre 1.000 miliardi di dollari nel 2026, quattro volte il 2025; servizi in rete a circa 70 punti base in più (07:09, Wallstreetcn)\n\n📊 SINTESI MERCATO\nDomenica Milano e Wall Street chiuse. Dominano costi e rischi dell'intelligenza artificiale, tra memorie, cassa e sicurezza dei pagamenti; utili cinesi sostenuti dall'elettronica.\n\n🔮 PROSPETTIVA\nLunedì 28 riaprono Piazza Affari e Wall Street; Londra chiusa fino a martedì 29. Il 30 verbali Federal Reserve, il 31 indici cinesi dei responsabili degli acquisti; entro il 1° gennaio firma Usa sui chip.\n\n— Fonti: Bloomberg Markets, Japan Times, Wallstreetcn"
     }
   ]
 }
