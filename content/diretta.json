@@ -1,6 +1,78 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-29-1800",
+      "data": "2026-12-29",
+      "ora": "18:00",
+      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
+      "voci": [
+        {
+          "testo": "Google conferma l'intrusione del 24-25 dicembre, sfruttando credenziali di un dipendente: rubate copie del codice di Gemini 4 Hydrogen e Gemini 4 Carbon nessuna prova di manomissione o accesso ai dati dei clienti, titolo -1,06%",
+          "ora": "15:59",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "L'Italia rinuncia alla candidatura ai fondi europei per un grande centro dati per l'intelligenza artificiale: dubbi sulla domanda, secondo fonti citate da Bloomberg",
+          "ora": "15:06",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Wall Street apre in calo tra tensioni sui chip per l'intelligenza artificiale e attacco Usa a Cuba: timori di ritorsioni cinesi sulla legge che limita gli acquisti di chip avanzati",
+          "ora": "13:41",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Hormuz, Trump rivendica il «controllo totale» dello stretto l'Iran dubita dell'impegno di Washington nei colloqui; decine di navi attaccate dal 14 dicembre",
+          "ora": "13:00",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Case Usa in raffreddamento a ottobre: indice FHFA -0,6% mensile contro attese di +0,1%, +1,5% annuo; Case-Shiller 20 città +2,45% annuo, prezzi reali in calo da 17 mesi",
+          "ora": "15:29",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Cinque amministratori delegati tecnologici, tra cui Musk, Altman e Pichai, testimonieranno il 9 febbraio alla Camera Usa sulla sicurezza dell'intelligenza artificiale",
+          "ora": "16:03",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Banche d'investimento, 2027 più difficile: ricavi in rallentamento, Goldman Sachs e Morgan Stanley più esposte; rischio principale la sicurezza informatica; meglio posizionate UBS e Barclays",
+          "ora": "16:29",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Ristorazione Usa in crisi: richieste di protezione dai creditori oltre i livelli della pandemia, centinaia di locali coinvolti; nel 2027 atteso uno dei cinque anni peggiori in tre decenni",
+          "ora": "15:28",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "IonQ entrerà nell'indice S&P MidCap 400 al posto di Equitable Holdings, titolo in rialzo; Nvidia stabile tra i dubbi sull'intelligenza artificiale",
+          "ora": "14:26",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Tata Trusts, via libera del regolatore a nominare tre amministratori entro il 15 gennaio: si allenta lo stallo sulla quotazione della holding da 185 miliardi di dollari",
+          "ora": "16:17",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Shopify ai massimi storici in Canada nel mese, spinta da vendite online in crescita e ottimismo sull'intelligenza artificiale applicata al commercio elettronico",
+          "ora": "13:39",
+          "fonte": "Bloomberg Tech"
+        }
+      ],
+      "sintesi": "La sicurezza dell'intelligenza artificiale domina la seduta, dal furto del codice Gemini alla rinuncia italiana sul centro dati europeo. Cuba e Hormuz tengono alta la tensione geopolitica, mentre le case Usa si raffreddano.",
+      "prospettiva": "Stasera alle 19:00 asta Treasury a sette anni da 44 miliardi di dollari. Domani 30 dicembre ultima seduta dell'anno a Milano, dati italiani su fiducia e prezzi e verbali della Federal Reserve alle 20:00; il 31 Milano chiusa.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Bloomberg Tech",
+        "CNBC World",
+        "Wallstreetcn"
+      ],
+      "testo": "📌 FINANZA OGGI — martedì 29 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Google conferma l'intrusione del 24-25 dicembre, sfruttando credenziali di un dipendente: rubate copie del codice di Gemini 4 Hydrogen e Gemini 4 Carbon nessuna prova di manomissione o accesso ai dati dei clienti, titolo -1,06% (15:59, Wallstreetcn)\n\n• L'Italia rinuncia alla candidatura ai fondi europei per un grande centro dati per l'intelligenza artificiale: dubbi sulla domanda, secondo fonti citate da Bloomberg (15:06, Bloomberg Tech)\n\n• Wall Street apre in calo tra tensioni sui chip per l'intelligenza artificiale e attacco Usa a Cuba: timori di ritorsioni cinesi sulla legge che limita gli acquisti di chip avanzati (13:41, Bloomberg Markets)\n\n• Hormuz, Trump rivendica il «controllo totale» dello stretto l'Iran dubita dell'impegno di Washington nei colloqui; decine di navi attaccate dal 14 dicembre (13:00, CNBC World)\n\n• Case Usa in raffreddamento a ottobre: indice FHFA -0,6% mensile contro attese di +0,1%, +1,5% annuo; Case-Shiller 20 città +2,45% annuo, prezzi reali in calo da 17 mesi (15:29, Wallstreetcn)\n\n• Cinque amministratori delegati tecnologici, tra cui Musk, Altman e Pichai, testimonieranno il 9 febbraio alla Camera Usa sulla sicurezza dell'intelligenza artificiale (16:03, Bloomberg Tech)\n\n• Banche d'investimento, 2027 più difficile: ricavi in rallentamento, Goldman Sachs e Morgan Stanley più esposte; rischio principale la sicurezza informatica; meglio posizionate UBS e Barclays (16:29, Bloomberg Tech)\n\n• Ristorazione Usa in crisi: richieste di protezione dai creditori oltre i livelli della pandemia, centinaia di locali coinvolti; nel 2027 atteso uno dei cinque anni peggiori in tre decenni (15:28, Wallstreetcn)\n\n• IonQ entrerà nell'indice S&P MidCap 400 al posto di Equitable Holdings, titolo in rialzo; Nvidia stabile tra i dubbi sull'intelligenza artificiale (14:26, Bloomberg Tech)\n\n• Tata Trusts, via libera del regolatore a nominare tre amministratori entro il 15 gennaio: si allenta lo stallo sulla quotazione della holding da 185 miliardi di dollari (16:17, Bloomberg Markets)\n\n• Shopify ai massimi storici in Canada nel mese, spinta da vendite online in crescita e ottimismo sull'intelligenza artificiale applicata al commercio elettronico (13:39, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nLa sicurezza dell'intelligenza artificiale domina la seduta, dal furto del codice Gemini alla rinuncia italiana sul centro dati europeo. Cuba e Hormuz tengono alta la tensione geopolitica, mentre le case Usa si raffreddano.\n\n🔮 PROSPETTIVA\nStasera alle 19:00 asta Treasury a sette anni da 44 miliardi di dollari. Domani 30 dicembre ultima seduta dell'anno a Milano, dati italiani su fiducia e prezzi e verbali della Federal Reserve alle 20:00; il 31 Milano chiusa.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
+    },
+    {
       "slug": "2026-12-29-1400",
       "data": "2026-12-29",
       "ora": "14:00",
@@ -138,68 +210,6 @@
         "Wallstreetcn"
       ],
       "testo": "📌 FINANZA OGGI — martedì 29 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Aggiornamento: Trump definisce «successo completo» l'attacco a Cuba, dice che L'Avana era una «minaccia diretta» e lascia sul tavolo nuove azioni militari (08:38, CNBC World)\n\n• Asia in rialzo: Hang Seng +0,50%, tecnologici di Hong Kong +0,48%, Shanghai +0,25%, Shenzhen +0,42% e ChiNext +0,23% (08:31, Wallstreetcn)\n\n• Yen a 162,62 per dollaro a Tokyo dopo il minimo di lunedì a 162,91, il più debole da luglio; per gli strateghi un intervento giapponese scatterebbe oltre 165 (07:55, Wallstreetcn)\n\n• OpenAI, obiettivo 2027 a rischio: ricavi promessi 105 miliardi di dollari, ritmo annualizzato a novembre 50 miliardi, crescita mensile 3% contro l'11% necessario; divario 44 miliardi (00:13, Wallstreetcn)\n\n• Dazi Usa sul Canada: dal 1° gennaio le tariffe su auto e componenti potrebbero raddoppiare al 50% dal 25% attuale, ma manca ancora l'ordine esecutivo di Trump (23:17, Wallstreetcn)\n\n• Stati Uniti, stima GDPNow sul quarto trimestre scesa allo 0,78% annualizzato dal 3,1% di inizio dicembre; la domanda privata interna resta però al 3,11% (03:03, Wallstreetcn)\n\n• Asta di titoli Usa a cinque anni da 70 miliardi di dollari debole: rendimento 4,888% e domanda 2,260 volte l'offerta, minimo da settembre (23:17, Wallstreetcn)\n\n• Hong Kong, debutto forte per Alkaidsemi: il progettista di chip chiude a 51,30 dollari locali, +94,3% sul prezzo di collocamento di 26,40 (02:29, SCMP Business)\n\n• Farmaci innovativi cinesi, licenze record: accordi per 162 miliardi di dollari da gennaio a metà dicembre, oltre metà del totale mondiale e 63% degli anticipi globali (07:24, Wallstreetcn)\n\n• Giappone, prezzi alimentari ancora in salita: 4.445 prodotti rincareranno nel primo trimestre 2027, dopo 20.368 aumenti nel 2026 (07:50, Japan Times)\n\n📊 SINTESI MERCATO\nCuba resta il rischio principale, ma l'Asia chiude in rialzo e Hong Kong premia i chip. Yen debole e domanda scarsa per i titoli Usa tengono alta la tensione sui tassi.\n\n🔮 PROSPETTIVA\nOggi Londra torna alle contrattazioni. Il 30 verbali della Federal Reserve e ultima seduta dell'anno a Milano; il 31 indici cinesi dei responsabili degli acquisti, Milano chiusa. Il 1° gennaio possibile raddoppio dei dazi Usa sulle auto canadesi.\n\n— Fonti: CNBC World, Japan Times, SCMP Business, Wallstreetcn"
-    },
-    {
-      "slug": "2026-12-28-1800",
-      "data": "2026-12-28",
-      "ora": "18:00",
-      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
-      "voci": [
-        {
-          "testo": "Aggiornamento: Cuba rompe le relazioni diplomatiche con gli Stati Uniti, chiede riunioni urgenti di Assemblea generale e Consiglio di sicurezza Onu e nega negoziati con Washington; circa 6.000 persone erano nella zona colpita all'Avana, un ferito",
-          "ora": "14:30",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Trump definisce un successo l'attacco alla struttura per droni d'attacco aerei e navali all'Avana e avverte Cuba: in caso di ritorsione, la risposta statunitense sarà più severa",
-          "ora": "15:52",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Difesa in rialzo a Wall Street dopo l'attacco a Cuba, con Lockheed Martin tra i titoli in salita; Nvidia cede sulla stretta ai chip per la Cina e Coinbase scende dopo l'attacco informatico del 25 dicembre, con una piccola somma aziendale sottratta",
-          "ora": "14:28",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Goldman Sachs, nuovo scenario 2027 per la Federal Reserve: due rialzi dei tassi e poi un taglio a sorpresa entro fine anno; la banca è meno ottimista su lavoro e mercato immobiliare",
-          "ora": "15:01",
-          "fonte": "MarketWatch"
-        },
-        {
-          "testo": "Morgan Stanley vede la Federal Reserve alzare i tassi a gennaio, marzo e aprile 2027, fino al 4,75%-5,00%, con inflazione di fondo ancora sopra il 3%; per il 2027 preferisce titoli ciclici e vende i difensivi",
-          "ora": "13:32",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Strategy sospende gli acquisti di bitcoin dopo otto settimane consecutive e riacquista 243 milioni di dollari di azioni privilegiate; le perdite non realizzate salgono a circa 23 miliardi di dollari",
-          "ora": "15:11",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Aggiornamento: in tre giorni di Natale incidenti informatici in banche di 10 Paesi; a Singapore Maybank segnala circa 1.160 clienti colpiti, 138 con trasferimenti non autorizzati per 227.000 dollari locali",
-          "ora": "13:47",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Electrolux, attacco informatico ai negozi in linea australiani: i pirati possono aver raccolto dati delle carte di credito dei clienti per quasi quattro mesi",
-          "ora": "14:13",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Tata Trusts, il regolatore degli enti benefici chiede di risolvere le dispute interne entro il 15 gennaio: pressione sul maggiore azionista della capogruppo Tata",
-          "ora": "15:06",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Wall Street in calo, tre indici principali sotto l'1% e semiconduttori oltre -1%: Nvidia oltre -2%, Micron oltre -3%; terre rare in controtendenza, Critical Metals oltre +20%, crociere in calo fino al 4%",
-          "ora": "16:31",
-          "fonte": "Wallstreetcn"
-        }
-      ],
-      "sintesi": "Milano e Wall Street riaperte, Londra chiusa: Cuba e chip spingono difesa e dollaro e pesano su tecnologici e criptovalute, mentre le banche centrali restano il nodo del 2027.",
-      "prospettiva": "Martedì 29 Londra torna alle contrattazioni. Il 30 verbali della Federal Reserve e ultima seduta dell'anno a Milano; il 31 indici cinesi dei responsabili degli acquisti, Milano chiusa e Wall Street regolare. Il 15 gennaio scadenza Tata Trusts.",
-      "fonti": "4 voci",
-      "testo": "📌 FINANZA OGGI — lunedì 28 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Aggiornamento: Cuba rompe le relazioni diplomatiche con gli Stati Uniti, chiede riunioni urgenti di Assemblea generale e Consiglio di sicurezza Onu e nega negoziati con Washington; circa 6.000 persone erano nella zona colpita all'Avana, un ferito (14:30, Wallstreetcn)\n\n• Trump definisce un successo l'attacco alla struttura per droni d'attacco aerei e navali all'Avana e avverte Cuba: in caso di ritorsione, la risposta statunitense sarà più severa (15:52, Bloomberg Markets)\n\n• Difesa in rialzo a Wall Street dopo l'attacco a Cuba, con Lockheed Martin tra i titoli in salita; Nvidia cede sulla stretta ai chip per la Cina e Coinbase scende dopo l'attacco informatico del 25 dicembre, con una piccola somma aziendale sottratta (14:28, Bloomberg Markets)\n\n• Goldman Sachs, nuovo scenario 2027 per la Federal Reserve: due rialzi dei tassi e poi un taglio a sorpresa entro fine anno; la banca è meno ottimista su lavoro e mercato immobiliare (15:01, MarketWatch)\n\n• Morgan Stanley vede la Federal Reserve alzare i tassi a gennaio, marzo e aprile 2027, fino al 4,75%-5,00%, con inflazione di fondo ancora sopra il 3%; per il 2027 preferisce titoli ciclici e vende i difensivi (13:32, Wallstreetcn)\n\n• Strategy sospende gli acquisti di bitcoin dopo otto settimane consecutive e riacquista 243 milioni di dollari di azioni privilegiate; le perdite non realizzate salgono a circa 23 miliardi di dollari (15:11, Bloomberg Tech)\n\n• Aggiornamento: in tre giorni di Natale incidenti informatici in banche di 10 Paesi; a Singapore Maybank segnala circa 1.160 clienti colpiti, 138 con trasferimenti non autorizzati per 227.000 dollari locali (13:47, Wallstreetcn)\n\n• Electrolux, attacco informatico ai negozi in linea australiani: i pirati possono aver raccolto dati delle carte di credito dei clienti per quasi quattro mesi (14:13, Bloomberg Tech)\n\n• Tata Trusts, il regolatore degli enti benefici chiede di risolvere le dispute interne entro il 15 gennaio: pressione sul maggiore azionista della capogruppo Tata (15:06, Bloomberg Markets)\n\n• Wall Street in calo, tre indici principali sotto l'1% e semiconduttori oltre -1%: Nvidia oltre -2%, Micron oltre -3%; terre rare in controtendenza, Critical Metals oltre +20%, crociere in calo fino al 4% (16:31, Wallstreetcn)\n\n📊 SINTESI MERCATO\nMilano e Wall Street riaperte, Londra chiusa: Cuba e chip spingono difesa e dollaro e pesano su tecnologici e criptovalute, mentre le banche centrali restano il nodo del 2027.\n\n🔮 PROSPETTIVA\nMartedì 29 Londra torna alle contrattazioni. Il 30 verbali della Federal Reserve e ultima seduta dell'anno a Milano; il 31 indici cinesi dei responsabili degli acquisti, Milano chiusa e Wall Street regolare. Il 15 gennaio scadenza Tata Trusts.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, MarketWatch, Wallstreetcn"
     }
   ]
 }
