@@ -1,6 +1,73 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-30-1000",
+      "data": "2026-12-30",
+      "ora": "10:00",
+      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
+      "voci": [
+        {
+          "testo": "Borse europee in rialzo nell'ultima seduta completa del 2026: verso il quarto guadagno annuale consecutivo, il primo filotto in oltre un decennio",
+          "ora": "08:29",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Samsung chiude il trimestre peggiore dal 2000, 26 anni: il peggioramento del sentiment sull'intelligenza artificiale offusca le prospettive degli utili dei chip di memoria",
+          "ora": "03:03",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "SK Hynix spenderà circa 7 miliardi di dollari in apparecchiature per chip di ASML, tecnologia ultravioletta profonda",
+          "ora": "08:21",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Oracle prepara fino a 15,7 miliardi di dollari da Broadcom per i chip personalizzati di OpenAI, da noleggiare a OpenAI e ridurre la dipendenza da Nvidia",
+          "ora": "06:23",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Rendimenti dei titoli Usa in rialzo in attesa dei verbali di dicembre della Federal Reserve: gli operatori valutano un possibile rialzo dei tassi a gennaio",
+          "ora": "07:49",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Yen scatta dello 0,4% a 162,05 per dollaro in scambi sottili: mercato in allerta per un possibile intervento giapponese a sostegno della valuta",
+          "ora": "05:37",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Oro verso il calo annuale più ripido in 13 anni: -18% da inizio anno, a 3.548 dollari l'oncia dopo il record oltre 5.626 dollari di gennaio",
+          "ora": "08:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Huawei, vendite record nel 2026: 1.000 miliardi di yuan, circa 150 miliardi di dollari; investimenti per superare i colli di bottiglia dell'offerta di chip",
+          "ora": "04:03",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Cina, sussidio auto elettriche ampliato: sconto del 12%, fino a 20.000 yuan (2.980 dollari) per chi compra la prima auto elettrica",
+          "ora": "03:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Corea del Sud, regolatori bloccano l'acquisto da parte di Naver della maggiore piattaforma cripto del paese: operazione valutata oltre 10 miliardi di dollari",
+          "ora": "03:00",
+          "fonte": "Bloomberg Tech"
+        }
+      ],
+      "sintesi": "L'Europa chiude l'anno in rialzo, ma i chip di memoria pagano i dubbi sull'intelligenza artificiale. Yen, oro e rendimenti Usa restano i termometri da seguire in questa chiusura di fine anno.",
+      "prospettiva": "Oggi ultima seduta dell'anno a Milano e verbali della Federal Reserve alle 20:00 italiane. Il 31 Milano chiusa e Wall Street a orario regolare; il 1° gennaio entrambe chiuse.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Bloomberg Tech",
+        "CNBC World",
+        "SCMP Business"
+      ],
+      "testo": "📌 FINANZA OGGI — mercoledì 30 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Borse europee in rialzo nell'ultima seduta completa del 2026: verso il quarto guadagno annuale consecutivo, il primo filotto in oltre un decennio (08:29, Bloomberg Tech)\n\n• Samsung chiude il trimestre peggiore dal 2000, 26 anni: il peggioramento del sentiment sull'intelligenza artificiale offusca le prospettive degli utili dei chip di memoria (03:03, Bloomberg Markets)\n\n• SK Hynix spenderà circa 7 miliardi di dollari in apparecchiature per chip di ASML, tecnologia ultravioletta profonda (08:21, Bloomberg Tech)\n\n• Oracle prepara fino a 15,7 miliardi di dollari da Broadcom per i chip personalizzati di OpenAI, da noleggiare a OpenAI e ridurre la dipendenza da Nvidia (06:23, CNBC World)\n\n• Rendimenti dei titoli Usa in rialzo in attesa dei verbali di dicembre della Federal Reserve: gli operatori valutano un possibile rialzo dei tassi a gennaio (07:49, CNBC World)\n\n• Yen scatta dello 0,4% a 162,05 per dollaro in scambi sottili: mercato in allerta per un possibile intervento giapponese a sostegno della valuta (05:37, Bloomberg Markets)\n\n• Oro verso il calo annuale più ripido in 13 anni: -18% da inizio anno, a 3.548 dollari l'oncia dopo il record oltre 5.626 dollari di gennaio (08:00, SCMP Business)\n\n• Huawei, vendite record nel 2026: 1.000 miliardi di yuan, circa 150 miliardi di dollari; investimenti per superare i colli di bottiglia dell'offerta di chip (04:03, Bloomberg Tech)\n\n• Cina, sussidio auto elettriche ampliato: sconto del 12%, fino a 20.000 yuan (2.980 dollari) per chi compra la prima auto elettrica (03:00, SCMP Business)\n\n• Corea del Sud, regolatori bloccano l'acquisto da parte di Naver della maggiore piattaforma cripto del paese: operazione valutata oltre 10 miliardi di dollari (03:00, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nL'Europa chiude l'anno in rialzo, ma i chip di memoria pagano i dubbi sull'intelligenza artificiale. Yen, oro e rendimenti Usa restano i termometri da seguire in questa chiusura di fine anno.\n\n🔮 PROSPETTIVA\nOggi ultima seduta dell'anno a Milano e verbali della Federal Reserve alle 20:00 italiane. Il 31 Milano chiusa e Wall Street a orario regolare; il 1° gennaio entrambe chiuse.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, SCMP Business"
+    },
+    {
       "slug": "2026-12-29-1800",
       "data": "2026-12-29",
       "ora": "18:00",
@@ -143,73 +210,6 @@
         "Wallstreetcn"
       ],
       "testo": "📌 FINANZA OGGI — martedì 29 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• Titoli di Stato sotto pressione dopo Cuba: rendimento Usa a dieci anni salito fino al 5,10%, +8 punti base; Giappone al 2,80%, Regno Unito al 5,12%, Germania al 3,32% (11:36, Wallstreetcn)\n\n• Asia in rialzo nonostante Cuba: indice MSCI Asia-Pacifico +1,1%, semiconduttori regionali +2,2%; Europa in apertura positiva, Ftse 100 +0,3%, Cac 40 +0,05%, Dax +0,18% (09:56, Wallstreetcn)\n\n• TSMC, Morgan Stanley vede ricavi 2027 a 7,54 migliaia di miliardi di dollari taiwanesi, +34,4%, e possibili rincari del 5%-10% sui processi avanzati per la domanda di intelligenza artificiale (12:37, Wallstreetcn)\n\n• Goldman Sachs taglia la stima di crescita Usa del quarto trimestre all'1,9% annualizzato, -0,3 punti: a novembre deficit commerciale di beni salito a 162,7 miliardi di dollari (12:14, Wallstreetcn)\n\n• Petrolio russo a sconto record: alcuni carichi trattati sotto 50 dollari al barile, mentre le spedizioni dal Medio Oriente aumentano l'offerta alternativa e pesano sui prezzi internazionali (11:57, Bloomberg Markets)\n\n• Hong Kong, case in calo per il secondo mese: indice dei prezzi residenziali privati -0,72% a novembre a 315,9, pur restando +5,76% su base annua; affitti ai massimi (11:00, SCMP Business)\n\n• Michael Burry: «La bolla dell'intelligenza artificiale è scoppiata», ma non è ancora il momento di vendere allo scoperto Nvidia; riaperta una posizione corta su Palantir, valutata quasi 500 miliardi di dollari (09:27, Wallstreetcn)\n\n• Ping An Life sale al 25,10% delle azioni H di Agricultural Bank of China dopo l'acquisto di 72,898 milioni di titoli il 22 dicembre a 6,7906 dollari di Hong Kong in media (09:17, Wallstreetcn)\n\n• Leapmotor raggiunge un milione di auto vendute nel 2026, con vendite estere in crescita di oltre il 240%; obiettivo 2027 fissato a 1,4 milioni di veicoli nel mondo (11:10, Wallstreetcn)\n\n• Liberty Global cede ad Ardian la quota di maggioranza in Wyre, banda larga belga, per 711 milioni di euro: operazione per ridurre il debito prima della quotazione delle attività Benelux prevista nel 2027 (12:25, Bloomberg Tech)\n\n• Haote Energy Saving prepara ordini da mercoledì per quella che potrebbe essere la prima quotazione di Hong Kong del 2027: raccolta attesa 300-400 milioni di dollari locali, debutto il 12 gennaio (12:25, SCMP Business)\n\n📊 SINTESI MERCATO\nLe Borse asiatiche ed europee assorbono l'attacco a Cuba e premiano i chip, ma i rendimenti salgono su entrambe le sponde dell'Atlantico. Il petrolio russo a forte sconto e il deficit Usa in aumento tengono il quadro fragile.\n\n🔮 PROSPETTIVA\nDomani 30 dicembre verbali della Federal Reserve e ultima seduta dell'anno a Milano; il 31 indici cinesi dei responsabili degli acquisti, Milano chiusa. Il 12 gennaio debutto atteso di Haote a Hong Kong.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, SCMP Business, Wallstreetcn"
-    },
-    {
-      "slug": "2026-12-29-1000",
-      "data": "2026-12-29",
-      "ora": "10:00",
-      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
-      "voci": [
-        {
-          "testo": "Aggiornamento: Trump definisce «successo completo» l'attacco a Cuba, dice che L'Avana era una «minaccia diretta» e lascia sul tavolo nuove azioni militari",
-          "ora": "08:38",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Asia in rialzo: Hang Seng +0,50%, tecnologici di Hong Kong +0,48%, Shanghai +0,25%, Shenzhen +0,42% e ChiNext +0,23%",
-          "ora": "08:31",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Yen a 162,62 per dollaro a Tokyo dopo il minimo di lunedì a 162,91, il più debole da luglio; per gli strateghi un intervento giapponese scatterebbe oltre 165",
-          "ora": "07:55",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "OpenAI, obiettivo 2027 a rischio: ricavi promessi 105 miliardi di dollari, ritmo annualizzato a novembre 50 miliardi, crescita mensile 3% contro l'11% necessario; divario 44 miliardi",
-          "ora": "00:13",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Dazi Usa sul Canada: dal 1° gennaio le tariffe su auto e componenti potrebbero raddoppiare al 50% dal 25% attuale, ma manca ancora l'ordine esecutivo di Trump",
-          "ora": "23:17",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Stati Uniti, stima GDPNow sul quarto trimestre scesa allo 0,78% annualizzato dal 3,1% di inizio dicembre; la domanda privata interna resta però al 3,11%",
-          "ora": "03:03",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Asta di titoli Usa a cinque anni da 70 miliardi di dollari debole: rendimento 4,888% e domanda 2,260 volte l'offerta, minimo da settembre",
-          "ora": "23:17",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Hong Kong, debutto forte per Alkaidsemi: il progettista di chip chiude a 51,30 dollari locali, +94,3% sul prezzo di collocamento di 26,40",
-          "ora": "02:29",
-          "fonte": "SCMP Business"
-        },
-        {
-          "testo": "Farmaci innovativi cinesi, licenze record: accordi per 162 miliardi di dollari da gennaio a metà dicembre, oltre metà del totale mondiale e 63% degli anticipi globali",
-          "ora": "07:24",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Giappone, prezzi alimentari ancora in salita: 4.445 prodotti rincareranno nel primo trimestre 2027, dopo 20.368 aumenti nel 2026",
-          "ora": "07:50",
-          "fonte": "Japan Times"
-        }
-      ],
-      "sintesi": "Cuba resta il rischio principale, ma l'Asia chiude in rialzo e Hong Kong premia i chip. Yen debole e domanda scarsa per i titoli Usa tengono alta la tensione sui tassi.",
-      "prospettiva": "Oggi Londra torna alle contrattazioni. Il 30 verbali della Federal Reserve e ultima seduta dell'anno a Milano; il 31 indici cinesi dei responsabili degli acquisti, Milano chiusa. Il 1° gennaio possibile raddoppio dei dazi Usa sulle auto canadesi.",
-      "fonti": [
-        "CNBC World",
-        "Japan Times",
-        "SCMP Business",
-        "Wallstreetcn"
-      ],
-      "testo": "📌 FINANZA OGGI — martedì 29 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Aggiornamento: Trump definisce «successo completo» l'attacco a Cuba, dice che L'Avana era una «minaccia diretta» e lascia sul tavolo nuove azioni militari (08:38, CNBC World)\n\n• Asia in rialzo: Hang Seng +0,50%, tecnologici di Hong Kong +0,48%, Shanghai +0,25%, Shenzhen +0,42% e ChiNext +0,23% (08:31, Wallstreetcn)\n\n• Yen a 162,62 per dollaro a Tokyo dopo il minimo di lunedì a 162,91, il più debole da luglio; per gli strateghi un intervento giapponese scatterebbe oltre 165 (07:55, Wallstreetcn)\n\n• OpenAI, obiettivo 2027 a rischio: ricavi promessi 105 miliardi di dollari, ritmo annualizzato a novembre 50 miliardi, crescita mensile 3% contro l'11% necessario; divario 44 miliardi (00:13, Wallstreetcn)\n\n• Dazi Usa sul Canada: dal 1° gennaio le tariffe su auto e componenti potrebbero raddoppiare al 50% dal 25% attuale, ma manca ancora l'ordine esecutivo di Trump (23:17, Wallstreetcn)\n\n• Stati Uniti, stima GDPNow sul quarto trimestre scesa allo 0,78% annualizzato dal 3,1% di inizio dicembre; la domanda privata interna resta però al 3,11% (03:03, Wallstreetcn)\n\n• Asta di titoli Usa a cinque anni da 70 miliardi di dollari debole: rendimento 4,888% e domanda 2,260 volte l'offerta, minimo da settembre (23:17, Wallstreetcn)\n\n• Hong Kong, debutto forte per Alkaidsemi: il progettista di chip chiude a 51,30 dollari locali, +94,3% sul prezzo di collocamento di 26,40 (02:29, SCMP Business)\n\n• Farmaci innovativi cinesi, licenze record: accordi per 162 miliardi di dollari da gennaio a metà dicembre, oltre metà del totale mondiale e 63% degli anticipi globali (07:24, Wallstreetcn)\n\n• Giappone, prezzi alimentari ancora in salita: 4.445 prodotti rincareranno nel primo trimestre 2027, dopo 20.368 aumenti nel 2026 (07:50, Japan Times)\n\n📊 SINTESI MERCATO\nCuba resta il rischio principale, ma l'Asia chiude in rialzo e Hong Kong premia i chip. Yen debole e domanda scarsa per i titoli Usa tengono alta la tensione sui tassi.\n\n🔮 PROSPETTIVA\nOggi Londra torna alle contrattazioni. Il 30 verbali della Federal Reserve e ultima seduta dell'anno a Milano; il 31 indici cinesi dei responsabili degli acquisti, Milano chiusa. Il 1° gennaio possibile raddoppio dei dazi Usa sulle auto canadesi.\n\n— Fonti: CNBC World, Japan Times, SCMP Business, Wallstreetcn"
     }
   ]
 }
