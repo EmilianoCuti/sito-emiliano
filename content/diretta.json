@@ -1,6 +1,78 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-30-1800",
+      "data": "2026-12-30",
+      "ora": "18:00",
+      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
+      "voci": [
+        {
+          "testo": "Wall Street in attesa dei verbali della Federal Reserve: S&P 500 +0,05%, Dow -0,01%, Nasdaq +0,15% in apertura, penultima seduta dell'anno senza rally di Natale",
+          "ora": "14:48",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Snap pagherà fino a 500 milioni di dollari nell'accordo con 38 procuratori generali statali sui social e i minori, quattro mesi dopo l'intesa di Meta",
+          "ora": "16:26",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "SpaceX e Tesla perdono l'accesso ai modelli Anthropic: personale SpaceX li avrebbe usati di nascosto per addestrare prodotti concorrenti, secondo il New York Times",
+          "ora": "15:58",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Intercontinental Exchange sfida Kalshi con contratti a termine legati ai dati Usa su lavoro e inflazione, per scommettere direttamente sulle pubblicazioni economiche",
+          "ora": "14:16",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Giudice di New York sospende le approvazioni per i contratti perpetui su singole azioni di Kalshi, Coinbase Derivatives e Bitnomial, in attesa della sfida legale",
+          "ora": "13:25",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "La brasiliana CSN sblocca 6,7 miliardi di reais, 1,2 miliardi di dollari, con operazioni legate alla vendita del cemento alla cinese Huaxin",
+          "ora": "14:21",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Codelco, produzione di rame -21% a novembre su base annua: a rischio l'obiettivo annuo già ridotto del gruppo minerario statale cileno",
+          "ora": "15:04",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Italia, attacchi informatici oltre dieci volte in tre mesi rispetto allo scorso anno: il governo avverte dei rischi sistemici per le industrie critiche",
+          "ora": "15:26",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Corea del Sud, Nomura vede consumi in contrazione nel quarto trimestre e prodotto interno lordo vicino a zero: semiconduttori +21,5% annuo a novembre, vendite al dettaglio -3,3%",
+          "ora": "14:56",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Quotazioni record, ma l'80% dei proventi è concentrato in tre società: per Isabelle Freidheim di Athena Capital gli investitori privati cercano vere uscite",
+          "ora": "16:03",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Petrolio del Golfo, rete di trasferimenti riservati tra navi si sposta per sfuggire agli attacchi iraniani sulle petroliere e tenere i barili in movimento",
+          "ora": "16:05",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Cina, nuove regole per frenare la concorrenza sui sussidi tra le società di consegna di cibo, dopo una serie di indagini sul settore",
+          "ora": "13:23",
+          "fonte": "Bloomberg Tech"
+        }
+      ],
+      "sintesi": "Wall Street quasi ferma in attesa dei verbali della Federal Reserve. Tecnologia sotto esame tra Anthropic, Snap e attacchi informatici; rame, petrolio del Golfo e consumi coreani segnalano tensioni su offerta e domanda, mentre le quotazioni restano concentrate in poche società.",
+      "prospettiva": "Stasera alle 20:00 italiane i verbali di dicembre della Federal Reserve, per i segnali sui tassi del 2027. Domani 31 dicembre Milano chiusa, Wall Street a orario regolare; il 1° gennaio entrambe chiuse.",
+      "fonti": "Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn",
+      "testo": "📌 FINANZA OGGI — mercoledì 30 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Wall Street in attesa dei verbali della Federal Reserve: S&P 500 +0,05%, Dow -0,01%, Nasdaq +0,15% in apertura, penultima seduta dell'anno senza rally di Natale (14:48, Wallstreetcn)\n\n• Snap pagherà fino a 500 milioni di dollari nell'accordo con 38 procuratori generali statali sui social e i minori, quattro mesi dopo l'intesa di Meta (16:26, CNBC World)\n\n• SpaceX e Tesla perdono l'accesso ai modelli Anthropic: personale SpaceX li avrebbe usati di nascosto per addestrare prodotti concorrenti, secondo il New York Times (15:58, Bloomberg Tech)\n\n• Intercontinental Exchange sfida Kalshi con contratti a termine legati ai dati Usa su lavoro e inflazione, per scommettere direttamente sulle pubblicazioni economiche (14:16, Bloomberg Markets)\n\n• Giudice di New York sospende le approvazioni per i contratti perpetui su singole azioni di Kalshi, Coinbase Derivatives e Bitnomial, in attesa della sfida legale (13:25, CNBC World)\n\n• La brasiliana CSN sblocca 6,7 miliardi di reais, 1,2 miliardi di dollari, con operazioni legate alla vendita del cemento alla cinese Huaxin (14:21, Bloomberg Markets)\n\n• Codelco, produzione di rame -21% a novembre su base annua: a rischio l'obiettivo annuo già ridotto del gruppo minerario statale cileno (15:04, Bloomberg Markets)\n\n• Italia, attacchi informatici oltre dieci volte in tre mesi rispetto allo scorso anno: il governo avverte dei rischi sistemici per le industrie critiche (15:26, Bloomberg Tech)\n\n• Corea del Sud, Nomura vede consumi in contrazione nel quarto trimestre e prodotto interno lordo vicino a zero: semiconduttori +21,5% annuo a novembre, vendite al dettaglio -3,3% (14:56, Wallstreetcn)\n\n• Quotazioni record, ma l'80% dei proventi è concentrato in tre società: per Isabelle Freidheim di Athena Capital gli investitori privati cercano vere uscite (16:03, Bloomberg Markets)\n\n• Petrolio del Golfo, rete di trasferimenti riservati tra navi si sposta per sfuggire agli attacchi iraniani sulle petroliere e tenere i barili in movimento (16:05, Bloomberg Markets)\n\n• Cina, nuove regole per frenare la concorrenza sui sussidi tra le società di consegna di cibo, dopo una serie di indagini sul settore (13:23, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nWall Street quasi ferma in attesa dei verbali della Federal Reserve. Tecnologia sotto esame tra Anthropic, Snap e attacchi informatici; rame, petrolio del Golfo e consumi coreani segnalano tensioni su offerta e domanda, mentre le quotazioni restano concentrate in poche società.\n\n🔮 PROSPETTIVA\nStasera alle 20:00 italiane i verbali di dicembre della Federal Reserve, per i segnali sui tassi del 2027. Domani 31 dicembre Milano chiusa, Wall Street a orario regolare; il 1° gennaio entrambe chiuse.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
+    },
+    {
       "slug": "2026-12-30-1400",
       "data": "2026-12-30",
       "ora": "14:00",
@@ -145,78 +217,6 @@
         "SCMP Business"
       ],
       "testo": "📌 FINANZA OGGI — mercoledì 30 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Borse europee in rialzo nell'ultima seduta completa del 2026: verso il quarto guadagno annuale consecutivo, il primo filotto in oltre un decennio (08:29, Bloomberg Tech)\n\n• Samsung chiude il trimestre peggiore dal 2000, 26 anni: il peggioramento del sentiment sull'intelligenza artificiale offusca le prospettive degli utili dei chip di memoria (03:03, Bloomberg Markets)\n\n• SK Hynix spenderà circa 7 miliardi di dollari in apparecchiature per chip di ASML, tecnologia ultravioletta profonda (08:21, Bloomberg Tech)\n\n• Oracle prepara fino a 15,7 miliardi di dollari da Broadcom per i chip personalizzati di OpenAI, da noleggiare a OpenAI e ridurre la dipendenza da Nvidia (06:23, CNBC World)\n\n• Rendimenti dei titoli Usa in rialzo in attesa dei verbali di dicembre della Federal Reserve: gli operatori valutano un possibile rialzo dei tassi a gennaio (07:49, CNBC World)\n\n• Yen scatta dello 0,4% a 162,05 per dollaro in scambi sottili: mercato in allerta per un possibile intervento giapponese a sostegno della valuta (05:37, Bloomberg Markets)\n\n• Oro verso il calo annuale più ripido in 13 anni: -18% da inizio anno, a 3.548 dollari l'oncia dopo il record oltre 5.626 dollari di gennaio (08:00, SCMP Business)\n\n• Huawei, vendite record nel 2026: 1.000 miliardi di yuan, circa 150 miliardi di dollari; investimenti per superare i colli di bottiglia dell'offerta di chip (04:03, Bloomberg Tech)\n\n• Cina, sussidio auto elettriche ampliato: sconto del 12%, fino a 20.000 yuan (2.980 dollari) per chi compra la prima auto elettrica (03:00, SCMP Business)\n\n• Corea del Sud, regolatori bloccano l'acquisto da parte di Naver della maggiore piattaforma cripto del paese: operazione valutata oltre 10 miliardi di dollari (03:00, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nL'Europa chiude l'anno in rialzo, ma i chip di memoria pagano i dubbi sull'intelligenza artificiale. Yen, oro e rendimenti Usa restano i termometri da seguire in questa chiusura di fine anno.\n\n🔮 PROSPETTIVA\nOggi ultima seduta dell'anno a Milano e verbali della Federal Reserve alle 20:00 italiane. Il 31 Milano chiusa e Wall Street a orario regolare; il 1° gennaio entrambe chiuse.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, SCMP Business"
-    },
-    {
-      "slug": "2026-12-29-1800",
-      "data": "2026-12-29",
-      "ora": "18:00",
-      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
-      "voci": [
-        {
-          "testo": "Google conferma l'intrusione del 24-25 dicembre, sfruttando credenziali di un dipendente: rubate copie del codice di Gemini 4 Hydrogen e Gemini 4 Carbon nessuna prova di manomissione o accesso ai dati dei clienti, titolo -1,06%",
-          "ora": "15:59",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "L'Italia rinuncia alla candidatura ai fondi europei per un grande centro dati per l'intelligenza artificiale: dubbi sulla domanda, secondo fonti citate da Bloomberg",
-          "ora": "15:06",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Wall Street apre in calo tra tensioni sui chip per l'intelligenza artificiale e attacco Usa a Cuba: timori di ritorsioni cinesi sulla legge che limita gli acquisti di chip avanzati",
-          "ora": "13:41",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Hormuz, Trump rivendica il «controllo totale» dello stretto l'Iran dubita dell'impegno di Washington nei colloqui; decine di navi attaccate dal 14 dicembre",
-          "ora": "13:00",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Case Usa in raffreddamento a ottobre: indice FHFA -0,6% mensile contro attese di +0,1%, +1,5% annuo; Case-Shiller 20 città +2,45% annuo, prezzi reali in calo da 17 mesi",
-          "ora": "15:29",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Cinque amministratori delegati tecnologici, tra cui Musk, Altman e Pichai, testimonieranno il 9 febbraio alla Camera Usa sulla sicurezza dell'intelligenza artificiale",
-          "ora": "16:03",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Banche d'investimento, 2027 più difficile: ricavi in rallentamento, Goldman Sachs e Morgan Stanley più esposte; rischio principale la sicurezza informatica; meglio posizionate UBS e Barclays",
-          "ora": "16:29",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Ristorazione Usa in crisi: richieste di protezione dai creditori oltre i livelli della pandemia, centinaia di locali coinvolti; nel 2027 atteso uno dei cinque anni peggiori in tre decenni",
-          "ora": "15:28",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "IonQ entrerà nell'indice S&P MidCap 400 al posto di Equitable Holdings, titolo in rialzo; Nvidia stabile tra i dubbi sull'intelligenza artificiale",
-          "ora": "14:26",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Tata Trusts, via libera del regolatore a nominare tre amministratori entro il 15 gennaio: si allenta lo stallo sulla quotazione della holding da 185 miliardi di dollari",
-          "ora": "16:17",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Shopify ai massimi storici in Canada nel mese, spinta da vendite online in crescita e ottimismo sull'intelligenza artificiale applicata al commercio elettronico",
-          "ora": "13:39",
-          "fonte": "Bloomberg Tech"
-        }
-      ],
-      "sintesi": "La sicurezza dell'intelligenza artificiale domina la seduta, dal furto del codice Gemini alla rinuncia italiana sul centro dati europeo. Cuba e Hormuz tengono alta la tensione geopolitica, mentre le case Usa si raffreddano.",
-      "prospettiva": "Stasera alle 19:00 asta Treasury a sette anni da 44 miliardi di dollari. Domani 30 dicembre ultima seduta dell'anno a Milano, dati italiani su fiducia e prezzi e verbali della Federal Reserve alle 20:00; il 31 Milano chiusa.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Bloomberg Tech",
-        "CNBC World",
-        "Wallstreetcn"
-      ],
-      "testo": "📌 FINANZA OGGI — martedì 29 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Google conferma l'intrusione del 24-25 dicembre, sfruttando credenziali di un dipendente: rubate copie del codice di Gemini 4 Hydrogen e Gemini 4 Carbon nessuna prova di manomissione o accesso ai dati dei clienti, titolo -1,06% (15:59, Wallstreetcn)\n\n• L'Italia rinuncia alla candidatura ai fondi europei per un grande centro dati per l'intelligenza artificiale: dubbi sulla domanda, secondo fonti citate da Bloomberg (15:06, Bloomberg Tech)\n\n• Wall Street apre in calo tra tensioni sui chip per l'intelligenza artificiale e attacco Usa a Cuba: timori di ritorsioni cinesi sulla legge che limita gli acquisti di chip avanzati (13:41, Bloomberg Markets)\n\n• Hormuz, Trump rivendica il «controllo totale» dello stretto l'Iran dubita dell'impegno di Washington nei colloqui; decine di navi attaccate dal 14 dicembre (13:00, CNBC World)\n\n• Case Usa in raffreddamento a ottobre: indice FHFA -0,6% mensile contro attese di +0,1%, +1,5% annuo; Case-Shiller 20 città +2,45% annuo, prezzi reali in calo da 17 mesi (15:29, Wallstreetcn)\n\n• Cinque amministratori delegati tecnologici, tra cui Musk, Altman e Pichai, testimonieranno il 9 febbraio alla Camera Usa sulla sicurezza dell'intelligenza artificiale (16:03, Bloomberg Tech)\n\n• Banche d'investimento, 2027 più difficile: ricavi in rallentamento, Goldman Sachs e Morgan Stanley più esposte; rischio principale la sicurezza informatica; meglio posizionate UBS e Barclays (16:29, Bloomberg Tech)\n\n• Ristorazione Usa in crisi: richieste di protezione dai creditori oltre i livelli della pandemia, centinaia di locali coinvolti; nel 2027 atteso uno dei cinque anni peggiori in tre decenni (15:28, Wallstreetcn)\n\n• IonQ entrerà nell'indice S&P MidCap 400 al posto di Equitable Holdings, titolo in rialzo; Nvidia stabile tra i dubbi sull'intelligenza artificiale (14:26, Bloomberg Tech)\n\n• Tata Trusts, via libera del regolatore a nominare tre amministratori entro il 15 gennaio: si allenta lo stallo sulla quotazione della holding da 185 miliardi di dollari (16:17, Bloomberg Markets)\n\n• Shopify ai massimi storici in Canada nel mese, spinta da vendite online in crescita e ottimismo sull'intelligenza artificiale applicata al commercio elettronico (13:39, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nLa sicurezza dell'intelligenza artificiale domina la seduta, dal furto del codice Gemini alla rinuncia italiana sul centro dati europeo. Cuba e Hormuz tengono alta la tensione geopolitica, mentre le case Usa si raffreddano.\n\n🔮 PROSPETTIVA\nStasera alle 19:00 asta Treasury a sette anni da 44 miliardi di dollari. Domani 30 dicembre ultima seduta dell'anno a Milano, dati italiani su fiducia e prezzi e verbali della Federal Reserve alle 20:00; il 31 Milano chiusa.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
     }
   ]
 }
