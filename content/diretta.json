@@ -1,6 +1,85 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-30-1400",
+      "data": "2026-12-30",
+      "ora": "14:00",
+      "finestra": "10:00-14:00 Italia (09:00-13:00 UTC)",
+      "voci": [
+        {
+          "testo": "Cinque grandi tecnologiche Usa, investimenti previsti a 1.200 miliardi di dollari nel 2027, più del resto dell'S&P 500: Amazon, Alphabet, Meta, Microsoft e Oracle; nei primi nove mesi del 2026 già 610 miliardi, il 45% dell'indice",
+          "ora": "10:55",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Sumitomo Mitsui verso il controllo di Yes Bank, operazione da 5,7 miliardi di dollari: maggiore investimento estero nel settore finanziario indiano",
+          "ora": "10:00",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Futuri Usa poco mossi dopo due sedute in calo, volumi leggeri nella settimana festiva: petrolio in discesa con l'offerta in aumento",
+          "ora": "12:48",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "S&P 500 e Dow registrano le prime «death cross», incroci tecnici ribassisti, da aprile 2025, mentre Wall Street cerca di chiudere l'anno in rialzo",
+          "ora": "12:01",
+          "fonte": "MarketWatch"
+        },
+        {
+          "testo": "Cina pronta a una ritorsione misurata alle restrizioni Usa sui chip in vigore da questo fine settimana: piccoli passi subito, contromisure più pesanti in riserva",
+          "ora": "12:00",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Apple accetta il rincaro di circa il 30% chiesto da Samsung per la DRAM mobile: i server per l'intelligenza artificiale assorbono capacità e stringono l'offerta",
+          "ora": "11:32",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Media Usa sotto pressione: indice S&P 500 media e intrattenimento a -4,6% nel 2026, peggior anno dal 2022; Netflix vicino a -31%, Live Nation a +34%",
+          "ora": "11:48",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Hong Kong, domanda debole per la nuova linea in yuan offshore: nella seconda asta prestato meno di un quinto dei fondi offerti",
+          "ora": "09:16",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Indonesia, fermato l'amministratore delegato di PT Supra Sekuritas: uno dei 18 sospettati in un caso di manipolazione azionaria",
+          "ora": "09:45",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Banche cinesi, obbligazioni a 116.580 miliardi di yuan a fine novembre, 12.200 miliardi in più da inizio anno: reinvestire a tassi bassi è il nodo del 2027",
+          "ora": "12:21",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "C919 più visibile all'estero con la condivisione dei codici tra Etihad e China Eastern: passeggeri della rete Etihad sul jet cinese su rotte domestiche",
+          "ora": "11:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Anthropic sotto accusa sulla privacy: un test non dichiarato di Claude Desktop ha raccolto dati dei dispositivi, sollevando dubbi su cosa altro possa raggiungere",
+          "ora": "10:31",
+          "fonte": "CNBC World"
+        }
+      ],
+      "sintesi": "Chiusura d'anno cauta a Wall Street, tra segnali tecnici ribassisti e volumi leggeri. L'intelligenza artificiale concentra investimenti record e rincari della memoria; in Asia spiccano l'operazione Yes Bank, la risposta cinese sui chip e la domanda debole di yuan a Hong Kong.",
+      "prospettiva": "Stasera alle 20:00 italiane i verbali di dicembre della Federal Reserve. Domani 31 dicembre Milano chiusa, Wall Street a orario regolare; nel fine settimana in vigore le restrizioni Usa sui chip.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Bloomberg Tech",
+        "CNBC World",
+        "MarketWatch",
+        "SCMP Business",
+        "Wallstreetcn"
+      ],
+      "testo": "📌 FINANZA OGGI — mercoledì 30 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• Cinque grandi tecnologiche Usa, investimenti previsti a 1.200 miliardi di dollari nel 2027, più del resto dell'S&P 500: Amazon, Alphabet, Meta, Microsoft e Oracle; nei primi nove mesi del 2026 già 610 miliardi, il 45% dell'indice (10:55, Wallstreetcn)\n\n• Sumitomo Mitsui verso il controllo di Yes Bank, operazione da 5,7 miliardi di dollari: maggiore investimento estero nel settore finanziario indiano (10:00, Bloomberg Markets)\n\n• Futuri Usa poco mossi dopo due sedute in calo, volumi leggeri nella settimana festiva: petrolio in discesa con l'offerta in aumento (12:48, Bloomberg Markets)\n\n• S&P 500 e Dow registrano le prime «death cross», incroci tecnici ribassisti, da aprile 2025, mentre Wall Street cerca di chiudere l'anno in rialzo (12:01, MarketWatch)\n\n• Cina pronta a una ritorsione misurata alle restrizioni Usa sui chip in vigore da questo fine settimana: piccoli passi subito, contromisure più pesanti in riserva (12:00, Bloomberg Tech)\n\n• Apple accetta il rincaro di circa il 30% chiesto da Samsung per la DRAM mobile: i server per l'intelligenza artificiale assorbono capacità e stringono l'offerta (11:32, Wallstreetcn)\n\n• Media Usa sotto pressione: indice S&P 500 media e intrattenimento a -4,6% nel 2026, peggior anno dal 2022; Netflix vicino a -31%, Live Nation a +34% (11:48, Wallstreetcn)\n\n• Hong Kong, domanda debole per la nuova linea in yuan offshore: nella seconda asta prestato meno di un quinto dei fondi offerti (09:16, Bloomberg Markets)\n\n• Indonesia, fermato l'amministratore delegato di PT Supra Sekuritas: uno dei 18 sospettati in un caso di manipolazione azionaria (09:45, Bloomberg Markets)\n\n• Banche cinesi, obbligazioni a 116.580 miliardi di yuan a fine novembre, 12.200 miliardi in più da inizio anno: reinvestire a tassi bassi è il nodo del 2027 (12:21, Wallstreetcn)\n\n• C919 più visibile all'estero con la condivisione dei codici tra Etihad e China Eastern: passeggeri della rete Etihad sul jet cinese su rotte domestiche (11:00, SCMP Business)\n\n• Anthropic sotto accusa sulla privacy: un test non dichiarato di Claude Desktop ha raccolto dati dei dispositivi, sollevando dubbi su cosa altro possa raggiungere (10:31, CNBC World)\n\n📊 SINTESI MERCATO\nChiusura d'anno cauta a Wall Street, tra segnali tecnici ribassisti e volumi leggeri. L'intelligenza artificiale concentra investimenti record e rincari della memoria; in Asia spiccano l'operazione Yes Bank, la risposta cinese sui chip e la domanda debole di yuan a Hong Kong.\n\n🔮 PROSPETTIVA\nStasera alle 20:00 italiane i verbali di dicembre della Federal Reserve. Domani 31 dicembre Milano chiusa, Wall Street a orario regolare; nel fine settimana in vigore le restrizioni Usa sui chip.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, MarketWatch, SCMP Business, Wallstreetcn"
+    },
+    {
       "slug": "2026-12-30-1000",
       "data": "2026-12-30",
       "ora": "10:00",
@@ -138,78 +217,6 @@
         "Wallstreetcn"
       ],
       "testo": "📌 FINANZA OGGI — martedì 29 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Google conferma l'intrusione del 24-25 dicembre, sfruttando credenziali di un dipendente: rubate copie del codice di Gemini 4 Hydrogen e Gemini 4 Carbon nessuna prova di manomissione o accesso ai dati dei clienti, titolo -1,06% (15:59, Wallstreetcn)\n\n• L'Italia rinuncia alla candidatura ai fondi europei per un grande centro dati per l'intelligenza artificiale: dubbi sulla domanda, secondo fonti citate da Bloomberg (15:06, Bloomberg Tech)\n\n• Wall Street apre in calo tra tensioni sui chip per l'intelligenza artificiale e attacco Usa a Cuba: timori di ritorsioni cinesi sulla legge che limita gli acquisti di chip avanzati (13:41, Bloomberg Markets)\n\n• Hormuz, Trump rivendica il «controllo totale» dello stretto l'Iran dubita dell'impegno di Washington nei colloqui; decine di navi attaccate dal 14 dicembre (13:00, CNBC World)\n\n• Case Usa in raffreddamento a ottobre: indice FHFA -0,6% mensile contro attese di +0,1%, +1,5% annuo; Case-Shiller 20 città +2,45% annuo, prezzi reali in calo da 17 mesi (15:29, Wallstreetcn)\n\n• Cinque amministratori delegati tecnologici, tra cui Musk, Altman e Pichai, testimonieranno il 9 febbraio alla Camera Usa sulla sicurezza dell'intelligenza artificiale (16:03, Bloomberg Tech)\n\n• Banche d'investimento, 2027 più difficile: ricavi in rallentamento, Goldman Sachs e Morgan Stanley più esposte; rischio principale la sicurezza informatica; meglio posizionate UBS e Barclays (16:29, Bloomberg Tech)\n\n• Ristorazione Usa in crisi: richieste di protezione dai creditori oltre i livelli della pandemia, centinaia di locali coinvolti; nel 2027 atteso uno dei cinque anni peggiori in tre decenni (15:28, Wallstreetcn)\n\n• IonQ entrerà nell'indice S&P MidCap 400 al posto di Equitable Holdings, titolo in rialzo; Nvidia stabile tra i dubbi sull'intelligenza artificiale (14:26, Bloomberg Tech)\n\n• Tata Trusts, via libera del regolatore a nominare tre amministratori entro il 15 gennaio: si allenta lo stallo sulla quotazione della holding da 185 miliardi di dollari (16:17, Bloomberg Markets)\n\n• Shopify ai massimi storici in Canada nel mese, spinta da vendite online in crescita e ottimismo sull'intelligenza artificiale applicata al commercio elettronico (13:39, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nLa sicurezza dell'intelligenza artificiale domina la seduta, dal furto del codice Gemini alla rinuncia italiana sul centro dati europeo. Cuba e Hormuz tengono alta la tensione geopolitica, mentre le case Usa si raffreddano.\n\n🔮 PROSPETTIVA\nStasera alle 19:00 asta Treasury a sette anni da 44 miliardi di dollari. Domani 30 dicembre ultima seduta dell'anno a Milano, dati italiani su fiducia e prezzi e verbali della Federal Reserve alle 20:00; il 31 Milano chiusa.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
-    },
-    {
-      "slug": "2026-12-29-1400",
-      "data": "2026-12-29",
-      "ora": "14:00",
-      "finestra": "10:00-14:00 Italia (09:00-13:00 UTC)",
-      "voci": [
-        {
-          "testo": "Titoli di Stato sotto pressione dopo Cuba: rendimento Usa a dieci anni salito fino al 5,10%, +8 punti base; Giappone al 2,80%, Regno Unito al 5,12%, Germania al 3,32%",
-          "ora": "11:36",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Asia in rialzo nonostante Cuba: indice MSCI Asia-Pacifico +1,1%, semiconduttori regionali +2,2%; Europa in apertura positiva, Ftse 100 +0,3%, Cac 40 +0,05%, Dax +0,18%",
-          "ora": "09:56",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "TSMC, Morgan Stanley vede ricavi 2027 a 7,54 migliaia di miliardi di dollari taiwanesi, +34,4%, e possibili rincari del 5%-10% sui processi avanzati per la domanda di intelligenza artificiale",
-          "ora": "12:37",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Goldman Sachs taglia la stima di crescita Usa del quarto trimestre all'1,9% annualizzato, -0,3 punti: a novembre deficit commerciale di beni salito a 162,7 miliardi di dollari",
-          "ora": "12:14",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Petrolio russo a sconto record: alcuni carichi trattati sotto 50 dollari al barile, mentre le spedizioni dal Medio Oriente aumentano l'offerta alternativa e pesano sui prezzi internazionali",
-          "ora": "11:57",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Hong Kong, case in calo per il secondo mese: indice dei prezzi residenziali privati -0,72% a novembre a 315,9, pur restando +5,76% su base annua; affitti ai massimi",
-          "ora": "11:00",
-          "fonte": "SCMP Business"
-        },
-        {
-          "testo": "Michael Burry: «La bolla dell'intelligenza artificiale è scoppiata», ma non è ancora il momento di vendere allo scoperto Nvidia; riaperta una posizione corta su Palantir, valutata quasi 500 miliardi di dollari",
-          "ora": "09:27",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Ping An Life sale al 25,10% delle azioni H di Agricultural Bank of China dopo l'acquisto di 72,898 milioni di titoli il 22 dicembre a 6,7906 dollari di Hong Kong in media",
-          "ora": "09:17",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Leapmotor raggiunge un milione di auto vendute nel 2026, con vendite estere in crescita di oltre il 240%; obiettivo 2027 fissato a 1,4 milioni di veicoli nel mondo",
-          "ora": "11:10",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Liberty Global cede ad Ardian la quota di maggioranza in Wyre, banda larga belga, per 711 milioni di euro: operazione per ridurre il debito prima della quotazione delle attività Benelux prevista nel 2027",
-          "ora": "12:25",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Haote Energy Saving prepara ordini da mercoledì per quella che potrebbe essere la prima quotazione di Hong Kong del 2027: raccolta attesa 300-400 milioni di dollari locali, debutto il 12 gennaio",
-          "ora": "12:25",
-          "fonte": "SCMP Business"
-        }
-      ],
-      "sintesi": "Le Borse asiatiche ed europee assorbono l'attacco a Cuba e premiano i chip, ma i rendimenti salgono su entrambe le sponde dell'Atlantico. Il petrolio russo a forte sconto e il deficit Usa in aumento tengono il quadro fragile.",
-      "prospettiva": "Domani 30 dicembre verbali della Federal Reserve e ultima seduta dell'anno a Milano; il 31 indici cinesi dei responsabili degli acquisti, Milano chiusa. Il 12 gennaio debutto atteso di Haote a Hong Kong.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Bloomberg Tech",
-        "SCMP Business",
-        "Wallstreetcn"
-      ],
-      "testo": "📌 FINANZA OGGI — martedì 29 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• Titoli di Stato sotto pressione dopo Cuba: rendimento Usa a dieci anni salito fino al 5,10%, +8 punti base; Giappone al 2,80%, Regno Unito al 5,12%, Germania al 3,32% (11:36, Wallstreetcn)\n\n• Asia in rialzo nonostante Cuba: indice MSCI Asia-Pacifico +1,1%, semiconduttori regionali +2,2%; Europa in apertura positiva, Ftse 100 +0,3%, Cac 40 +0,05%, Dax +0,18% (09:56, Wallstreetcn)\n\n• TSMC, Morgan Stanley vede ricavi 2027 a 7,54 migliaia di miliardi di dollari taiwanesi, +34,4%, e possibili rincari del 5%-10% sui processi avanzati per la domanda di intelligenza artificiale (12:37, Wallstreetcn)\n\n• Goldman Sachs taglia la stima di crescita Usa del quarto trimestre all'1,9% annualizzato, -0,3 punti: a novembre deficit commerciale di beni salito a 162,7 miliardi di dollari (12:14, Wallstreetcn)\n\n• Petrolio russo a sconto record: alcuni carichi trattati sotto 50 dollari al barile, mentre le spedizioni dal Medio Oriente aumentano l'offerta alternativa e pesano sui prezzi internazionali (11:57, Bloomberg Markets)\n\n• Hong Kong, case in calo per il secondo mese: indice dei prezzi residenziali privati -0,72% a novembre a 315,9, pur restando +5,76% su base annua; affitti ai massimi (11:00, SCMP Business)\n\n• Michael Burry: «La bolla dell'intelligenza artificiale è scoppiata», ma non è ancora il momento di vendere allo scoperto Nvidia; riaperta una posizione corta su Palantir, valutata quasi 500 miliardi di dollari (09:27, Wallstreetcn)\n\n• Ping An Life sale al 25,10% delle azioni H di Agricultural Bank of China dopo l'acquisto di 72,898 milioni di titoli il 22 dicembre a 6,7906 dollari di Hong Kong in media (09:17, Wallstreetcn)\n\n• Leapmotor raggiunge un milione di auto vendute nel 2026, con vendite estere in crescita di oltre il 240%; obiettivo 2027 fissato a 1,4 milioni di veicoli nel mondo (11:10, Wallstreetcn)\n\n• Liberty Global cede ad Ardian la quota di maggioranza in Wyre, banda larga belga, per 711 milioni di euro: operazione per ridurre il debito prima della quotazione delle attività Benelux prevista nel 2027 (12:25, Bloomberg Tech)\n\n• Haote Energy Saving prepara ordini da mercoledì per quella che potrebbe essere la prima quotazione di Hong Kong del 2027: raccolta attesa 300-400 milioni di dollari locali, debutto il 12 gennaio (12:25, SCMP Business)\n\n📊 SINTESI MERCATO\nLe Borse asiatiche ed europee assorbono l'attacco a Cuba e premiano i chip, ma i rendimenti salgono su entrambe le sponde dell'Atlantico. Il petrolio russo a forte sconto e il deficit Usa in aumento tengono il quadro fragile.\n\n🔮 PROSPETTIVA\nDomani 30 dicembre verbali della Federal Reserve e ultima seduta dell'anno a Milano; il 31 indici cinesi dei responsabili degli acquisti, Milano chiusa. Il 12 gennaio debutto atteso di Haote a Hong Kong.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, SCMP Business, Wallstreetcn"
     }
   ]
 }
