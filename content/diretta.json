@@ -1,6 +1,78 @@
 {
   "diretta": [
     {
+      "slug": "2026-12-31-1800",
+      "data": "2026-12-31",
+      "ora": "18:00",
+      "finestra": "00:00-18:00 Italia (23:00-17:00 UTC)",
+      "voci": [
+        {
+          "testo": "Verbali Federal Reserve usciti ieri sera alle 20:00 italiane: quasi tutti i partecipanti vedono probabili ulteriori rialzi, la maggioranza giudica fermi i progressi sull'inflazione al 2%; due partecipanti avevano valutato un rialzo da 50 punti base a dicembre",
+          "ora": "00:10",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Petrolio +6% sulle indiscrezioni di nuovi grandi attacchi Usa all'Iran allo studio di Trump: Brent e WTI verso il maggior guadagno annuo in cinque anni",
+          "ora": "16:52",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Rame, dazio Usa del 15% sul raffinato importato dal 1° gennaio e del 30% dal 2028: a Londra prezzo fino a +8,1%, a New York fino a +18%",
+          "ora": "03:25",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Rendimento del titolo Usa a dieci anni sopra il 5,1%: si avvia a chiudere l'anno sopra il 5% per la prima volta dal 2001",
+          "ora": "14:42",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Azioni dei mercati emergenti verso il quarto anno consecutivo di guadagni a fine 2026, mentre il petrolio in rialzo segnala nuovi rischi",
+          "ora": "10:42",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Cina, indice manifatturiero dei responsabili degli acquisti a 49,5 a dicembre, ancora in contrazione; indice non manifatturiero a 50,0, sulla soglia",
+          "ora": "01:30",
+          "fonte": "Wallstreetcn"
+        },
+        {
+          "testo": "Criptovalute, furti da attacchi informatici più che triplicati nel 2026 al record di 9,1 miliardi di dollari: la maggior parte riguarda Binance",
+          "ora": "03:26",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Trump firma il divieto di 15 anni su importazione, vendita e produzione di auto cinesi negli Stati Uniti, secondo persone informate",
+          "ora": "13:50",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Wall Street estende le perdite giovedì: rame e petrolio in forte rialzo riaccendono i timori di inflazione, rendimenti in salita sulle azioni",
+          "ora": "12:44",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Xcel Energy firma un accordo ventennale per alimentare un centro dati di un grande operatore non identificato, investimenti per circa 8 miliardi di dollari",
+          "ora": "13:49",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Tesla verso un calo annuo del 14% circa, il primo dal 2022; Micron in calo per la nona seduta consecutiva, ma a +145% circa nell'anno a mercoledì",
+          "ora": "15:47",
+          "fonte": "Bloomberg Tech"
+        },
+        {
+          "testo": "Houthi, mine nel Mar Rosso meridionale: la coalizione guidata dall'Arabia Saudita dice di averne scoperte e rimosse 26 in un passaggio del petrolio",
+          "ora": "16:41",
+          "fonte": "CNBC World"
+        }
+      ],
+      "sintesi": "Milano chiusa: il FTSE MIB ha chiuso il 2026 il 30 dicembre a 51.683 punti, circa +15% nell'anno. Wall Street a orario regolare e ancora aperta alle 18:00 italiane, sotto pressione da petrolio, rame e rendimenti, mentre gli emergenti chiudono il quarto anno di guadagni.",
+      "prospettiva": "Stasera alle 22:00 italiane chiusura di Wall Street e bilancio annuale dell'S&P 500. Domani 1° gennaio Milano e Wall Street chiuse; Federal Reserve il 26-27 gennaio, dopo lavoro Usa l'8 gennaio e inflazione il 13.",
+      "fonti": "Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn",
+      "testo": "📌 FINANZA OGGI — giovedì 31 dicembre 2026, 18:00 (CET) — finestra 00:00-18:00 in Italia (23:00-17:00 UTC); orari delle voci in UTC; Borsa Italiana chiusa, Wall Street a orario regolare\n\n• Verbali Federal Reserve usciti ieri sera alle 20:00 italiane: quasi tutti i partecipanti vedono probabili ulteriori rialzi, la maggioranza giudica fermi i progressi sull'inflazione al 2%; due partecipanti avevano valutato un rialzo da 50 punti base a dicembre (00:10, Wallstreetcn)\n\n• Petrolio +6% sulle indiscrezioni di nuovi grandi attacchi Usa all'Iran allo studio di Trump: Brent e WTI verso il maggior guadagno annuo in cinque anni (16:52, CNBC World)\n\n• Rame, dazio Usa del 15% sul raffinato importato dal 1° gennaio e del 30% dal 2028: a Londra prezzo fino a +8,1%, a New York fino a +18% (03:25, Wallstreetcn)\n\n• Rendimento del titolo Usa a dieci anni sopra il 5,1%: si avvia a chiudere l'anno sopra il 5% per la prima volta dal 2001 (14:42, CNBC World)\n\n• Azioni dei mercati emergenti verso il quarto anno consecutivo di guadagni a fine 2026, mentre il petrolio in rialzo segnala nuovi rischi (10:42, Bloomberg Markets)\n\n• Cina, indice manifatturiero dei responsabili degli acquisti a 49,5 a dicembre, ancora in contrazione; indice non manifatturiero a 50,0, sulla soglia (01:30, Wallstreetcn)\n\n• Criptovalute, furti da attacchi informatici più che triplicati nel 2026 al record di 9,1 miliardi di dollari: la maggior parte riguarda Binance (03:26, CNBC World)\n\n• Trump firma il divieto di 15 anni su importazione, vendita e produzione di auto cinesi negli Stati Uniti, secondo persone informate (13:50, Bloomberg Markets)\n\n• Wall Street estende le perdite giovedì: rame e petrolio in forte rialzo riaccendono i timori di inflazione, rendimenti in salita sulle azioni (12:44, Bloomberg Markets)\n\n• Xcel Energy firma un accordo ventennale per alimentare un centro dati di un grande operatore non identificato, investimenti per circa 8 miliardi di dollari (13:49, Bloomberg Tech)\n\n• Tesla verso un calo annuo del 14% circa, il primo dal 2022; Micron in calo per la nona seduta consecutiva, ma a +145% circa nell'anno a mercoledì (15:47, Bloomberg Tech)\n\n• Houthi, mine nel Mar Rosso meridionale: la coalizione guidata dall'Arabia Saudita dice di averne scoperte e rimosse 26 in un passaggio del petrolio (16:41, CNBC World)\n\n📊 SINTESI MERCATO\nMilano chiusa: il FTSE MIB ha chiuso il 2026 il 30 dicembre a 51.683 punti, circa +15% nell'anno. Wall Street a orario regolare e ancora aperta alle 18:00 italiane, sotto pressione da petrolio, rame e rendimenti, mentre gli emergenti chiudono il quarto anno di guadagni.\n\n🔮 PROSPETTIVA\nStasera alle 22:00 italiane chiusura di Wall Street e bilancio annuale dell'S&P 500. Domani 1° gennaio Milano e Wall Street chiuse; Federal Reserve il 26-27 gennaio, dopo lavoro Usa l'8 gennaio e inflazione il 13.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
+    },
+    {
       "slug": "2026-12-30-1800",
       "data": "2026-12-30",
       "ora": "18:00",
@@ -150,73 +222,6 @@
         "Wallstreetcn"
       ],
       "testo": "📌 FINANZA OGGI — mercoledì 30 dicembre 2026, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC\n\n• Cinque grandi tecnologiche Usa, investimenti previsti a 1.200 miliardi di dollari nel 2027, più del resto dell'S&P 500: Amazon, Alphabet, Meta, Microsoft e Oracle; nei primi nove mesi del 2026 già 610 miliardi, il 45% dell'indice (10:55, Wallstreetcn)\n\n• Sumitomo Mitsui verso il controllo di Yes Bank, operazione da 5,7 miliardi di dollari: maggiore investimento estero nel settore finanziario indiano (10:00, Bloomberg Markets)\n\n• Futuri Usa poco mossi dopo due sedute in calo, volumi leggeri nella settimana festiva: petrolio in discesa con l'offerta in aumento (12:48, Bloomberg Markets)\n\n• S&P 500 e Dow registrano le prime «death cross», incroci tecnici ribassisti, da aprile 2025, mentre Wall Street cerca di chiudere l'anno in rialzo (12:01, MarketWatch)\n\n• Cina pronta a una ritorsione misurata alle restrizioni Usa sui chip in vigore da questo fine settimana: piccoli passi subito, contromisure più pesanti in riserva (12:00, Bloomberg Tech)\n\n• Apple accetta il rincaro di circa il 30% chiesto da Samsung per la DRAM mobile: i server per l'intelligenza artificiale assorbono capacità e stringono l'offerta (11:32, Wallstreetcn)\n\n• Media Usa sotto pressione: indice S&P 500 media e intrattenimento a -4,6% nel 2026, peggior anno dal 2022; Netflix vicino a -31%, Live Nation a +34% (11:48, Wallstreetcn)\n\n• Hong Kong, domanda debole per la nuova linea in yuan offshore: nella seconda asta prestato meno di un quinto dei fondi offerti (09:16, Bloomberg Markets)\n\n• Indonesia, fermato l'amministratore delegato di PT Supra Sekuritas: uno dei 18 sospettati in un caso di manipolazione azionaria (09:45, Bloomberg Markets)\n\n• Banche cinesi, obbligazioni a 116.580 miliardi di yuan a fine novembre, 12.200 miliardi in più da inizio anno: reinvestire a tassi bassi è il nodo del 2027 (12:21, Wallstreetcn)\n\n• C919 più visibile all'estero con la condivisione dei codici tra Etihad e China Eastern: passeggeri della rete Etihad sul jet cinese su rotte domestiche (11:00, SCMP Business)\n\n• Anthropic sotto accusa sulla privacy: un test non dichiarato di Claude Desktop ha raccolto dati dei dispositivi, sollevando dubbi su cosa altro possa raggiungere (10:31, CNBC World)\n\n📊 SINTESI MERCATO\nChiusura d'anno cauta a Wall Street, tra segnali tecnici ribassisti e volumi leggeri. L'intelligenza artificiale concentra investimenti record e rincari della memoria; in Asia spiccano l'operazione Yes Bank, la risposta cinese sui chip e la domanda debole di yuan a Hong Kong.\n\n🔮 PROSPETTIVA\nStasera alle 20:00 italiane i verbali di dicembre della Federal Reserve. Domani 31 dicembre Milano chiusa, Wall Street a orario regolare; nel fine settimana in vigore le restrizioni Usa sui chip.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, MarketWatch, SCMP Business, Wallstreetcn"
-    },
-    {
-      "slug": "2026-12-30-1000",
-      "data": "2026-12-30",
-      "ora": "10:00",
-      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
-      "voci": [
-        {
-          "testo": "Borse europee in rialzo nell'ultima seduta completa del 2026: verso il quarto guadagno annuale consecutivo, il primo filotto in oltre un decennio",
-          "ora": "08:29",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Samsung chiude il trimestre peggiore dal 2000, 26 anni: il peggioramento del sentiment sull'intelligenza artificiale offusca le prospettive degli utili dei chip di memoria",
-          "ora": "03:03",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "SK Hynix spenderà circa 7 miliardi di dollari in apparecchiature per chip di ASML, tecnologia ultravioletta profonda",
-          "ora": "08:21",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Oracle prepara fino a 15,7 miliardi di dollari da Broadcom per i chip personalizzati di OpenAI, da noleggiare a OpenAI e ridurre la dipendenza da Nvidia",
-          "ora": "06:23",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Rendimenti dei titoli Usa in rialzo in attesa dei verbali di dicembre della Federal Reserve: gli operatori valutano un possibile rialzo dei tassi a gennaio",
-          "ora": "07:49",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Yen scatta dello 0,4% a 162,05 per dollaro in scambi sottili: mercato in allerta per un possibile intervento giapponese a sostegno della valuta",
-          "ora": "05:37",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Oro verso il calo annuale più ripido in 13 anni: -18% da inizio anno, a 3.548 dollari l'oncia dopo il record oltre 5.626 dollari di gennaio",
-          "ora": "08:00",
-          "fonte": "SCMP Business"
-        },
-        {
-          "testo": "Huawei, vendite record nel 2026: 1.000 miliardi di yuan, circa 150 miliardi di dollari; investimenti per superare i colli di bottiglia dell'offerta di chip",
-          "ora": "04:03",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Cina, sussidio auto elettriche ampliato: sconto del 12%, fino a 20.000 yuan (2.980 dollari) per chi compra la prima auto elettrica",
-          "ora": "03:00",
-          "fonte": "SCMP Business"
-        },
-        {
-          "testo": "Corea del Sud, regolatori bloccano l'acquisto da parte di Naver della maggiore piattaforma cripto del paese: operazione valutata oltre 10 miliardi di dollari",
-          "ora": "03:00",
-          "fonte": "Bloomberg Tech"
-        }
-      ],
-      "sintesi": "L'Europa chiude l'anno in rialzo, ma i chip di memoria pagano i dubbi sull'intelligenza artificiale. Yen, oro e rendimenti Usa restano i termometri da seguire in questa chiusura di fine anno.",
-      "prospettiva": "Oggi ultima seduta dell'anno a Milano e verbali della Federal Reserve alle 20:00 italiane. Il 31 Milano chiusa e Wall Street a orario regolare; il 1° gennaio entrambe chiuse.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Bloomberg Tech",
-        "CNBC World",
-        "SCMP Business"
-      ],
-      "testo": "📌 FINANZA OGGI — mercoledì 30 dicembre 2026, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC\n\n• Borse europee in rialzo nell'ultima seduta completa del 2026: verso il quarto guadagno annuale consecutivo, il primo filotto in oltre un decennio (08:29, Bloomberg Tech)\n\n• Samsung chiude il trimestre peggiore dal 2000, 26 anni: il peggioramento del sentiment sull'intelligenza artificiale offusca le prospettive degli utili dei chip di memoria (03:03, Bloomberg Markets)\n\n• SK Hynix spenderà circa 7 miliardi di dollari in apparecchiature per chip di ASML, tecnologia ultravioletta profonda (08:21, Bloomberg Tech)\n\n• Oracle prepara fino a 15,7 miliardi di dollari da Broadcom per i chip personalizzati di OpenAI, da noleggiare a OpenAI e ridurre la dipendenza da Nvidia (06:23, CNBC World)\n\n• Rendimenti dei titoli Usa in rialzo in attesa dei verbali di dicembre della Federal Reserve: gli operatori valutano un possibile rialzo dei tassi a gennaio (07:49, CNBC World)\n\n• Yen scatta dello 0,4% a 162,05 per dollaro in scambi sottili: mercato in allerta per un possibile intervento giapponese a sostegno della valuta (05:37, Bloomberg Markets)\n\n• Oro verso il calo annuale più ripido in 13 anni: -18% da inizio anno, a 3.548 dollari l'oncia dopo il record oltre 5.626 dollari di gennaio (08:00, SCMP Business)\n\n• Huawei, vendite record nel 2026: 1.000 miliardi di yuan, circa 150 miliardi di dollari; investimenti per superare i colli di bottiglia dell'offerta di chip (04:03, Bloomberg Tech)\n\n• Cina, sussidio auto elettriche ampliato: sconto del 12%, fino a 20.000 yuan (2.980 dollari) per chi compra la prima auto elettrica (03:00, SCMP Business)\n\n• Corea del Sud, regolatori bloccano l'acquisto da parte di Naver della maggiore piattaforma cripto del paese: operazione valutata oltre 10 miliardi di dollari (03:00, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nL'Europa chiude l'anno in rialzo, ma i chip di memoria pagano i dubbi sull'intelligenza artificiale. Yen, oro e rendimenti Usa restano i termometri da seguire in questa chiusura di fine anno.\n\n🔮 PROSPETTIVA\nOggi ultima seduta dell'anno a Milano e verbali della Federal Reserve alle 20:00 italiane. Il 31 Milano chiusa e Wall Street a orario regolare; il 1° gennaio entrambe chiuse.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, SCMP Business"
     }
   ]
 }
