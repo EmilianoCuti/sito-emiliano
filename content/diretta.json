@@ -1,6 +1,73 @@
 {
   "diretta": [
     {
+      "slug": "2027-01-02-1800",
+      "data": "2027-01-02",
+      "ora": "18:00",
+      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
+      "voci": [
+        {
+          "testo": "Aggiornamento: il petrolio tocca brevemente i 100 dollari negli scambi del fine settimana, mentre l'Iran minaccia i terminali del Golfo; prezzi in balzo su piattaforme estere come Hyperliquid, con Wall Street chiusa",
+          "ora": "16:38",
+          "fonte": "MarketWatch"
+        },
+        {
+          "testo": "Iran, attacco alla raffineria saudita di Ras Tanura, la più grande del Paese: lo riferisce il ministero della Difesa saudita, in un'escalation che si estende alle infrastrutture energetiche chiave",
+          "ora": "15:13",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Golfo Persico, si allunga l'elenco delle interruzioni energetiche: l'Iran colpisce navi e impianti in tutta l'area in risposta alla nuova ondata di attacchi statunitensi e israeliani",
+          "ora": "16:37",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Trump: la guerra in Iran continuerà fino alla «vittoria totale» degli Stati Uniti. «Andremo avanti finché tutti gli obiettivi militari saranno completati», ha detto a Mar-a-Lago, in Florida",
+          "ora": "16:47",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Rubio difende i raid: per il segretario di Stato è il momento di «finire il lavoro» in Iran e Trump «ha fatto ciò che andava fatto molto tempo fa», dopo mesi di negoziati in stallo",
+          "ora": "15:21",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Per Ziad Daoud di Bloomberg Economics i nuovi attacchi Usa-Israele mettono a rischio circa il 20% dell'offerta mondiale di petrolio e possono spingere il greggio sopra i 100 dollari",
+          "ora": "13:14",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Tesla consegna 511.000 veicoli nel quarto trimestre e 1,84 milioni nel 2026: il titolo viene dal primo calo annuale dal 2022, con la concorrenza elettrica in intensificazione, soprattutto in Cina",
+          "ora": "14:44",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Berkshire Hathaway batte l'S&P 500 nel 2026 con il margine più ampio in quattro anni: nel primo anno di Greg Abel amministratore delegato, le azioni A superano l'indice, dividendi inclusi, di 9,1 punti",
+          "ora": "16:18",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "Licenziamenti legati all'intelligenza artificiale +160% nel 2026: le imprese assumono meno e Anthropic stima che metà dei posti impiegatizi di primo livello possa essere sostituita entro il 2030",
+          "ora": "13:00",
+          "fonte": "MarketWatch"
+        },
+        {
+          "testo": "CES 2027, gli umanoidi tornano protagonisti a Las Vegas la prossima settimana con più concorrenza: Samsung entra nel segmento e LG promette il suo primo robot bipede",
+          "ora": "15:00",
+          "fonte": "Bloomberg Tech"
+        }
+      ],
+      "sintesi": "Sabato di mercati chiusi a Milano e Wall Street: ultima seduta il 30 dicembre a Piazza Affari e il 31 a New York. Il rischio entra nelle infrastrutture: raffineria colpita, petrolio a 100 dollari nel fine settimana, nessuna tregua annunciata.",
+      "prospettiva": "Lunedì 4 gennaio riapertura dei mercati, PMI manifatturieri finali e spesa per costruzioni Usa alle 16:00 italiane; martedì 5 gennaio ISM manifatturiero Usa alle 16:00. La prossima settimana al CES di Las Vegas la sfida degli umanoidi.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Bloomberg Tech",
+        "CNBC World",
+        "MarketWatch"
+      ],
+      "testo": "📌 FINANZA OGGI — sabato 2 gennaio 2027, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC; mercati chiusi\n\n• Aggiornamento: il petrolio tocca brevemente i 100 dollari negli scambi del fine settimana, mentre l'Iran minaccia i terminali del Golfo; prezzi in balzo su piattaforme estere come Hyperliquid, con Wall Street chiusa (16:38, MarketWatch)\n\n• Iran, attacco alla raffineria saudita di Ras Tanura, la più grande del Paese: lo riferisce il ministero della Difesa saudita, in un'escalation che si estende alle infrastrutture energetiche chiave (15:13, Bloomberg Markets)\n\n• Golfo Persico, si allunga l'elenco delle interruzioni energetiche: l'Iran colpisce navi e impianti in tutta l'area in risposta alla nuova ondata di attacchi statunitensi e israeliani (16:37, Bloomberg Markets)\n\n• Trump: la guerra in Iran continuerà fino alla «vittoria totale» degli Stati Uniti. «Andremo avanti finché tutti gli obiettivi militari saranno completati», ha detto a Mar-a-Lago, in Florida (16:47, CNBC World)\n\n• Rubio difende i raid: per il segretario di Stato è il momento di «finire il lavoro» in Iran e Trump «ha fatto ciò che andava fatto molto tempo fa», dopo mesi di negoziati in stallo (15:21, Bloomberg Markets)\n\n• Per Ziad Daoud di Bloomberg Economics i nuovi attacchi Usa-Israele mettono a rischio circa il 20% dell'offerta mondiale di petrolio e possono spingere il greggio sopra i 100 dollari (13:14, Bloomberg Markets)\n\n• Tesla consegna 511.000 veicoli nel quarto trimestre e 1,84 milioni nel 2026: il titolo viene dal primo calo annuale dal 2022, con la concorrenza elettrica in intensificazione, soprattutto in Cina (14:44, CNBC World)\n\n• Berkshire Hathaway batte l'S&P 500 nel 2026 con il margine più ampio in quattro anni: nel primo anno di Greg Abel amministratore delegato, le azioni A superano l'indice, dividendi inclusi, di 9,1 punti (16:18, CNBC World)\n\n• Licenziamenti legati all'intelligenza artificiale +160% nel 2026: le imprese assumono meno e Anthropic stima che metà dei posti impiegatizi di primo livello possa essere sostituita entro il 2030 (13:00, MarketWatch)\n\n• CES 2027, gli umanoidi tornano protagonisti a Las Vegas la prossima settimana con più concorrenza: Samsung entra nel segmento e LG promette il suo primo robot bipede (15:00, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nSabato di mercati chiusi a Milano e Wall Street: ultima seduta il 30 dicembre a Piazza Affari e il 31 a New York. Il rischio entra nelle infrastrutture: raffineria colpita, petrolio a 100 dollari nel fine settimana, nessuna tregua annunciata.\n\n🔮 PROSPETTIVA\nLunedì 4 gennaio riapertura dei mercati, PMI manifatturieri finali e spesa per costruzioni Usa alle 16:00 italiane; martedì 5 gennaio ISM manifatturiero Usa alle 16:00. La prossima settimana al CES di Las Vegas la sfida degli umanoidi.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, MarketWatch"
+    },
+    {
       "slug": "2027-01-02-1400",
       "data": "2027-01-02",
       "ora": "14:00",
@@ -122,83 +189,6 @@
         "SCMP Business"
       ],
       "testo": "📌 FINANZA OGGI — sabato 2 gennaio 2027, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC; mercati chiusi\n\n• Petrolio in salto dopo i nuovi attacchi Usa-Israele in Iran: WTI quasi +8% negli scambi del fine settimana sulla piattaforma IG, bitcoin oltre -4% (06:17, SCMP Business)\n\n• Iran, divieto di carico per le petroliere nel Golfo Persico e dintorni: Teheran minaccia di colpire i porti che violano la direttiva (05:25, Bloomberg Markets)\n\n• Stretto di Hormuz, gli Stati Uniti sospendono il supporto di sicurezza ai mercantili in transito dopo i nuovi raid contro l'Iran (07:44, Bloomberg Markets)\n\n• Emirati Arabi Uniti, spazio aereo parzialmente chiuso per la prima volta da mesi dopo la rappresaglia iraniana (05:41, Bloomberg Markets)\n\n• Voli mediorientali in tilt: Emirates sospende temporaneamente il check-in per le partenze da Dubai, diversi voli diretti negli Emirati atterrano a Mascate, in Oman (08:56, CNBC World)\n\n• India, IndiGo e Air India segnalano disagi ai voli internazionali per l'escalation (03:45, Bloomberg Markets)\n\n• Borse asiatiche attese in calo lunedì, dollaro in possibile rafforzamento: per gli analisti tutto dipende dall'impatto sul petrolio (04:07, Bloomberg Markets)\n\n• Cina, consegne auto attese stabili nel 2027 dopo il calo di oltre il 20% del 2026, con domanda debole e guerra dei prezzi (08:00, SCMP Business)\n\n• Geely, con 12 satelliti lanciati il mese scorso il presidente Li Shufu è il secondo magnate dell'auto con una costellazione propria (05:00, SCMP Business)\n\n• Cina, nuove linee guida di conformità per le piattaforme commerciali mini-app: verifiche sui venditori e tutela dei consumatori (08:21, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nSabato di mercati chiusi a Milano e Wall Street: l'ultima seduta resta il 31 dicembre a New York e il 30 dicembre a Piazza Affari. La notizia è energetica: petrolio e rotte del Golfo sotto pressione, attività di rischio in difesa.\n\n🔮 PROSPETTIVA\nOggi alle 17:00 di Teheran scatta il divieto di attracco per le petroliere nei terminali del Golfo Persico e del Mare di Oman. Lunedì 4 gennaio riapertura dei mercati, PMI manifatturieri finali e spesa per costruzioni Usa alle 16:00 italiane; martedì 5 gennaio ISM manifatturiero Usa.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, SCMP Business"
-    },
-    {
-      "slug": "2027-01-01-1800",
-      "data": "2027-01-01",
-      "ora": "18:00",
-      "finestra": "00:00-18:00 Italia (23:00-17:00 UTC)",
-      "voci": [
-        {
-          "testo": "Chiusura del 31 dicembre a Wall Street, quarta seduta di calo di fila: S&P 500 -0,90% a 7.265,61, Nasdaq Composite -0,96% a 24.493,17, Dow Jones -0,88% a 49.520,78",
-          "ora": "23:30",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Dollaro protagonista del 2026: indice +9,32% nell'anno, miglior bilancio dal 2015, con l'euro in calo del 10,23% e lo yen a 163 per dollaro",
-          "ora": "02:21",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Titoli di Stato Usa venduti a fine anno: rendimento decennale salito di 11 punti base il 31 dicembre, vicino al 5,2%, massimo di fine anno dal 1999; biennale al 4,996%",
-          "ora": "01:36",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Trump alza al 35% i dazi sulle auto canadesi: la Casa Bianca richiama azioni del Canada che, a suo dire, minacciano la sicurezza nazionale statunitense",
-          "ora": "23:22",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Corea del Sud, export di dicembre raddoppiato: +103,3% annuo a 141,3 miliardi di dollari, con i semiconduttori a +258% circa, a 74,45 miliardi",
-          "ora": "05:30",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Evergrande, un tribunale cinese dichiara fallita la principale unità immobiliare nazionale del gruppo, già tra i maggiori operatori del Paese",
-          "ora": "04:35",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Cina, pubblicata la bozza della prima legge organica sull'intelligenza artificiale: controllo umano e risposta a restrizioni straniere giudicate discriminatorie",
-          "ora": "07:47",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Fondi sovrani, nel 2026 investimenti negli Stati Uniti scesi a 107 miliardi di dollari, il 35% del totale, mentre quelli in Cina sono quadruplicati a 20 miliardi",
-          "ora": "08:25",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Oro e argento chiudono un 2026 in forte calo: Comex -17,13% per l'oro, a 3.584,70 dollari l'oncia, e -39,48% per l'argento, a 42,442 dollari",
-          "ora": "07:20",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "India, imprese statali e banche hanno raccolto 33,9 miliardi di dollari in sette mesi con la finestra speciale della banca centrale sui cambi",
-          "ora": "12:04",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Ghana, contratti a China Railway No. 5 Engineering Group per un'autostrada da 3 miliardi di dollari tra le due maggiori città del Paese",
-          "ora": "13:44",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "D.E. Shaw, fondi speculativi multistrategia fino a +35,5% nel 2026, uno dei migliori anni del gruppo mentre molti rivali soffrivano su obbligazioni e titoli IA",
-          "ora": "15:16",
-          "fonte": "Bloomberg Markets"
-        }
-      ],
-      "sintesi": "Milano e Wall Street chiuse oggi, 1° gennaio: le chiusure citate sono dell'ultima seduta, il 31 dicembre a New York e il 30 dicembre a Milano, con il FTSE MIB a 51.683 punti e circa +15% nel 2026. In Italia entra in vigore la legge di bilancio 2027, legge 30 dicembre 2026 n. 242: niente esercizio provvisorio.",
-      "prospettiva": "Lunedì 4 gennaio riapertura generale dei mercati e prima seduta 2027 a Piazza Affari, con PMI manifatturieri finali e spesa per costruzioni Usa alle 16:00 italiane. Martedì 5 gennaio, sempre alle 16:00, ISM manifatturiero Usa di dicembre e JOLTS di novembre.",
-      "fonti": [
-        "Bloomberg Markets",
-        "Bloomberg Tech",
-        "CNBC World",
-        "Wallstreetcn"
-      ],
-      "testo": "📌 FINANZA OGGI — venerdì 1° gennaio 2027, 18:00 (CET) — finestra 00:00-18:00 in Italia (23:00-17:00 UTC); orari delle voci in UTC; Milano e Wall Street chiuse\n\n• Chiusura del 31 dicembre a Wall Street, quarta seduta di calo di fila: S&P 500 -0,90% a 7.265,61, Nasdaq Composite -0,96% a 24.493,17, Dow Jones -0,88% a 49.520,78 (23:30, Wallstreetcn)\n\n• Dollaro protagonista del 2026: indice +9,32% nell'anno, miglior bilancio dal 2015, con l'euro in calo del 10,23% e lo yen a 163 per dollaro (02:21, Wallstreetcn)\n\n• Titoli di Stato Usa venduti a fine anno: rendimento decennale salito di 11 punti base il 31 dicembre, vicino al 5,2%, massimo di fine anno dal 1999; biennale al 4,996% (01:36, Wallstreetcn)\n\n• Trump alza al 35% i dazi sulle auto canadesi: la Casa Bianca richiama azioni del Canada che, a suo dire, minacciano la sicurezza nazionale statunitense (23:22, CNBC World)\n\n• Corea del Sud, export di dicembre raddoppiato: +103,3% annuo a 141,3 miliardi di dollari, con i semiconduttori a +258% circa, a 74,45 miliardi (05:30, Wallstreetcn)\n\n• Evergrande, un tribunale cinese dichiara fallita la principale unità immobiliare nazionale del gruppo, già tra i maggiori operatori del Paese (04:35, Bloomberg Markets)\n\n• Cina, pubblicata la bozza della prima legge organica sull'intelligenza artificiale: controllo umano e risposta a restrizioni straniere giudicate discriminatorie (07:47, Bloomberg Tech)\n\n• Fondi sovrani, nel 2026 investimenti negli Stati Uniti scesi a 107 miliardi di dollari, il 35% del totale, mentre quelli in Cina sono quadruplicati a 20 miliardi (08:25, Wallstreetcn)\n\n• Oro e argento chiudono un 2026 in forte calo: Comex -17,13% per l'oro, a 3.584,70 dollari l'oncia, e -39,48% per l'argento, a 42,442 dollari (07:20, Wallstreetcn)\n\n• India, imprese statali e banche hanno raccolto 33,9 miliardi di dollari in sette mesi con la finestra speciale della banca centrale sui cambi (12:04, Bloomberg Markets)\n\n• Ghana, contratti a China Railway No. 5 Engineering Group per un'autostrada da 3 miliardi di dollari tra le due maggiori città del Paese (13:44, Bloomberg Markets)\n\n• D.E. Shaw, fondi speculativi multistrategia fino a +35,5% nel 2026, uno dei migliori anni del gruppo mentre molti rivali soffrivano su obbligazioni e titoli IA (15:16, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nMilano e Wall Street chiuse oggi, 1° gennaio: le chiusure citate sono dell'ultima seduta, il 31 dicembre a New York e il 30 dicembre a Milano, con il FTSE MIB a 51.683 punti e circa +15% nel 2026. In Italia entra in vigore la legge di bilancio 2027, legge 30 dicembre 2026 n. 242: niente esercizio provvisorio.\n\n🔮 PROSPETTIVA\nLunedì 4 gennaio riapertura generale dei mercati e prima seduta 2027 a Piazza Affari, con PMI manifatturieri finali e spesa per costruzioni Usa alle 16:00 italiane. Martedì 5 gennaio, sempre alle 16:00, ISM manifatturiero Usa di dicembre e JOLTS di novembre.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
     }
   ]
 }
