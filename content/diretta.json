@@ -1,6 +1,62 @@
 {
   "diretta": [
     {
+      "slug": "2027-01-02-1400",
+      "data": "2027-01-02",
+      "ora": "14:00",
+      "finestra": "10:00-14:00 Italia (09:00-13:00 UTC)",
+      "voci": [
+        {
+          "testo": "QatarEnergy sospende le operazioni nei porti di Ras Laffan e Mesaieed e ordina a tutte le navi, petroliere e gasiere incluse, di lasciare subito gli scali per la minaccia diretta alle infrastrutture del Golfo",
+          "ora": "09:06",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Petrolio del fine settimana in forte rialzo sulla piattaforma Hyperliquid: il contratto perpetuo sul WTI viaggia intorno a 88 dollari, circa il 9% sopra la chiusura di giovedì a 80,87 dollari, prima indicazione per la riapertura",
+          "ora": "09:28",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Per gli analisti sentiti da CNBC il Brent può tornare sopra 100 dollari: Lipow vede il greggio 5 dollari più caro su queste notizie e a 100 in fretta se le infrastrutture energetiche saranno colpite; giovedì Brent a 90,33 dollari, +7%; per Kavonic di MST Marquee, in uno scenario lungo il petrolio può puntare verso 130 dollari e il gas naturale liquefatto verso 50 dollari per milione di Btu",
+          "ora": "10:28",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "India in allerta energia: il primo ministro Narendra Modi chiede misure per proteggere la sicurezza energetica del Paese, mentre la ripresa delle ostilità minaccia forniture di carburante e commercio marittimo",
+          "ora": "10:35",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Hormuz, il traffico si ferma di nuovo: senza il supporto di sicurezza militare statunitense ai mercantili in transito, la rotta che prima della guerra portava circa un quinto del petrolio mondiale resta di fatto bloccata",
+          "ora": "10:57",
+          "fonte": "Japan Times"
+        },
+        {
+          "testo": "Escalation senza sbocco diplomatico in vista: per gli analisti di Bloomberg Economics la ripresa dei raid allontana la diplomazia e alza il rischio di un conflitto prolungato, con conseguenze per i mercati energetici globali",
+          "ora": "12:49",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Gli Stati Uniti hanno sganciato una bomba GBU-43/B, la «madre di tutte le bombe», su una piccola isola iraniana: ne restano poche nell'arsenale e per gli esperti l'effetto militare è probabilmente limitato, ma il segnale di escalation è forte",
+          "ora": "12:51",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Trump avverte Teheran: se l'Iran colpirà gli asset energetici regionali in rappresaglia, gli Stati Uniti distruggeranno le sue infrastrutture; intanto la rappresaglia iraniana ha già toccato più Paesi del Golfo",
+          "ora": "12:38",
+          "fonte": "CNBC World"
+        }
+      ],
+      "sintesi": "Sabato di mercati chiusi a Milano e Wall Street: l'ultima seduta resta il 30 dicembre a Piazza Affari e il 31 a New York. La finestra sposta il rischio dai raid ai terminali: porti fermi, Hormuz bloccato e petrolio del fine settimana verso i 100 dollari.",
+      "prospettiva": "Oggi alle 14:30 italiane scatta il divieto iraniano di attracco per le petroliere nei terminali del Golfo Persico e del Mare di Oman; alle 15:00 conferenza stampa di Trump a Mar-a-Lago. Lunedì 4 gennaio riapertura dei mercati; martedì 5 gennaio ISM manifatturiero Usa alle 16:00 italiane.",
+      "fonti": [
+        "Bloomberg Markets",
+        "CNBC World",
+        "Japan Times"
+      ],
+      "testo": "📌 FINANZA OGGI — sabato 2 gennaio 2027, 14:00 (CET) — finestra 10:00-14:00 in Italia (09:00-13:00 UTC); orari delle voci in UTC; mercati chiusi\n\n• QatarEnergy sospende le operazioni nei porti di Ras Laffan e Mesaieed e ordina a tutte le navi, petroliere e gasiere incluse, di lasciare subito gli scali per la minaccia diretta alle infrastrutture del Golfo (09:06, Bloomberg Markets)\n\n• Petrolio del fine settimana in forte rialzo sulla piattaforma Hyperliquid: il contratto perpetuo sul WTI viaggia intorno a 88 dollari, circa il 9% sopra la chiusura di giovedì a 80,87 dollari, prima indicazione per la riapertura (09:28, Bloomberg Markets)\n\n• Per gli analisti sentiti da CNBC il Brent può tornare sopra 100 dollari: Lipow vede il greggio 5 dollari più caro su queste notizie e a 100 in fretta se le infrastrutture energetiche saranno colpite; giovedì Brent a 90,33 dollari, +7%; per Kavonic di MST Marquee, in uno scenario lungo il petrolio può puntare verso 130 dollari e il gas naturale liquefatto verso 50 dollari per milione di Btu (10:28, CNBC World)\n\n• India in allerta energia: il primo ministro Narendra Modi chiede misure per proteggere la sicurezza energetica del Paese, mentre la ripresa delle ostilità minaccia forniture di carburante e commercio marittimo (10:35, Bloomberg Markets)\n\n• Hormuz, il traffico si ferma di nuovo: senza il supporto di sicurezza militare statunitense ai mercantili in transito, la rotta che prima della guerra portava circa un quinto del petrolio mondiale resta di fatto bloccata (10:57, Japan Times)\n\n• Escalation senza sbocco diplomatico in vista: per gli analisti di Bloomberg Economics la ripresa dei raid allontana la diplomazia e alza il rischio di un conflitto prolungato, con conseguenze per i mercati energetici globali (12:49, Bloomberg Markets)\n\n• Gli Stati Uniti hanno sganciato una bomba GBU-43/B, la «madre di tutte le bombe», su una piccola isola iraniana: ne restano poche nell'arsenale e per gli esperti l'effetto militare è probabilmente limitato, ma il segnale di escalation è forte (12:51, Bloomberg Markets)\n\n• Trump avverte Teheran: se l'Iran colpirà gli asset energetici regionali in rappresaglia, gli Stati Uniti distruggeranno le sue infrastrutture; intanto la rappresaglia iraniana ha già toccato più Paesi del Golfo (12:38, CNBC World)\n\n📊 SINTESI MERCATO\nSabato di mercati chiusi a Milano e Wall Street: l'ultima seduta resta il 30 dicembre a Piazza Affari e il 31 a New York. La finestra sposta il rischio dai raid ai terminali: porti fermi, Hormuz bloccato e petrolio del fine settimana verso i 100 dollari.\n\n🔮 PROSPETTIVA\nOggi alle 14:30 italiane scatta il divieto iraniano di attracco per le petroliere nei terminali del Golfo Persico e del Mare di Oman; alle 15:00 conferenza stampa di Trump a Mar-a-Lago. Lunedì 4 gennaio riapertura dei mercati; martedì 5 gennaio ISM manifatturiero Usa alle 16:00 italiane.\n\n— Fonti: Bloomberg Markets, CNBC World, Japan Times"
+    },
+    {
       "slug": "2027-01-02-1000",
       "data": "2027-01-02",
       "ora": "10:00",
@@ -143,78 +199,6 @@
         "Wallstreetcn"
       ],
       "testo": "📌 FINANZA OGGI — venerdì 1° gennaio 2027, 18:00 (CET) — finestra 00:00-18:00 in Italia (23:00-17:00 UTC); orari delle voci in UTC; Milano e Wall Street chiuse\n\n• Chiusura del 31 dicembre a Wall Street, quarta seduta di calo di fila: S&P 500 -0,90% a 7.265,61, Nasdaq Composite -0,96% a 24.493,17, Dow Jones -0,88% a 49.520,78 (23:30, Wallstreetcn)\n\n• Dollaro protagonista del 2026: indice +9,32% nell'anno, miglior bilancio dal 2015, con l'euro in calo del 10,23% e lo yen a 163 per dollaro (02:21, Wallstreetcn)\n\n• Titoli di Stato Usa venduti a fine anno: rendimento decennale salito di 11 punti base il 31 dicembre, vicino al 5,2%, massimo di fine anno dal 1999; biennale al 4,996% (01:36, Wallstreetcn)\n\n• Trump alza al 35% i dazi sulle auto canadesi: la Casa Bianca richiama azioni del Canada che, a suo dire, minacciano la sicurezza nazionale statunitense (23:22, CNBC World)\n\n• Corea del Sud, export di dicembre raddoppiato: +103,3% annuo a 141,3 miliardi di dollari, con i semiconduttori a +258% circa, a 74,45 miliardi (05:30, Wallstreetcn)\n\n• Evergrande, un tribunale cinese dichiara fallita la principale unità immobiliare nazionale del gruppo, già tra i maggiori operatori del Paese (04:35, Bloomberg Markets)\n\n• Cina, pubblicata la bozza della prima legge organica sull'intelligenza artificiale: controllo umano e risposta a restrizioni straniere giudicate discriminatorie (07:47, Bloomberg Tech)\n\n• Fondi sovrani, nel 2026 investimenti negli Stati Uniti scesi a 107 miliardi di dollari, il 35% del totale, mentre quelli in Cina sono quadruplicati a 20 miliardi (08:25, Wallstreetcn)\n\n• Oro e argento chiudono un 2026 in forte calo: Comex -17,13% per l'oro, a 3.584,70 dollari l'oncia, e -39,48% per l'argento, a 42,442 dollari (07:20, Wallstreetcn)\n\n• India, imprese statali e banche hanno raccolto 33,9 miliardi di dollari in sette mesi con la finestra speciale della banca centrale sui cambi (12:04, Bloomberg Markets)\n\n• Ghana, contratti a China Railway No. 5 Engineering Group per un'autostrada da 3 miliardi di dollari tra le due maggiori città del Paese (13:44, Bloomberg Markets)\n\n• D.E. Shaw, fondi speculativi multistrategia fino a +35,5% nel 2026, uno dei migliori anni del gruppo mentre molti rivali soffrivano su obbligazioni e titoli IA (15:16, Bloomberg Markets)\n\n📊 SINTESI MERCATO\nMilano e Wall Street chiuse oggi, 1° gennaio: le chiusure citate sono dell'ultima seduta, il 31 dicembre a New York e il 30 dicembre a Milano, con il FTSE MIB a 51.683 punti e circa +15% nel 2026. In Italia entra in vigore la legge di bilancio 2027, legge 30 dicembre 2026 n. 242: niente esercizio provvisorio.\n\n🔮 PROSPETTIVA\nLunedì 4 gennaio riapertura generale dei mercati e prima seduta 2027 a Piazza Affari, con PMI manifatturieri finali e spesa per costruzioni Usa alle 16:00 italiane. Martedì 5 gennaio, sempre alle 16:00, ISM manifatturiero Usa di dicembre e JOLTS di novembre.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
-    },
-    {
-      "slug": "2026-12-31-1800",
-      "data": "2026-12-31",
-      "ora": "18:00",
-      "finestra": "00:00-18:00 Italia (23:00-17:00 UTC)",
-      "voci": [
-        {
-          "testo": "Verbali Federal Reserve usciti ieri sera alle 20:00 italiane: quasi tutti i partecipanti vedono probabili ulteriori rialzi, la maggioranza giudica fermi i progressi sull'inflazione al 2%; due partecipanti avevano valutato un rialzo da 50 punti base a dicembre",
-          "ora": "00:10",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Petrolio +6% sulle indiscrezioni di nuovi grandi attacchi Usa all'Iran allo studio di Trump: Brent e WTI verso il maggior guadagno annuo in cinque anni",
-          "ora": "16:52",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Rame, dazio Usa del 15% sul raffinato importato dal 1° gennaio e del 30% dal 2028: a Londra prezzo fino a +8,1%, a New York fino a +18%",
-          "ora": "03:25",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Rendimento del titolo Usa a dieci anni sopra il 5,1%: si avvia a chiudere l'anno sopra il 5% per la prima volta dal 2001",
-          "ora": "14:42",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Azioni dei mercati emergenti verso il quarto anno consecutivo di guadagni a fine 2026, mentre il petrolio in rialzo segnala nuovi rischi",
-          "ora": "10:42",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Cina, indice manifatturiero dei responsabili degli acquisti a 49,5 a dicembre, ancora in contrazione; indice non manifatturiero a 50,0, sulla soglia",
-          "ora": "01:30",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Criptovalute, furti da attacchi informatici più che triplicati nel 2026 al record di 9,1 miliardi di dollari: la maggior parte riguarda Binance",
-          "ora": "03:26",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "Trump firma il divieto di 15 anni su importazione, vendita e produzione di auto cinesi negli Stati Uniti, secondo persone informate",
-          "ora": "13:50",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Wall Street estende le perdite giovedì: rame e petrolio in forte rialzo riaccendono i timori di inflazione, rendimenti in salita sulle azioni",
-          "ora": "12:44",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Xcel Energy firma un accordo ventennale per alimentare un centro dati di un grande operatore non identificato, investimenti per circa 8 miliardi di dollari",
-          "ora": "13:49",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Tesla verso un calo annuo del 14% circa, il primo dal 2022; Micron in calo per la nona seduta consecutiva, ma a +145% circa nell'anno a mercoledì",
-          "ora": "15:47",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Houthi, mine nel Mar Rosso meridionale: la coalizione guidata dall'Arabia Saudita dice di averne scoperte e rimosse 26 in un passaggio del petrolio",
-          "ora": "16:41",
-          "fonte": "CNBC World"
-        }
-      ],
-      "sintesi": "Milano chiusa: il FTSE MIB ha chiuso il 2026 il 30 dicembre a 51.683 punti, circa +15% nell'anno. Wall Street a orario regolare e ancora aperta alle 18:00 italiane, sotto pressione da petrolio, rame e rendimenti, mentre gli emergenti chiudono il quarto anno di guadagni.",
-      "prospettiva": "Stasera alle 22:00 italiane chiusura di Wall Street e bilancio annuale dell'S&P 500. Domani 1° gennaio Milano e Wall Street chiuse; Federal Reserve il 26-27 gennaio, dopo lavoro Usa l'8 gennaio e inflazione il 13.",
-      "fonti": "Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn",
-      "testo": "📌 FINANZA OGGI — giovedì 31 dicembre 2026, 18:00 (CET) — finestra 00:00-18:00 in Italia (23:00-17:00 UTC); orari delle voci in UTC; Borsa Italiana chiusa, Wall Street a orario regolare\n\n• Verbali Federal Reserve usciti ieri sera alle 20:00 italiane: quasi tutti i partecipanti vedono probabili ulteriori rialzi, la maggioranza giudica fermi i progressi sull'inflazione al 2%; due partecipanti avevano valutato un rialzo da 50 punti base a dicembre (00:10, Wallstreetcn)\n\n• Petrolio +6% sulle indiscrezioni di nuovi grandi attacchi Usa all'Iran allo studio di Trump: Brent e WTI verso il maggior guadagno annuo in cinque anni (16:52, CNBC World)\n\n• Rame, dazio Usa del 15% sul raffinato importato dal 1° gennaio e del 30% dal 2028: a Londra prezzo fino a +8,1%, a New York fino a +18% (03:25, Wallstreetcn)\n\n• Rendimento del titolo Usa a dieci anni sopra il 5,1%: si avvia a chiudere l'anno sopra il 5% per la prima volta dal 2001 (14:42, CNBC World)\n\n• Azioni dei mercati emergenti verso il quarto anno consecutivo di guadagni a fine 2026, mentre il petrolio in rialzo segnala nuovi rischi (10:42, Bloomberg Markets)\n\n• Cina, indice manifatturiero dei responsabili degli acquisti a 49,5 a dicembre, ancora in contrazione; indice non manifatturiero a 50,0, sulla soglia (01:30, Wallstreetcn)\n\n• Criptovalute, furti da attacchi informatici più che triplicati nel 2026 al record di 9,1 miliardi di dollari: la maggior parte riguarda Binance (03:26, CNBC World)\n\n• Trump firma il divieto di 15 anni su importazione, vendita e produzione di auto cinesi negli Stati Uniti, secondo persone informate (13:50, Bloomberg Markets)\n\n• Wall Street estende le perdite giovedì: rame e petrolio in forte rialzo riaccendono i timori di inflazione, rendimenti in salita sulle azioni (12:44, Bloomberg Markets)\n\n• Xcel Energy firma un accordo ventennale per alimentare un centro dati di un grande operatore non identificato, investimenti per circa 8 miliardi di dollari (13:49, Bloomberg Tech)\n\n• Tesla verso un calo annuo del 14% circa, il primo dal 2022; Micron in calo per la nona seduta consecutiva, ma a +145% circa nell'anno a mercoledì (15:47, Bloomberg Tech)\n\n• Houthi, mine nel Mar Rosso meridionale: la coalizione guidata dall'Arabia Saudita dice di averne scoperte e rimosse 26 in un passaggio del petrolio (16:41, CNBC World)\n\n📊 SINTESI MERCATO\nMilano chiusa: il FTSE MIB ha chiuso il 2026 il 30 dicembre a 51.683 punti, circa +15% nell'anno. Wall Street a orario regolare e ancora aperta alle 18:00 italiane, sotto pressione da petrolio, rame e rendimenti, mentre gli emergenti chiudono il quarto anno di guadagni.\n\n🔮 PROSPETTIVA\nStasera alle 22:00 italiane chiusura di Wall Street e bilancio annuale dell'S&P 500. Domani 1° gennaio Milano e Wall Street chiuse; Federal Reserve il 26-27 gennaio, dopo lavoro Usa l'8 gennaio e inflazione il 13.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
     }
   ]
 }
