@@ -1,6 +1,73 @@
 {
   "diretta": [
     {
+      "slug": "2027-01-02-1000",
+      "data": "2027-01-02",
+      "ora": "10:00",
+      "finestra": "00:00-10:00 Italia (23:00-09:00 UTC)",
+      "voci": [
+        {
+          "testo": "Petrolio in salto dopo i nuovi attacchi Usa-Israele in Iran: WTI quasi +8% negli scambi del fine settimana sulla piattaforma IG, bitcoin oltre -4%",
+          "ora": "06:17",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Iran, divieto di carico per le petroliere nel Golfo Persico e dintorni: Teheran minaccia di colpire i porti che violano la direttiva",
+          "ora": "05:25",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Stretto di Hormuz, gli Stati Uniti sospendono il supporto di sicurezza ai mercantili in transito dopo i nuovi raid contro l'Iran",
+          "ora": "07:44",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Emirati Arabi Uniti, spazio aereo parzialmente chiuso per la prima volta da mesi dopo la rappresaglia iraniana",
+          "ora": "05:41",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Voli mediorientali in tilt: Emirates sospende temporaneamente il check-in per le partenze da Dubai, diversi voli diretti negli Emirati atterrano a Mascate, in Oman",
+          "ora": "08:56",
+          "fonte": "CNBC World"
+        },
+        {
+          "testo": "India, IndiGo e Air India segnalano disagi ai voli internazionali per l'escalation",
+          "ora": "03:45",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Borse asiatiche attese in calo lunedì, dollaro in possibile rafforzamento: per gli analisti tutto dipende dall'impatto sul petrolio",
+          "ora": "04:07",
+          "fonte": "Bloomberg Markets"
+        },
+        {
+          "testo": "Cina, consegne auto attese stabili nel 2027 dopo il calo di oltre il 20% del 2026, con domanda debole e guerra dei prezzi",
+          "ora": "08:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Geely, con 12 satelliti lanciati il mese scorso il presidente Li Shufu è il secondo magnate dell'auto con una costellazione propria",
+          "ora": "05:00",
+          "fonte": "SCMP Business"
+        },
+        {
+          "testo": "Cina, nuove linee guida di conformità per le piattaforme commerciali mini-app: verifiche sui venditori e tutela dei consumatori",
+          "ora": "08:21",
+          "fonte": "Bloomberg Tech"
+        }
+      ],
+      "sintesi": "Sabato di mercati chiusi a Milano e Wall Street: l'ultima seduta resta il 31 dicembre a New York e il 30 dicembre a Piazza Affari. La notizia è energetica: petrolio e rotte del Golfo sotto pressione, attività di rischio in difesa.",
+      "prospettiva": "Oggi alle 17:00 di Teheran scatta il divieto di attracco per le petroliere nei terminali del Golfo Persico e del Mare di Oman. Lunedì 4 gennaio riapertura dei mercati, PMI manifatturieri finali e spesa per costruzioni Usa alle 16:00 italiane; martedì 5 gennaio ISM manifatturiero Usa.",
+      "fonti": [
+        "Bloomberg Markets",
+        "Bloomberg Tech",
+        "CNBC World",
+        "SCMP Business"
+      ],
+      "testo": "📌 FINANZA OGGI — sabato 2 gennaio 2027, 10:00 (CET) — finestra 00:00-10:00 in Italia (23:00-09:00 UTC); orari delle voci in UTC; mercati chiusi\n\n• Petrolio in salto dopo i nuovi attacchi Usa-Israele in Iran: WTI quasi +8% negli scambi del fine settimana sulla piattaforma IG, bitcoin oltre -4% (06:17, SCMP Business)\n\n• Iran, divieto di carico per le petroliere nel Golfo Persico e dintorni: Teheran minaccia di colpire i porti che violano la direttiva (05:25, Bloomberg Markets)\n\n• Stretto di Hormuz, gli Stati Uniti sospendono il supporto di sicurezza ai mercantili in transito dopo i nuovi raid contro l'Iran (07:44, Bloomberg Markets)\n\n• Emirati Arabi Uniti, spazio aereo parzialmente chiuso per la prima volta da mesi dopo la rappresaglia iraniana (05:41, Bloomberg Markets)\n\n• Voli mediorientali in tilt: Emirates sospende temporaneamente il check-in per le partenze da Dubai, diversi voli diretti negli Emirati atterrano a Mascate, in Oman (08:56, CNBC World)\n\n• India, IndiGo e Air India segnalano disagi ai voli internazionali per l'escalation (03:45, Bloomberg Markets)\n\n• Borse asiatiche attese in calo lunedì, dollaro in possibile rafforzamento: per gli analisti tutto dipende dall'impatto sul petrolio (04:07, Bloomberg Markets)\n\n• Cina, consegne auto attese stabili nel 2027 dopo il calo di oltre il 20% del 2026, con domanda debole e guerra dei prezzi (08:00, SCMP Business)\n\n• Geely, con 12 satelliti lanciati il mese scorso il presidente Li Shufu è il secondo magnate dell'auto con una costellazione propria (05:00, SCMP Business)\n\n• Cina, nuove linee guida di conformità per le piattaforme commerciali mini-app: verifiche sui venditori e tutela dei consumatori (08:21, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nSabato di mercati chiusi a Milano e Wall Street: l'ultima seduta resta il 31 dicembre a New York e il 30 dicembre a Piazza Affari. La notizia è energetica: petrolio e rotte del Golfo sotto pressione, attività di rischio in difesa.\n\n🔮 PROSPETTIVA\nOggi alle 17:00 di Teheran scatta il divieto di attracco per le petroliere nei terminali del Golfo Persico e del Mare di Oman. Lunedì 4 gennaio riapertura dei mercati, PMI manifatturieri finali e spesa per costruzioni Usa alle 16:00 italiane; martedì 5 gennaio ISM manifatturiero Usa.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, SCMP Business"
+    },
+    {
       "slug": "2027-01-01-1800",
       "data": "2027-01-01",
       "ora": "18:00",
@@ -148,78 +215,6 @@
       "prospettiva": "Stasera alle 22:00 italiane chiusura di Wall Street e bilancio annuale dell'S&P 500. Domani 1° gennaio Milano e Wall Street chiuse; Federal Reserve il 26-27 gennaio, dopo lavoro Usa l'8 gennaio e inflazione il 13.",
       "fonti": "Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn",
       "testo": "📌 FINANZA OGGI — giovedì 31 dicembre 2026, 18:00 (CET) — finestra 00:00-18:00 in Italia (23:00-17:00 UTC); orari delle voci in UTC; Borsa Italiana chiusa, Wall Street a orario regolare\n\n• Verbali Federal Reserve usciti ieri sera alle 20:00 italiane: quasi tutti i partecipanti vedono probabili ulteriori rialzi, la maggioranza giudica fermi i progressi sull'inflazione al 2%; due partecipanti avevano valutato un rialzo da 50 punti base a dicembre (00:10, Wallstreetcn)\n\n• Petrolio +6% sulle indiscrezioni di nuovi grandi attacchi Usa all'Iran allo studio di Trump: Brent e WTI verso il maggior guadagno annuo in cinque anni (16:52, CNBC World)\n\n• Rame, dazio Usa del 15% sul raffinato importato dal 1° gennaio e del 30% dal 2028: a Londra prezzo fino a +8,1%, a New York fino a +18% (03:25, Wallstreetcn)\n\n• Rendimento del titolo Usa a dieci anni sopra il 5,1%: si avvia a chiudere l'anno sopra il 5% per la prima volta dal 2001 (14:42, CNBC World)\n\n• Azioni dei mercati emergenti verso il quarto anno consecutivo di guadagni a fine 2026, mentre il petrolio in rialzo segnala nuovi rischi (10:42, Bloomberg Markets)\n\n• Cina, indice manifatturiero dei responsabili degli acquisti a 49,5 a dicembre, ancora in contrazione; indice non manifatturiero a 50,0, sulla soglia (01:30, Wallstreetcn)\n\n• Criptovalute, furti da attacchi informatici più che triplicati nel 2026 al record di 9,1 miliardi di dollari: la maggior parte riguarda Binance (03:26, CNBC World)\n\n• Trump firma il divieto di 15 anni su importazione, vendita e produzione di auto cinesi negli Stati Uniti, secondo persone informate (13:50, Bloomberg Markets)\n\n• Wall Street estende le perdite giovedì: rame e petrolio in forte rialzo riaccendono i timori di inflazione, rendimenti in salita sulle azioni (12:44, Bloomberg Markets)\n\n• Xcel Energy firma un accordo ventennale per alimentare un centro dati di un grande operatore non identificato, investimenti per circa 8 miliardi di dollari (13:49, Bloomberg Tech)\n\n• Tesla verso un calo annuo del 14% circa, il primo dal 2022; Micron in calo per la nona seduta consecutiva, ma a +145% circa nell'anno a mercoledì (15:47, Bloomberg Tech)\n\n• Houthi, mine nel Mar Rosso meridionale: la coalizione guidata dall'Arabia Saudita dice di averne scoperte e rimosse 26 in un passaggio del petrolio (16:41, CNBC World)\n\n📊 SINTESI MERCATO\nMilano chiusa: il FTSE MIB ha chiuso il 2026 il 30 dicembre a 51.683 punti, circa +15% nell'anno. Wall Street a orario regolare e ancora aperta alle 18:00 italiane, sotto pressione da petrolio, rame e rendimenti, mentre gli emergenti chiudono il quarto anno di guadagni.\n\n🔮 PROSPETTIVA\nStasera alle 22:00 italiane chiusura di Wall Street e bilancio annuale dell'S&P 500. Domani 1° gennaio Milano e Wall Street chiuse; Federal Reserve il 26-27 gennaio, dopo lavoro Usa l'8 gennaio e inflazione il 13.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
-    },
-    {
-      "slug": "2026-12-30-1800",
-      "data": "2026-12-30",
-      "ora": "18:00",
-      "finestra": "14:00-18:00 Italia (13:00-17:00 UTC)",
-      "voci": [
-        {
-          "testo": "Wall Street in attesa dei verbali della Federal Reserve: S&P 500 +0,05%, Dow -0,01%, Nasdaq +0,15% in apertura, penultima seduta dell'anno senza rally di Natale",
-          "ora": "14:48",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Snap pagherà fino a 500 milioni di dollari nell'accordo con 38 procuratori generali statali sui social e i minori, quattro mesi dopo l'intesa di Meta",
-          "ora": "16:26",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "SpaceX e Tesla perdono l'accesso ai modelli Anthropic: personale SpaceX li avrebbe usati di nascosto per addestrare prodotti concorrenti, secondo il New York Times",
-          "ora": "15:58",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Intercontinental Exchange sfida Kalshi con contratti a termine legati ai dati Usa su lavoro e inflazione, per scommettere direttamente sulle pubblicazioni economiche",
-          "ora": "14:16",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Giudice di New York sospende le approvazioni per i contratti perpetui su singole azioni di Kalshi, Coinbase Derivatives e Bitnomial, in attesa della sfida legale",
-          "ora": "13:25",
-          "fonte": "CNBC World"
-        },
-        {
-          "testo": "La brasiliana CSN sblocca 6,7 miliardi di reais, 1,2 miliardi di dollari, con operazioni legate alla vendita del cemento alla cinese Huaxin",
-          "ora": "14:21",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Codelco, produzione di rame -21% a novembre su base annua: a rischio l'obiettivo annuo già ridotto del gruppo minerario statale cileno",
-          "ora": "15:04",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Italia, attacchi informatici oltre dieci volte in tre mesi rispetto allo scorso anno: il governo avverte dei rischi sistemici per le industrie critiche",
-          "ora": "15:26",
-          "fonte": "Bloomberg Tech"
-        },
-        {
-          "testo": "Corea del Sud, Nomura vede consumi in contrazione nel quarto trimestre e prodotto interno lordo vicino a zero: semiconduttori +21,5% annuo a novembre, vendite al dettaglio -3,3%",
-          "ora": "14:56",
-          "fonte": "Wallstreetcn"
-        },
-        {
-          "testo": "Quotazioni record, ma l'80% dei proventi è concentrato in tre società: per Isabelle Freidheim di Athena Capital gli investitori privati cercano vere uscite",
-          "ora": "16:03",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Petrolio del Golfo, rete di trasferimenti riservati tra navi si sposta per sfuggire agli attacchi iraniani sulle petroliere e tenere i barili in movimento",
-          "ora": "16:05",
-          "fonte": "Bloomberg Markets"
-        },
-        {
-          "testo": "Cina, nuove regole per frenare la concorrenza sui sussidi tra le società di consegna di cibo, dopo una serie di indagini sul settore",
-          "ora": "13:23",
-          "fonte": "Bloomberg Tech"
-        }
-      ],
-      "sintesi": "Wall Street quasi ferma in attesa dei verbali della Federal Reserve. Tecnologia sotto esame tra Anthropic, Snap e attacchi informatici; rame, petrolio del Golfo e consumi coreani segnalano tensioni su offerta e domanda, mentre le quotazioni restano concentrate in poche società.",
-      "prospettiva": "Stasera alle 20:00 italiane i verbali di dicembre della Federal Reserve, per i segnali sui tassi del 2027. Domani 31 dicembre Milano chiusa, Wall Street a orario regolare; il 1° gennaio entrambe chiuse.",
-      "fonti": "Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn",
-      "testo": "📌 FINANZA OGGI — mercoledì 30 dicembre 2026, 18:00 (CET) — finestra 14:00-18:00 in Italia (13:00-17:00 UTC); orari delle voci in UTC\n\n• Wall Street in attesa dei verbali della Federal Reserve: S&P 500 +0,05%, Dow -0,01%, Nasdaq +0,15% in apertura, penultima seduta dell'anno senza rally di Natale (14:48, Wallstreetcn)\n\n• Snap pagherà fino a 500 milioni di dollari nell'accordo con 38 procuratori generali statali sui social e i minori, quattro mesi dopo l'intesa di Meta (16:26, CNBC World)\n\n• SpaceX e Tesla perdono l'accesso ai modelli Anthropic: personale SpaceX li avrebbe usati di nascosto per addestrare prodotti concorrenti, secondo il New York Times (15:58, Bloomberg Tech)\n\n• Intercontinental Exchange sfida Kalshi con contratti a termine legati ai dati Usa su lavoro e inflazione, per scommettere direttamente sulle pubblicazioni economiche (14:16, Bloomberg Markets)\n\n• Giudice di New York sospende le approvazioni per i contratti perpetui su singole azioni di Kalshi, Coinbase Derivatives e Bitnomial, in attesa della sfida legale (13:25, CNBC World)\n\n• La brasiliana CSN sblocca 6,7 miliardi di reais, 1,2 miliardi di dollari, con operazioni legate alla vendita del cemento alla cinese Huaxin (14:21, Bloomberg Markets)\n\n• Codelco, produzione di rame -21% a novembre su base annua: a rischio l'obiettivo annuo già ridotto del gruppo minerario statale cileno (15:04, Bloomberg Markets)\n\n• Italia, attacchi informatici oltre dieci volte in tre mesi rispetto allo scorso anno: il governo avverte dei rischi sistemici per le industrie critiche (15:26, Bloomberg Tech)\n\n• Corea del Sud, Nomura vede consumi in contrazione nel quarto trimestre e prodotto interno lordo vicino a zero: semiconduttori +21,5% annuo a novembre, vendite al dettaglio -3,3% (14:56, Wallstreetcn)\n\n• Quotazioni record, ma l'80% dei proventi è concentrato in tre società: per Isabelle Freidheim di Athena Capital gli investitori privati cercano vere uscite (16:03, Bloomberg Markets)\n\n• Petrolio del Golfo, rete di trasferimenti riservati tra navi si sposta per sfuggire agli attacchi iraniani sulle petroliere e tenere i barili in movimento (16:05, Bloomberg Markets)\n\n• Cina, nuove regole per frenare la concorrenza sui sussidi tra le società di consegna di cibo, dopo una serie di indagini sul settore (13:23, Bloomberg Tech)\n\n📊 SINTESI MERCATO\nWall Street quasi ferma in attesa dei verbali della Federal Reserve. Tecnologia sotto esame tra Anthropic, Snap e attacchi informatici; rame, petrolio del Golfo e consumi coreani segnalano tensioni su offerta e domanda, mentre le quotazioni restano concentrate in poche società.\n\n🔮 PROSPETTIVA\nStasera alle 20:00 italiane i verbali di dicembre della Federal Reserve, per i segnali sui tassi del 2027. Domani 31 dicembre Milano chiusa, Wall Street a orario regolare; il 1° gennaio entrambe chiuse.\n\n— Fonti: Bloomberg Markets, Bloomberg Tech, CNBC World, Wallstreetcn"
     }
   ]
 }
